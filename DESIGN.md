@@ -1,0 +1,365 @@
+# estonian-ci: design
+
+Working title; the app's name is open (section 13). This document records the decisions made with the author on 16-17.12.2026. Two kinds of readers use it: the author and the AI agents that write the texts and the code. When a decision changes, edit this file and add a row to the decision log in section 14.
+
+Status markers. An inference or an unverified fact is marked "(not verified)" and listed in section 13. Section 14 says who made each decision: the author, or the agent for engineering choices that need no confirmation.
+
+## 1. Goal and method
+
+Build the author's Estonian through comprehensible input, in the spirit of Dreaming Spanish: a library of short graded Estonian texts on many topics, read for meaning, with audio as a support.
+
+- The author's level is A1-A2 with some B1. The project assumes all A1 words are known and starts teaching A2 words.
+- There is no deadline and no daily target. The aim is to start and keep reading. Progress is measured by the amount of reading (section 7).
+- The text comes first; the audio is a support. The synthesised audio is not good enough for listening-first study. Listening-first and video wait until real voices are available (BACKLOG).
+- The predecessor is `estonian-constitution-ci` (Põhiseadus lugudes), which prepared the author for the citizenship exam on 12.12.2026 with about 30 000 words of stories in 105 texts. Its pipeline (lemmatiser, checks, TTS, player, browser state) carries over; everything about the law and the exam does not.
+
+## 2. Audience and languages
+
+Audience: the author first, then her husband and friends. The site is public, free and non-commercial. Monetization is a later idea (BACKLOG) and shapes two choices now: accounts later (section 9.6) and the licences (section 11).
+
+Languages:
+- texts, comprehension questions, explanations and source blocks are in Estonian;
+- the interface is in English, Russian or Estonian, chosen by a switch; English is the default;
+- word translations follow the interface: Russian with the Russian UI, English with the English UI, both with the Estonian UI. So every glossed word carries both a Russian and an English translation;
+- everything written for GitHub is in English: README, DESIGN, BACKLOG, CLAUDE.md, code, comments, commit messages. Talk to the author in Russian.
+
+## 3. Content
+
+### 3.1 Library and series
+
+A hybrid, as on Dreaming Spanish: a library of standalone texts plus series. Inside a series the order is linear; the library itself has no fixed order. Every text carries its Aste (section 4), format, topics and series, and the reader filters by them.
+
+### 3.2 Formats
+
+| Format | What it is | Length within its Aste |
+|---|---|---|
+| story | a standalone story or an episode of a series, with characters | middle of the range |
+| dialogue | everyday spoken Estonian: short lines, colloquial forms (section 4.4) | lower end |
+| explainer | how something in Estonia works, its culture, history, legends, people; real facts with sources (section 6.3) | upper end |
+
+Not now: simple news (ERR and others already cover it) and a podcast format (reading a podcast feels odd without good audio). Both are in BACKLOG.
+
+### 3.3 Topics
+
+The topics cover a wide range on purpose, so the vocabulary is varied and the author does not tire of one theme.
+
+- Estonia: holidays and traditions, legends (Kalevipoeg, Vanapagan, Suur Tõll), food, nature and animals, sauna, well-known Estonians, sport, islands, towns.
+- Travel: preparing for a trip and learning about a country in Estonian. The first series goes to Rome.
+- A wide range proposed by the agent: work, health, home, shopping, money, transport, weather and seasons, hobbies (cooking, books, films, music), technology, family, pets, simple science, space, habits, fashion, town and country.
+- Any topic on request: the author can order a text on her own topic at any time.
+
+Each batch mixes Estonia with at least one other topic.
+
+### 3.4 Characters and the first series
+
+Series have a new cast; the Ivanov family of the predecessor may appear in cameos. The first series follows a Tallinn couple and their friend on a trip to Rome (author, 16.12):
+
+| Character | Who |
+|---|---|
+| Liis | Estonian, 32, an art teacher |
+| Tanel | Liis's husband, 34, works in the port |
+| Vika | Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian. Her mix-ups let a text explain what a Russian-speaking reader finds hard |
+
+About ten episodes: the decision to go, tickets and hotel, packing and January weather, the airport, the flight from Tallinn, food, the Colosseum and the Vatican, getting lost, coming home and telling the neighbours. The series is not tied to the date of the author's own trip.
+
+Voices are the agent's choice in phase 0, following the rules of the predecessor: a recurring character keeps one voice, and no two speakers in one text share a voice.
+
+Every series has a memory file `series/<id>.md`: its characters with their voices and facts, and what each episode told. A writer reads it before writing an episode; it is updated after every batch.
+
+### 3.5 Neutrality
+
+No real politicians or real parties by name and no opinions on current politics, as in the predecessor. Offices may be named. The Neurokõne terms forbid political purposes, and neutral texts stay clear of that.
+
+## 4. Difficulty
+
+### 4.1 Aste: steps of text difficulty
+
+A lemma is the dictionary form of a word: *majas*, *majast* and *majja* are forms of the lemma *maja*; verbs take the *-ma* form (*läks* → *minema*). Word counts in this document are lemmas.
+
+The A2 lemmas of EKI's etLex list (1057 on 18.11.2026) are sorted by frequency and split into steps of about 150 lemmas: **Aste 1-7**, about 25 texts each at Aste 1. B1 (2841 lemmas) continues the same way: one Aste is about what 25 texts introduce, about 225 lemmas at 8-10 new words a text, so about 13 steps, **Aste 8-20**. The B1 figure is checked when the course reaches B1: part of the B1 list may hardly be needed for our topics.
+
+Frequency source: EKI's lemma frequency list of the Estonian joint corpus 2021 (Eesti keele ühendkorpus 2021, about 945 million tokens, CC BY; on arhiiv.eki.ee and metashare.ut.ee). etLex itself carries no frequencies. The list's lemmas are not tagged for part of speech, so homonyms share one count. etLex lemmas missing from the list go to the last step of their level (Aste 7 for A2).
+
+- A text of Aste k counts as known: all A1 lemmas, the lemmas of Aste 1 to k-1, and kõnekeel words already introduced.
+- Its new words come from Aste k. Topic borrowing: a text may take 1-2 new words from a later Aste when its topic cannot do without them (*lennujaam* in the Rome series). Such a word is glossed and counts as known from then on.
+- Every text of one Aste draws on the same pool of words, so words repeat across that Aste without a fixed schedule. The check reports the repetition (section 6.1).
+- A series lives inside one Aste or climbs slowly through them.
+
+Aste is the difficulty of a **text**. It is not the reader's level, which is Tase (section 7.3).
+
+### 4.2 Curve
+
+| Aste | Story length (words) | New words per text | Grammar |
+|---|---|---|---|
+| 1 | 120-200 | 5-6 | present tense, simple sentences |
+| 2-3 | 200-300 | 6-8 | past tense, clauses with *et*, *kui* |
+| 4-5 | 300-400 | 7-8 | impersonal *-takse/-ti*, *peab*, *võib*, conditional *-ks* |
+| 6-7 | 400-500 | 8-10 | complex sentences, *-des*, *-mata* |
+| B1 (8-20) | 500-700 | 8-10 | freer |
+
+Dialogues take the lower end of the length range, explainers the upper end.
+
+### 4.3 Known and unknown words
+
+- Each planned new word appears in the story at least twice, the first time in a sentence whose situation shows its meaning.
+- Unplanned unknown words: at most 2% of the story's tokens. Each gets a gloss line. Proper names and numbers do not count. A compound counts as known when all its parts are known.
+- Lemmas come from Vabamorf (EstNLTK), as in the predecessor.
+
+### 4.4 Kõnekeel
+
+Dialogues use colloquial words that etLex lacks or files higher: *tsau, okei, nojah, mhm, noh, äkki, eks, ju, vist, kuule*. They go on a separate list, `kõnekeel`:
+- a colloquial word is introduced like a new word, glossed with the mark "colloq." / «разг.»;
+- after that it counts as known;
+- at most 2-3 new colloquial words per dialogue.
+
+## 5. A text page
+
+1. Title, format, Aste, topics, series, review badge (section 6.4).
+2. Audio player: the predecessor's player with the speed menu.
+3. The story.
+4. New words, one line each: `form ← lemma — translation`, the translation in the interface language (section 2).
+5. Two or three comprehension questions in Estonian: multiple choice with three options or õige/vale. They paraphrase the text rather than quote it, so the answer cannot be found by matching words. After an answer, a short explanation in simple Estonian. Answers are stored but do not count toward words read.
+6. Explainers only: the block **Allikad** with links to the sources (section 6.3).
+7. The word-level make-up of the text: the share of story tokens whose lemma is A1, A2, B1 or outside the lists, for example `A1 71% · A2 22% · B1 5% · other 2%`. Names and numbers are left out. etLex has no B2 list, so anything above B1 is "other".
+8. "Read" and, after the first time, "Read again", with the number of times the text was read; the rating easy / fine / hard.
+9. Footer: the audio credit.
+
+## 6. Quality
+
+### 6.1 Automatic check
+
+`check` runs per text and blocks a text that fails:
+- length within the curve for its Aste and format;
+- every planned new word is in the word list and appears at least twice;
+- unplanned unknown words at most 2%;
+- colloquial words only through the kõnekeel list;
+- every glossed word has a Russian and an English translation;
+- an explainer has a non-empty Allikad block;
+- every speaker is known, and no two speakers of a text share a voice;
+- every question has exactly one correct answer.
+
+A course report does not block. For every Aste it shows how often each of its new words occurs: the target is at least 6 times in at least 3 texts of that Aste. A shortfall goes into the next texts of that Aste.
+
+Dropped from the predecessor: law references, law editions, the exam word list, the local elections rule.
+
+### 6.2 AI review
+
+A fresh agent that did not write the texts reviews each writer's run and lists:
+- facts not supported by the text's sources (section 6.3);
+- Estonian errors and unnatural phrasing, especially calques from English or Russian;
+- grammar or sentence length above the text's Aste, which the check does not see;
+- wrong Russian or English translations;
+- questions with more than one defensible answer, and questions that quote the text instead of paraphrasing it;
+- in a series: contradictions with earlier episodes and with `series/<id>.md`;
+- breaches of neutrality (section 3.5).
+
+Each finding is fixed, then the check runs again.
+
+### 6.3 Sources (Allikad)
+
+AI can state invented dates and details with confidence, so every explainer rests on sources:
+1. Before writing, the writer reads two to four reliable sources: Estonian Wikipedia, ERR, EKI, museum sites, Visit Estonia.
+2. Under the text, after the questions, the block **Allikad** lists them as links.
+3. The reviewer checks every factual statement against them. A statement no source supports is fixed or removed.
+4. Stories and series need no Allikad when they are pure fiction. Real details in them (the Colosseum, the Vatican, a custom) are checked the same way; a link is optional.
+
+### 6.4 Human review
+
+An Estonian teacher reviews texts when she has time. The reviewer may change later. The site never names the reviewer, not even by role, and the public repository does not hold her name either.
+
+Workflow:
+1. A script exports a batch to `.docx`: the Estonian texts and questions only, no translations.
+2. The author uploads it to Google Drive, opens it as a Google Doc and shares it with the reviewer.
+3. The reviewer edits in Suggesting mode and writes "✓" in the heading of every text she has checked.
+4. The author downloads the document as `.docx`, where the suggestions become tracked changes, and puts it in `reviews/`.
+5. The agent applies the changes, regenerates the audio of the changed segments only, and marks the texts with "✓" as reviewed with the date.
+
+Publication does not wait for review. An unreviewed text shows a small mark "AI-tekst, ülevaatamata". A reviewed text shows the badge "Kontrollitud" with the date. When a reviewed text changes, the badge goes away until the next review. The library can filter to reviewed texts.
+
+The reviewer checks the Estonian text and the questions. The author checks the Russian translations; the agent checks the English ones, and readers report errors.
+
+## 7. Progress
+
+### 7.1 Words read
+
+The main measure is **words read**, as in LingQ. Active reading time was rejected: a page can stay open while nobody reads it. Audio time and a conversion of words into hours come later (BACKLOG).
+
+- Marking a text "Read" adds the number of word tokens of its story. Glossary, questions and Allikad do not count.
+- "Read again" adds the full count again, at most once a day per text. The text shows how many times it was read.
+- Only texts of this project count. The author starts from zero; the predecessor's 30 000 words are not carried over (author, 17.12).
+
+### 7.2 CEFR bars
+
+The progress page shows, for each of A1, A2 and B1, two bars:
+- **met**: lemmas of that list that occur in at least one text the reader marked read;
+- **familiar**: lemmas met at least 5 times in at least 2 different texts. Every reading, rereads included, adds encounters.
+
+For example `A2: met 640 / 1057, familiar 410`. Familiar for at least 80% of the A2 lemmas is the guide for a confident A2 in reading. It measures vocabulary, not grammar or speaking, and the threshold may move later.
+
+### 7.3 Tase: the reader's level
+
+The reader's level by words read. The thresholds roughly double, calibrated to the real pace of 1-2 batches a week (about 3-5 thousand new words a week, plus rereading). The scale of Dreaming Spanish in hours would put level 2 a year away.
+
+| Tase | Words read | Rough guide, reading only |
+|---|---|---|
+| 1 | 0 | start: A1 known |
+| 2 | 10 000 | Aste 1 done, early A2 |
+| 3 | 30 000 | middle of A2 |
+| 4 | 75 000 | A2 vocabulary covered, confident A2 |
+| 5 | 150 000 | middle of B1 |
+| 6 | 300 000 | B1 vocabulary covered, confident B1 |
+| 7 | 600 000 | reading at B2 |
+
+How the guide was estimated: a word sticks after about 8-12 encounters in context. Reading all of Aste 1-7 once is about 55-60 thousand words (about 175 texts), about 75 thousand with rereading. B1 is about 350 more texts of 500-700 words, about 200-250 thousand words. The site shows the guide next to Tase, marked "approximate, reading only". The thresholds may be recalibrated on real data.
+
+### 7.4 What to read next
+
+The library's "Read next" block recommends texts from the lowest Aste in which the reader has read fewer than 80% of the texts, plus "Continue the series". The reader can pick an Aste by hand; every text stays visible.
+
+## 8. Audio
+
+As in the predecessor: Neurokõne by TartuNLP, synthesised in advance per segment, joined, encoded as MP3 48 kbit/s mono and served as static files with `timings.json`. The audio of a text is committed with its batch, and only changed texts are regenerated. A comparison with other Estonian TTS is in BACKLOG.
+
+Neurokõne terms: commercial use only with TartuNLP's written consent; no political purposes; the voice model is CC BY-NC-SA 4.0. Every page with audio credits "Heli: Neurokõne (TartuNLP)".
+
+## 9. Platform
+
+### 9.1 Stack
+
+As in the predecessor: Astro, Preact islands, TypeScript, pnpm, Node 24; Python 3.12 through uv for EstNLTK; ffmpeg for MP3. Code is copied from `estonian-constitution-ci` and stripped of the law and exam parts.
+
+### 9.2 Hosting
+
+New public repository `github.com/ALapina/estonian-ci` (created by the author on 17.12), deployed by GitHub Actions to `https://alapina.github.io/estonian-ci/`. The origin `alapina.github.io` is shared with the predecessor, so the browser storage key carries the project name. The name of the app and a domain of its own come later (section 13).
+
+### 9.3 PWA
+
+The site is a Progressive Web App, used on iPhone, Android and a computer without an app store:
+- iPhone: Safari → Share → Add to Home Screen. Android: Chrome → Install app;
+- its own icon, full screen without the address bar;
+- offline reading of texts and audio already downloaded, through a service worker.
+
+On iOS a Home Screen app keeps its storage apart from Safari: progress made in Safari does not appear in the installed app, and the other way round. Safari may also delete the data of a site unused for 7 days; Home Screen apps are reported to be exempt, but Apple does not document it (not verified). So the backup export is required (section 9.6).
+
+The layout is minimal and works on phones and computers alike.
+
+### 9.4 Screens
+
+- **Library**: filters by Aste, format, topic, series, unread, reviewed; "Read next" and "Continue the series" on top.
+- **Series**: description and episodes in order.
+- **Text**: section 5.
+- **Progress**: Tase and words read, the CEFR bars, history by day.
+- **Settings**: interface language, audio speed, export and import, later the account.
+- **About and Privacy**.
+
+### 9.5 Interface languages
+
+English (default), Russian and Estonian, switched in Settings. The Estonian interface is extra input; it shows both translations of a word (section 2).
+
+### 9.6 State and sync
+
+All state lives on the device as an **event log**: "text X read, N words, time", "text X rated", "question answered", "speed changed". Words read, Tase, the CEFR bars and reread counts are computed from the log.
+
+- State refers only to stable ids: a text keeps its id once published.
+- Storage is wrapped in try/catch; the site works without it.
+- **Manual sync**: Export writes the whole log to a file or copies it as text. Import **merges** a log into the local one and drops duplicates; nothing is overwritten. So the author can sync phone and computer in either direction, even after reading on both in between.
+- Transfer: as a file (iPhone share sheet: AirDrop, Telegram, Files; a download elsewhere), or as text through "Copy as text" and paste.
+- If the last export is more than 14 days old, the home screen shows a quiet "Make a backup" line.
+
+Phase 2 adds accounts on the same log (section 10).
+
+## 10. Phases
+
+New texts come out from the first week whatever the phase.
+
+| Phase | What appears |
+|---|---|
+| 0 | repository; etLex A1/A2/B1 import; the A2 split into Aste; the predecessor's pipeline (lemmatiser, check, TTS) adapted; the first batch; Library and Text pages; PWA install and offline |
+| 1 | words read, Read again, comprehension questions, the CEFR bars and the Progress page, the interface switch RU/EN/ET, export and import with merge, the backup reminder |
+| 2 | accounts and sync, see below |
+
+Phase 2, decided so far:
+- sign-in by email and a 6-digit code typed in the app. A magic link would open in Safari, not in the installed PWA, so the session would land in the wrong storage;
+- the account holds only the email and the event log; texts and audio stay static;
+- on sign-up the local log merges into the account;
+- the app works fully without the backend and syncs when it can;
+- a Privacy page and "delete my account and data" (GDPR);
+- email through Resend; it needs a domain of our own for the sender address;
+- backend: Supabase Cloud (free tier; a free project pauses after a week without activity) or a small own API with SQLite on the author's Hetzner VPS (2 vCPU, 4 GB RAM, 40 GB disk, 20 TB traffic). Self-hosted Supabase needs about ten containers, tight on 4 GB. Chosen when phase 2 starts.
+
+## 11. Rights and licences
+
+- Code: MIT.
+- Texts, translations, questions and audio: CC BY-NC-SA 4.0. Others may copy and adapt with credit, not commercially, and must share adaptations under the same licence. The author keeps the copyright and may use the texts commercially herself. The licence matches the Neurokõne voice model. Texts already published under it cannot be withdrawn from it; new texts may get another licence.
+- Base vocabulary: etLex lists of the Eesti Keele Instituut, CC BY 4.0, credited.
+- Frequency list: Eesti keele ühendkorpus 2021 lemma frequencies, Eesti Keele Instituut, CC BY, credited.
+- Before any monetization: TartuNLP's written consent for the audio, or another TTS (BACKLOG).
+
+## 12. How a batch is made
+
+A batch is 5-10 texts, one or two batches a week, started by the author with "next batch" and short feedback. Outline, detailed later in `docs/batch.md` as in the predecessor:
+1. Feedback: adjust new words within the curve; add the author's difficult words to the next texts.
+2. Plan the texts: Aste, format, topics, series, new words.
+3. Writers in parallel; a series episode reads `series/<id>.md` first; an explainer reads its sources first.
+4. Lemmatise and `check`; a failing text goes back to its writer.
+5. AI review (section 6.2); fix and recheck.
+6. Audio.
+7. Update the lexicon and the series memory; build; report to the author in Russian.
+8. When the author asks: the review export for the teacher, and commit and push.
+
+## 13. Open questions
+
+- The app's name and a domain. Checked and rejected on 17.12: Saan aru (saanaru.com is a language-learning service), Keel selgeks (a textbook), Lugemik and Lugemisnurk (generic words). Loeme is taken by an unrelated iOS app; Jutukas is close to the Tallinn language school Jutukas Papagoi. A name counts as free only after an extended search, `.com` and `.ee`, App Store, Google Play and GitHub all come back empty.
+- Whether dialogues need a spoken-language frequency list too (OpenSubtitles, FrequencyWords `et_50k`, CC BY-SA, word forms to be lemmatised), if colloquial words come too late with the EKI list. Decide after the first dialogues.
+- The phase 2 backend: Supabase Cloud or an own API on Hetzner.
+
+## 14. Decision log
+
+| Date | By | Decision |
+|---|---|---|
+| 16.12 | author | A new project after the citizenship exam: comprehensible input on many topics, in the spirit of Dreaming Spanish |
+| 16.12 | author | Progress is measured, as on Dreaming Spanish |
+| 16.12 | author | Text first, audio as support; listening-first and video wait for real voices |
+| 16.12 | author | A hybrid library of standalone texts and series |
+| 16.12 | author | A list of new words under each text; tap-to-translate goes to BACKLOG |
+| 16.12 | author | A new repository; public; used by the author, her husband and friends; non-commercial for now |
+| 16.12 | author | Batches of 5-10 texts, one or two a week; no daily target |
+| 16.12 | author | Topics: Estonia, travel, and a wide range proposed by the agent; texts on request |
+| 16.12 | author | Formats: stories and series, dialogues, explainers; simple news was added and dropped on 17.12; no podcast |
+| 16.12 | author | PWA on iPhone and Android, no app store; minimal design |
+| 16.12 | author | A teacher reviews texts; the site shows that a text was reviewed |
+| 16.12 | author | All A1 words count as known; new words start at A2; vocabulary from etLex (Sõnaveeb teacher tools) |
+| 16.12 | author | Words read instead of active reading time |
+| 16.12 | author | Accounts and sync between phone and computer, with local progress for readers without an account; a possible base for monetization |
+| 16.12 | author | Aste steps of about 150 A2 lemmas by frequency; the library recommends the reader's Aste |
+| 16.12 | author | Human review through a Google Doc in Suggesting mode |
+| 16.12 | author | The reviewer is never named on the site; the reviewer may change |
+| 16.12 | author | Two or three comprehension questions per text |
+| 16.12 | author | A new cast for the series |
+| 16.12 | author | Interface switch RU/EN/ET, English by default; translations follow the interface, both in the Estonian interface |
+| 16.12 | author | Neurokõne audio as in the predecessor |
+| 17.12 | author | Tase thresholds 0 / 10k / 30k / 75k / 150k / 300k / 600k, starting from zero |
+| 17.12 | author | Read again counts in full, with a visible reread count |
+| 17.12 | author | CEFR make-up of each text and CEFR bars on the progress page; no change to the plan |
+| 17.12 | author | Email and a 6-digit code for phase 2 sign-in; merge on sign-up; Privacy page and account deletion |
+| 17.12 | author | Licences as in the predecessor: MIT for code, CC BY-NC-SA 4.0 for content |
+| 17.12 | author | Every glossed word has Russian and English translations; the reviewer checks Estonian only |
+| 17.12 | author | Comprehension questions paraphrase, with an explanation |
+| 17.12 | author | A kõnekeel list for colloquial words |
+| 17.12 | author | Simple news dropped |
+| 17.12 | author | The curve of section 4.2 |
+| 17.12 | author | The first series: Liis, Tanel and Vika travel to Rome; not tied to a date |
+| 17.12 | author | Screens of section 9.4; phases of section 10 |
+| 17.12 | author | Working name `estonian-ci` at `alapina.github.io/estonian-ci/`; the app's name later |
+| 17.12 | author | Read next: the lowest Aste with fewer than 80% of its texts read |
+| 17.12 | author | Allikad and a fact check for explainers and real details |
+| 17.12 | author | The check and the AI review of sections 6.1 and 6.2 |
+| 17.12 | author | A memory file per series |
+| 17.12 | author | Phase 0-1: local storage only, manual sync; the server waits for phase 2 |
+| 17.12 | author | Event log with merge on import; transfer as a file or as text; backup reminder after 14 days |
+| 17.12 | author | Phase 2: the app works without the backend; the account holds only the email and the log; email through Resend |
+| 17.12 | author | Tase shown with an approximate CEFR guide, reading only |
+| 17.12 | author | Aste order by EKI's ühendkorpus 2021 lemma frequencies, with topic borrowing of 1-2 words from a later Aste |
+| 17.12 | author | B1 steps sized like A2 by texts: about 25 texts, about 225 lemmas, Aste 8-20 |
+| 17.12 | agent | Event log as the state model, so manual sync and later server sync merge without conflicts |
+| 17.12 | agent | Sign-in by code rather than magic link, because of PWA storage on iOS |

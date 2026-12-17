@@ -1,0 +1,56 @@
+# Backlog
+
+Work outside the current phases. Decisions and the current plan are in [DESIGN.md](DESIGN.md).
+
+Each task has two labels:
+- origin: "author" means the author asked for it or approved it; "agent idea" means an agent proposed it and the author has not approved it yet;
+- priority: "required" means the site will become wrong or break without it; "optional" means it makes the project better.
+
+## Explaining the method
+
+### About page or FAQ: levels and review (author; optional)
+A page that explains, for readers who are not the author:
+- Aste and Tase: what each is, the word ranges of Aste 1-7 and B1, the Tase thresholds and the approximate CEFR level each one matches (DESIGN 4.1, 7.3);
+- how texts are checked: the automatic check, the AI review, sources for explainers, the human review and its badge (DESIGN 6);
+- the sources behind the plan of words and texts: the etLex A1/A2/B1 lists (which words belong to which level), the EKI ühendkorpus 2021 frequency list (the order of words into Aste), Vabamorf (lemmas), Neurokõne (audio), and any source added later. In plain words, with links and credits (DESIGN 4.1, 11).
+
+Where: a block on the About page, or a separate FAQ or blog-like page. Decide when the work starts.
+
+## Progress
+
+### Audio time and words into hours (author; optional)
+Count listening time from the player separately, and show an estimate of hours of input from words read, using the reader's own reading speed. Decide how hours and words sit together on the Progress page.
+
+### Outside input (author; optional)
+Manual entry of input outside the project (series, ERR, courses), as on Dreaming Spanish. Decide the unit first: minutes or words.
+
+## Reading
+
+### Tap-to-translate (author; optional)
+Tap a word in a text to see its lemma and translation. Also the base for marking difficult words and highlighting them in later texts.
+
+## Content
+
+### Simple news (author; optional)
+Dropped on 17.12: ERR or Delfi may already publish news in simple Estonian. Reconsider later; if it returns, keep the neutrality rule and skip politics.
+
+### Real voices, listening-first and video (author; optional)
+If real speakers can be found: recorded audio, then a listening-first mode with the text hidden at first, and maybe video. A podcast format makes sense only then.
+
+## Audio
+
+### Compare Estonian TTS (author; optional)
+The Neurokõne audio is not good enough for listening-first study. Compare other Estonian TTS on quality, price, licence and terms of use.
+
+## Platform
+
+### Phase 2: accounts and sync (author; required for phase 2)
+See DESIGN 10: email and code, the event log on a server, Resend, a domain, Supabase Cloud or an own API on the Hetzner VPS.
+
+### The app's name and a domain (author; required before phase 2)
+Rejected names and the checking rule are in DESIGN 13. The domain is needed for the Resend sender address.
+
+## Monetization
+
+### Prerequisites (author; optional)
+Accounts are the likely base. Before anything paid: written consent from TartuNLP for the Neurokõne audio, or another TTS; then the payment model.
