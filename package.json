@@ -1,0 +1,35 @@
+{
+  "name": "estonian-ci",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A library of graded Estonian texts with audio for comprehensible input, from A2 to B1",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "import:base": "tsx scripts/import-base.ts",
+    "import:freq": "tsx scripts/import-freq.ts",
+    "aste": "tsx scripts/aste.ts",
+    "words": "tsx scripts/words.ts",
+    "check": "tsx scripts/check.ts",
+    "tts": "tsx scripts/tts.ts",
+    "sync": "tsx scripts/sync.ts",
+    "icons": "tsx scripts/icons.ts"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.1.6",
+    "astro": "7.4.12",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,1451 @@
+{
+  "id": "0007",
+  "title": "Eesti saared",
+  "format": "explainer",
+  "aste": 1,
+  "topics": [
+    "islands",
+    "nature"
+  ],
+  "published": "2026-12-17",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Mis on saar?",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "saar",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See on maa.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "maa",
+          "l": "maa",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Selle ümber on igal pool vesi.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ümber",
+          "l": "ümber",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "igal",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "pool",
+          "l": "pool",
+          "p": "K"
+        },
+        {
+          "f": "vesi",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eestis on palju saari: meres on üle 2300 saare.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Eestis",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "saari",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "meres",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "2300",
+          "l": "2300",
+          "p": "N"
+        },
+        {
+          "f": "saare",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Paljud neist on väga väikesed ja seal ei ela inimesi.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Paljud",
+          "l": "palju",
+          "p": "P"
+        },
+        {
+          "f": "neist",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "väikesed",
+          "l": "väike",
+          "p": "A",
+          "alt": [
+            "väikene"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ela",
+          "l": "elama",
+          "p": "V"
+        },
+        {
+          "f": "inimesi",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõige suuremad saared on Saaremaa, Hiiumaa ja Muhu.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "suuremad",
+          "l": "suurem",
+          "p": "C",
+          "alt": [
+            "suur"
+          ]
+        },
+        {
+          "f": "saared",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Saaremaa",
+          "l": "Saaremaa",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Hiiumaa",
+          "l": "Hiiumaa",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Muhu",
+          "l": "Muhu",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kui saartel elab sada inimest, siis 97 neist elab Saaremaal, Hiiumaal või Muhus.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "saartel",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": "elab",
+          "l": "elama",
+          "p": "V"
+        },
+        {
+          "f": "sada",
+          "l": "sada",
+          "p": "N"
+        },
+        {
+          "f": "inimest",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "J"
+        },
+        {
+          "f": "97",
+          "l": "97",
+          "p": "N"
+        },
+        {
+          "f": "neist",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "elab",
+          "l": "elama",
+          "p": "V"
+        },
+        {
+          "f": "Saaremaal",
+          "l": "Saaremaa",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Hiiumaal",
+          "l": "Hiiumaa",
+          "p": "H"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "Muhus",
+          "l": "Muhu",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Saaremaa on Eesti kõige suurem saar.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Saaremaa",
+          "l": "Saaremaa",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "suurem",
+          "l": "suurem",
+          "p": "C",
+          "alt": [
+            "suur"
+          ]
+        },
+        {
+          "f": "saar",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal elab umbes 31 000 inimest.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "elab",
+          "l": "elama",
+          "p": "V"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "31",
+          "l": "31",
+          "p": "N"
+        },
+        {
+          "f": "000",
+          "l": "000",
+          "p": "N"
+        },
+        {
+          "f": "inimest",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Saaremaal on palju külasid ja ainult üks linn, Kuressaare.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Saaremaal",
+          "l": "Saaremaa",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "külasid",
+          "l": "küla",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "linn",
+          "l": "linn",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kuressaare",
+          "l": "Kuressaare",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Saaremaa ümber on palju väikesi saari.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Saaremaa",
+          "l": "Saaremaa",
+          "p": "H"
+        },
+        {
+          "f": "ümber",
+          "l": "ümber",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "väikesi",
+          "l": "väike",
+          "p": "A",
+          "alt": [
+            "väikene"
+          ]
+        },
+        {
+          "f": "saari",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Suurtele saartele saab sõita praamiga.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Suurtele",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "saartele",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "sõita",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "praamiga",
+          "l": "praam",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Näiteks Hiiumaale sõidab praam iga päev.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Näiteks",
+          "l": "näiteks",
+          "p": "D",
+          "alt": [
+            "näide"
+          ]
+        },
+        {
+          "f": "Hiiumaale",
+          "l": "Hiiumaa",
+          "p": "H"
+        },
+        {
+          "f": "sõidab",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "praam",
+          "l": "praam",
+          "p": "S"
+        },
+        {
+          "f": "iga",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "päev",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Väga külmal talvel on merel paks jää.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "külmal",
+          "l": "külm",
+          "p": "A"
+        },
+        {
+          "f": "talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "merel",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "paks",
+          "l": "paks",
+          "p": "A"
+        },
+        {
+          "f": "jää",
+          "l": "jää",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis saab autoga sõita üle mere saarele.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "autoga",
+          "l": "auto",
+          "p": "S"
+        },
+        {
+          "f": "sõita",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "D"
+        },
+        {
+          "f": "mere",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "saarele",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Selle tee nimi on jäätee.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "tee",
+          "l": "tee",
+          "p": "S"
+        },
+        {
+          "f": "nimi",
+          "l": "nimi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "jäätee",
+          "l": "jäätee",
+          "p": "S",
+          "parts": [
+            "jää",
+            "tee"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Jäätee jaoks on vaja paksu jääd: igal pool üle 22 sentimeetri.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Jäätee",
+          "l": "jäätee",
+          "p": "S",
+          "parts": [
+            "jää",
+            "tee"
+          ]
+        },
+        {
+          "f": "jaoks",
+          "l": "jaoks",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": "paksu",
+          "l": "paks",
+          "p": "A"
+        },
+        {
+          "f": "jääd",
+          "l": "jää",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "igal",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "pool",
+          "l": "pool",
+          "p": "K"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "22",
+          "l": "22",
+          "p": "N"
+        },
+        {
+          "f": "sentimeetri",
+          "l": "sentimeeter",
+          "p": "S",
+          "parts": [
+            "sent",
+            "meeter"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Autod sõidavad jääteel ainult päeval, kui on näha vähemalt 300 meetrit.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Autod",
+          "l": "auto",
+          "p": "S"
+        },
+        {
+          "f": "sõidavad",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "jääteel",
+          "l": "jäätee",
+          "p": "S",
+          "parts": [
+            "jää",
+            "tee"
+          ]
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "päeval",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "näha",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "vähemalt",
+          "l": "vähemalt",
+          "p": "D"
+        },
+        {
+          "f": "300",
+          "l": "300",
+          "p": "N"
+        },
+        {
+          "f": "meetrit",
+          "l": "meeter",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Üks auto sõidab ees, järgmine on vähemalt 250 meetrit taga.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "auto",
+          "l": "auto",
+          "p": "S"
+        },
+        {
+          "f": "sõidab",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "ees",
+          "l": "ees",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "järgmine",
+          "l": "järgmine",
+          "p": "A"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vähemalt",
+          "l": "vähemalt",
+          "p": "D"
+        },
+        {
+          "f": "250",
+          "l": "250",
+          "p": "N"
+        },
+        {
+          "f": "meetrit",
+          "l": "meeter",
+          "p": "S"
+        },
+        {
+          "f": "taga",
+          "l": "taga",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Turvavöö on jääteel lahti.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Turvavöö",
+          "l": "turvavöö",
+          "p": "S",
+          "parts": [
+            "turb",
+            "vöö"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "jääteel",
+          "l": "jäätee",
+          "p": "S",
+          "parts": [
+            "jää",
+            "tee"
+          ]
+        },
+        {
+          "f": "lahti",
+          "l": "lahti",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Külmal talvel viib jäätee näiteks Hiiumaale, Muhusse, Vormsile ja Kihnusse.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Külmal",
+          "l": "külm",
+          "p": "A"
+        },
+        {
+          "f": "talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "viib",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "jäätee",
+          "l": "jäätee",
+          "p": "S",
+          "parts": [
+            "jää",
+            "tee"
+          ]
+        },
+        {
+          "f": "näiteks",
+          "l": "näiteks",
+          "p": "D",
+          "alt": [
+            "näide"
+          ]
+        },
+        {
+          "f": "Hiiumaale",
+          "l": "Hiiumaa",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Muhusse",
+          "l": "Muhu",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vormsile",
+          "l": "Vormsi",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Kihnusse",
+          "l": "Kihnu",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kihnu on väike saar ja seal on neli küla.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Kihnu",
+          "l": "Kihnu",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "saar",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "neli",
+          "l": "neli",
+          "p": "N"
+        },
+        {
+          "f": "küla",
+          "l": "küla",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kihnus sõidavad inimesed kõige rohkem mootorrattaga.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Kihnus",
+          "l": "Kihnu",
+          "p": "H"
+        },
+        {
+          "f": "sõidavad",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "rohkem",
+          "l": "rohkem",
+          "p": "D"
+        },
+        {
+          "f": "mootorrattaga",
+          "l": "mootorratas",
+          "p": "S",
+          "parts": [
+            "mootor",
+            "ratas"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kihnus on oma kultuur.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Kihnus",
+          "l": "Kihnu",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "kultuur",
+          "l": "kultuur",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "2003. aastast on Kihnu kultuur UNESCO nimekirjas.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "2003.",
+          "l": "2003.",
+          "p": "O"
+        },
+        {
+          "f": "aastast",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Kihnu",
+          "l": "Kihnu",
+          "p": "H"
+        },
+        {
+          "f": "kultuur",
+          "l": "kultuur",
+          "p": "S"
+        },
+        {
+          "f": "UNESCO",
+          "l": "Unesco",
+          "p": "H"
+        },
+        {
+          "f": "nimekirjas",
+          "l": "nimekiri",
+          "p": "S",
+          "parts": [
+            "nimi",
+            "kiri"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "saar",
+      "lemma": "saar",
+      "ru": "остров",
+      "en": "island",
+      "kind": "new"
+    },
+    {
+      "form": "ümber",
+      "lemma": "ümber",
+      "ru": "вокруг",
+      "en": "around",
+      "kind": "new"
+    },
+    {
+      "form": "külasid",
+      "lemma": "küla",
+      "ru": "деревня",
+      "en": "village",
+      "kind": "new"
+    },
+    {
+      "form": "praamiga",
+      "lemma": "praam",
+      "ru": "паром",
+      "en": "ferry",
+      "kind": "borrowed"
+    },
+    {
+      "form": "Näiteks",
+      "lemma": "näiteks",
+      "ru": "например",
+      "en": "for example",
+      "kind": "new"
+    },
+    {
+      "form": "vähemalt",
+      "lemma": "vähemalt",
+      "ru": "по меньшей мере, не меньше",
+      "en": "at least",
+      "kind": "new"
+    },
+    {
+      "form": "Turvavöö",
+      "lemma": "turvavöö",
+      "ru": "ремень безопасности",
+      "en": "seat belt",
+      "kind": "extra"
+    },
+    {
+      "form": "mootorrattaga",
+      "lemma": "mootorratas",
+      "ru": "мотоцикл",
+      "en": "motorbike",
+      "kind": "extra"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Millal võib sõita jääteel?",
+      "options": [
+        "Päeval, kui jää on igal pool paks.",
+        "Öösel, kui teel ei ole autosid.",
+        "Ainult siis, kui turvavöö on kinni."
+      ],
+      "answer": 0,
+      "explanation": "Jääteele võib minna ainult päeval ja ainult siis, kui jää on igal pool üle 22 sentimeetri paks."
+    },
+    {
+      "type": "truefalse",
+      "text": "Väikestel saartel elab rohkem inimesi kui Saaremaal, Hiiumaal ja Muhus.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Kui saartel elab sada inimest, siis 97 neist elab kolmel suurel saarel: Saaremaal, Hiiumaal või Muhus."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eesti saared",
+      "url": "https://et.wikipedia.org/wiki/Eesti_saared",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Saaremaa",
+      "url": "https://et.wikipedia.org/wiki/Saaremaa",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Hiiumaa",
+      "url": "https://et.wikipedia.org/wiki/Hiiumaa",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Saaremaa vald",
+      "url": "https://et.wikipedia.org/wiki/Saaremaa_vald",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Heltermaa sadam",
+      "url": "https://et.wikipedia.org/wiki/Heltermaa_sadam",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Kihnu",
+      "url": "https://et.wikipedia.org/wiki/Kihnu",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Jäätee",
+      "url": "https://et.wikipedia.org/wiki/J%C3%A4%C3%A4tee",
+      "site": "Vikipeedia"
+    }
+  ],
+  "audio": {
+    "story": "audio/0007/story.mp3",
+    "timings": "audio/0007/timings.json",
+    "version": "34fbb2a471"
+  }
+}

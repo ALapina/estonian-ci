@@ -1,0 +1,53 @@
+{
+  "about": "Planned texts of the current and earlier batches (DESIGN.md 12 step 2, docs/batch.md). The check treats the planned words of entries with a lower id as introduced, so writers can work in parallel.",
+  "entries": [
+    {
+      "id": "0001", "aste": 1, "format": "story", "topics": ["travel", "italy"], "series": { "id": "rooma", "episode": 1 },
+      "newWords": ["otsustama", "otsus", "võimalus", "kunagi", "lootma", "kutsuma"], "borrowed": [], "colloquial": [], "repeat": [],
+      "characters": ["narrator", "liis", "tanel", "vika"],
+      "idea": "A dark, rainy November evening in Kalamaja. Liis looks at pictures of Rome; she has always wanted to go one day. Tanel has a holiday in January and says: why not now? They hope the tickets are cheap and decide to go. Liis calls Vika and invites her; Vika says yes and asks if there is snow in Rome."
+    },
+    {
+      "id": "0002", "aste": 1, "format": "story", "topics": ["travel", "italy", "money"], "series": { "id": "rooma", "episode": 2 },
+      "newWords": ["hotell", "valik", "võrdlema", "umbes", "soovitama", "keskus"], "borrowed": [], "colloquial": [], "repeat": ["otsustama"],
+      "characters": ["narrator", "liis", "tanel", "vika"],
+      "idea": "Saturday at Liis and Tanel's flat; Vika comes too. They buy plane tickets online and look for a hotel. Many hotels: a big choice. Tanel compares prices; one hotel is cheap but far from the centre, one is in the centre and costs more. Vika's colleague recommends a small hotel near the centre. They decide together. Vika mixes up a word and Liis explains."
+    },
+    {
+      "id": "0003", "aste": 1, "format": "story", "topics": ["travel", "italy", "weather"], "series": { "id": "rooma", "episode": 3 },
+      "newWords": ["kandma", "täis", "jätma", "veidi"], "borrowed": ["kohver", "kraad"], "colloquial": [], "repeat": ["hotell", "umbes"],
+      "characters": ["narrator", "liis", "tanel", "vika"],
+      "idea": "The evening before the trip, packing. In Tallinn it is about minus five degrees; in Rome in January about twelve degrees in the day and three at night, sometimes rain. Liis wants to take many clothes; the suitcase is full. Tanel says what to wear and what to leave at home: a light jacket and an umbrella, not a winter hat. Vika calls: her suitcase is full of shoes."
+    },
+    {
+      "id": "0004", "aste": 1, "format": "story", "topics": ["travel", "transport"], "series": { "id": "rooma", "episode": 4 },
+      "newWords": ["jõudma", "kaotama", "juhtuma", "lõpuks", "õnn"], "borrowed": ["lennujaam"], "colloquial": [], "repeat": ["kohver"],
+      "characters": ["narrator", "liis", "tanel", "vika"],
+      "idea": "Early morning at Tallinn airport. Liis and Tanel arrive in time; Vika is late, the bus is slow. Then Vika cannot find her passport and thinks she has lost it: what happens now? It is in her coat pocket. Luck! Finally all three sit at the gate."
+    },
+    {
+      "id": "0005", "aste": 1, "format": "story", "topics": ["travel", "transport"], "series": { "id": "rooma", "episode": 5 },
+      "newWords": ["tunne", "kõrge", "tõesti", "enam"], "borrowed": ["kartma", "maanduma"], "colloquial": [], "repeat": ["lennujaam", "lootma"],
+      "characters": ["narrator", "liis", "tanel", "vika"],
+      "idea": "The flight. Tanel is a little afraid of flying; the plane goes high, he has a strange feeling. Liis holds his hand, Vika talks about Rome. Over the clouds the sun shines. Tanel is really surprised that he is no longer afraid. The plane lands in Rome; it is warm and green."
+    },
+    {
+      "id": "0006", "aste": 1, "format": "explainer", "topics": ["traditions", "food"],
+      "newWords": ["kirik", "vanem", "eriti", "samuti"], "borrowed": ["jõulud", "päkapikk"], "colloquial": [], "repeat": ["jätma"],
+      "characters": ["narrator"],
+      "idea": "Christmas in Estonia, from the sources: 24 December is a day off since 2005; in many families with children a slipper goes on the windowsill in the evenings before Christmas and a päkapikk brings sweets; päkapikud are jõuluvana's helpers who check whether children behave; a tree in the room; jõuluvana brings gifts and children say a verse; traditional food: verivorst, roast pork, potatoes and sauerkraut, gingerbread; many people go to church and light candles on relatives' graves."
+    },
+    {
+      "id": "0007", "aste": 1, "format": "explainer", "topics": ["islands", "nature"],
+      "newWords": ["saar", "küla", "ümber", "näiteks", "vähemalt"], "borrowed": ["praam"], "colloquial": [], "repeat": ["umbes"],
+      "characters": ["narrator"],
+      "idea": "Estonian islands, from the sources: 2317 sea islands (2020); the biggest are Saaremaa, Hiiumaa and Muhu, where almost all island people live; small islands with one village; people go by ferry or plane; in cold winters ice roads open when the ice is thick enough (over 22 cm), only in daylight, no seat belts; Kihnu, its culture on the UNESCO list since 2003, where motorbikes are common."
+    },
+    {
+      "id": "0008", "aste": 1, "format": "dialogue", "topics": ["food", "everyday"],
+      "newWords": ["proovima", "päris", "tasuma", "vahel", "mõni"], "borrowed": [], "colloquial": ["tsau", "äkki", "lahe"], "repeat": ["soovitama", "valik"],
+      "characters": ["kertu", "anneli", "teenindaja"],
+      "idea": "Two friends, Kertu and Anneli, meet in a café after work. They greet, look at the cakes, the café worker recommends one, they try something new, talk about how often they come here, and pay by card."
+    }
+  ]
+}

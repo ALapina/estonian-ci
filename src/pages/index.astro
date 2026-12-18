@@ -1,0 +1,20 @@
+---
+import Library from '../components/Library';
+import Base from '../layouts/Base.astro';
+import { allTexts, card, FORMAT_LABELS, topics } from '../lib/content';
+import { url } from '../lib/url';
+
+const cards = allTexts().map((t) => card(t, url(`t/${t.id}/`)));
+const topicLabels = Object.fromEntries(topics.map((t) => [t.id, t.en]));
+---
+
+<Base>
+  <h1>Library</h1>
+  <p class="lead">
+    Short Estonian texts for reading practice: stories, dialogues and explainers about Estonia and much else. Each text
+    is graded by Aste, a step of difficulty, and adds a few new words with translations. Start with Aste 1 and read
+    what you like.
+  </p>
+  {cards.length === 0 && <p>The first texts are coming soon.</p>}
+  {cards.length > 0 && <Library client:load cards={cards} topicLabels={topicLabels} formatLabels={FORMAT_LABELS} />}
+</Base>

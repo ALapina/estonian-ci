@@ -1,0 +1,13 @@
+[
+  {
+    "id": "rooma",
+    "title": "Reis Rooma",
+    "summary": {
+      "en": "Liis, her husband Tanel and her friend Vika plan a winter trip from Tallinn to Rome: tickets, packing, the airport, Italian food, the Colosseum, the Vatican and the way home.",
+      "ru": "Лийс, её муж Танель и её подруга Вика собираются зимой из Таллинна в Рим: билеты, чемоданы, аэропорт, итальянская еда, Колизей, Ватикан и дорога домой.",
+      "et": "Liis, tema mees Tanel ja sõbranna Vika sõidavad talvel Tallinnast Rooma: piletid, kohver, lennujaam, Itaalia toit, Colosseum, Vatikan ja tee koju."
+    },
+    "characters": ["liis", "tanel", "vika"],
+    "planned": 10
+  }
+]

@@ -1,0 +1,22 @@
+# dependencies and build output
+node_modules/
+dist/
+.astro/
+
+# local only: TTS segment cache and downloads (DESIGN.md 8)
+.cache/
+private/
+# reviewed .docx files: their tracked changes carry the reviewer's name (DESIGN.md 6.4)
+reviews/
+
+# Python
+.venv/
+__pycache__/
+
+# OS and editors
+.DS_Store
+.idea/
+*.log
+
+# local tool settings
+.claude/

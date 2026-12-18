@@ -1,0 +1,6 @@
+{
+  "narrator": { "name": "Jutustaja", "voice": "peeter", "note": "narrator of stories and explainers" },
+  "liis": { "name": "Liis", "voice": "liivika", "note": "Rome series: Estonian, 32, an art teacher in Tallinn" },
+  "tanel": { "name": "Tanel", "voice": "kalev", "note": "Rome series: Liis's husband, 34, works in the port" },
+  "vika": { "name": "Vika", "voice": "vesta", "note": "Rome series: Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian" }
+}

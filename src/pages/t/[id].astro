@@ -1,0 +1,173 @@
+---
+// A text page (DESIGN.md 5): header with format, Aste, topics, series and review badge; audio; the story;
+// new words; questions; Allikad for explainers; the CEFR make-up; Read and the rating; the audio credit.
+import { existsSync } from 'node:fs';
+import OfflineToggle from '../../components/OfflineToggle';
+import Player from '../../components/Player';
+import Questions from '../../components/Questions';
+import ReadMarks from '../../components/ReadMarks';
+import Base from '../../layouts/Base.astro';
+import {
+  allTexts,
+  characters,
+  FORMAT_LABELS,
+  makeup,
+  paragraphs,
+  reviewed,
+  seriesById,
+  topicById,
+  words,
+  wordsFromOtherTexts,
+} from '../../lib/content';
+import type { NewWord, TextEntry } from '../../lib/types';
+import { url } from '../../lib/url';
+
+export function getStaticPaths() {
+  return allTexts().map((text) => ({ params: { id: text.id }, props: { text } }));
+}
+
+interface Props {
+  text: TextEntry;
+}
+
+const { text } = Astro.props;
+// A text written before its audio is generated has no files yet, so the build checks for them.
+const storyAudio = text.audio && existsSync(`public/${text.audio.story}`) ? text.audio.story : null;
+const series = text.series ? seriesById.get(text.series.id) : undefined;
+const isReviewed = reviewed(text);
+const count = words(text);
+const mix = makeup(text);
+const others = wordsFromOtherTexts(text);
+const nameOf = (speaker: string) => text.cast?.[speaker]?.name ?? characters[speaker]?.name ?? speaker;
+const date = (iso: string) => iso.split('-').reverse().join('.');
+
+// Neighbouring episodes of the series.
+const episodes = series ? allTexts().filter((t) => t.series?.id === series.id).sort((a, b) => a.series!.episode - b.series!.episode) : [];
+const at = episodes.findIndex((t) => t.id === text.id);
+const prev = at > 0 ? episodes[at - 1] : undefined;
+const next = at >= 0 ? episodes[at + 1] : undefined;
+
+const KIND: Record<NewWord['kind'], string | null> = { new: null, borrowed: null, colloquial: 'colloq.', extra: null };
+// Audio URLs carry the recording's version, so a regenerated MP3 is never served from an old offline copy.
+const audioUrl = (path: string) => `${url(path)}${text.audio?.version ? `?v=${text.audio.version}` : ''}`;
+const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audioUrl(text.audio.story), audioUrl(text.audio.timings)] : [])];
+---
+
+<Base title={text.title} audio={!!storyAudio}>
+  <article class={`text text-${text.format}`}>
+    <p class="kicker">
+      {FORMAT_LABELS[text.format]} · Aste {text.aste} · {count} words
+      {series && text.series && <> · <a href={url(`s/${series.id}/`)} lang="et">{series.title}</a>, episode {text.series.episode}</>}
+    </p>
+    <h1 lang="et">{text.title}</h1>
+    <p class="tags">
+      {text.topics.map((id) => <span class="tag">{topicById.get(id)?.en ?? id}</span>)}
+      {
+        isReviewed ? (
+          <span class="badge badge-reviewed" lang="et" title="Checked by a person">Kontrollitud {date(text.review!.date)}</span>
+        ) : (
+          <span class="badge badge-ai" lang="et" title="Written by AI, not yet checked by a person">AI-tekst, ülevaatamata</span>
+        )
+      }
+    </p>
+
+    {
+      storyAudio && (
+        <div class="player">
+          <Player client:load src={audioUrl(storyAudio)} label="Audio" />
+        </div>
+      )
+    }
+
+    <div class="story" lang="et">
+      {
+        paragraphs(text).map((p) =>
+          text.format === 'dialogue' ? (
+            <p class="line">
+              <span class="speaker">{nameOf(p[0]!.seg.speaker)}:</span>{' '}
+              {p.map(({ seg, index }) => <span data-seg={index}>{seg.text} </span>)}
+            </p>
+          ) : (
+            <p>{p.map(({ seg, index }) => <span data-seg={index}>{seg.text} </span>)}</p>
+          ),
+        )
+      }
+    </div>
+
+    {
+      text.newWords.length > 0 && (
+        <section class="new-words" aria-labelledby="new-words-h">
+          <h2 id="new-words-h">New words</h2>
+          <ul>
+            {text.newWords.map((w) => (
+              <li>
+                <span class="et" lang="et">{w.form}</span>
+                {w.form.toLowerCase() !== w.lemma && (
+                  <>
+                    {' ← '}
+                    <span lang="et">{w.lemma}</span>
+                  </>
+                )}
+                {' — '}
+                {KIND[w.kind] && <span class="kind">{KIND[w.kind]} </span>}
+                <span lang="en">{w.en}</span>
+                <span class="sep"> · </span>
+                <span lang="ru">{w.ru}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      others.length > 0 && (
+        <details class="other-words">
+          <summary>Words from other texts ({others.length})</summary>
+          <ul>
+            {others.map((o) => (
+              <li>
+                <span lang="et">{o.lemma}</span> — <span lang="en">{o.entry.en}</span>
+                <span class="sep"> · </span>
+                <span lang="ru">{o.entry.ru}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )
+    }
+
+    {text.questions.length > 0 && <Questions client:visible textId={text.id} questions={text.questions} />}
+
+    {
+      text.sources.length > 0 && (
+        <section class="sources" aria-labelledby="sources-h">
+          <h2 id="sources-h" lang="et">Allikad</h2>
+          <ul>
+            {text.sources.map((s) => (
+              <li>
+                <a href={s.url} lang="et" rel="noopener">{s.title}</a> <span class="site">({s.site})</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <p class="makeup" title="Share of the story's words by etLex level; names and numbers left out">
+      Words by level: A1 {mix.A1}% · A2 {mix.A2}% · B1 {mix.B1}% · other {mix.other}%
+    </p>
+
+    <ReadMarks client:load id={text.id} words={count} />
+    <OfflineToggle client:idle files={offlineFiles} />
+  </article>
+
+  {
+    series && (prev || next) && (
+      <nav class="pager" aria-label="Episodes">
+        {prev ? <a href={url(`t/${prev.id}/`)}>← Episode {prev.series!.episode}</a> : <span />}
+        {next ? <a href={url(`t/${next.id}/`)}>Episode {next.series!.episode} →</a> : <span />}
+      </nav>
+    )
+  }
+</Base>

@@ -1,0 +1,47 @@
+---
+// Voice samples (DESIGN.md 3.4). The author listens and may change the mapping in content/characters.json.
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../layouts/Base.astro';
+import { characters } from '../lib/content';
+import { url } from '../lib/url';
+
+interface Sample {
+  id: string;
+  name: string;
+  voice: string;
+  sentence: string;
+  file: string;
+}
+
+const indexFile = path.join(process.cwd(), 'public/audio/voices/index.json');
+const samples: Sample[] = fs.existsSync(indexFile) ? JSON.parse(fs.readFileSync(indexFile, 'utf8')) : [];
+const sampleById = new Map(samples.map((s) => [s.id, s]));
+---
+
+<Base title="Voices">
+  <h1>Voices</h1>
+  <p class="lead">
+    The voices are synthesised by Neurokõne (TartuNLP). Each recurring character keeps one voice, and no two speakers
+    of one text share a voice.
+  </p>
+  <ul class="voices">
+    {
+      Object.entries(characters).map(([id, c]) => {
+        const s = sampleById.get(id);
+        return (
+          <li>
+            <strong lang="et">{c.name}</strong> · {c.note ?? id} · voice <code>{c.voice}</code>
+            {s && (
+              <>
+                <div lang="et">{s.sentence}</div>
+                <audio controls preload="none" src={url(s.file)} />
+              </>
+            )}
+          </li>
+        );
+      })
+    }
+  </ul>
+  {samples.length === 0 && <p>Voice samples have not been generated yet.</p>}
+</Base>

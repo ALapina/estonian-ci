@@ -1,0 +1,64 @@
+---
+import '../styles/global.css';
+import { url } from '../lib/url';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Pages with audio credit the voices in the footer (DESIGN.md 8). */
+  audio?: boolean;
+}
+
+const {
+  title,
+  description = 'Short graded Estonian texts with audio for comprehensible input, from A2 to B1.',
+  audio = false,
+} = Astro.props;
+const APP = 'Estonian CI';
+const fullTitle = title ? `${title} · ${APP}` : APP;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0f5ca8" />
+    <link rel="manifest" href={url('manifest.webmanifest')} />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={url('icons/favicon-32.png')} sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href={url('icons/apple-touch-icon.png')} />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content={APP} />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>{fullTitle}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href={url()}>{APP}</a>
+      <nav aria-label="Sections">
+        <a href={url()}>Library</a>
+        <a href={url('about/')}>About</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      {audio && <p lang="et">Heli: Neurokõne (TartuNLP)</p>}
+      <p>
+        Free and non-commercial. Texts CC BY-NC-SA 4.0. <a href={url('about/')}>About, sources and privacy</a>.
+      </p>
+    </footer>
+    {
+      import.meta.env.PROD && (
+        <script is:inline define:vars={{ sw: url('sw.js'), scope: url() }}>
+          if ('serviceWorker' in navigator) navigator.serviceWorker.register(sw, { scope }).catch(() => {});
+        </script>
+      )
+    }
+  </body>
+</html>

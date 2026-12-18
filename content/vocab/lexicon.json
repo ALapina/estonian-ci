@@ -1,0 +1,350 @@
+{
+  "enam": {
+    "ru": "больше (не)",
+    "en": "(not) any more",
+    "kind": "new",
+    "introducedIn": "0005"
+  },
+  "eriti": {
+    "ru": "особенно",
+    "en": "especially",
+    "kind": "new",
+    "introducedIn": "0006"
+  },
+  "hotell": {
+    "ru": "гостиница, отель",
+    "en": "hotel",
+    "kind": "new",
+    "introducedIn": "0002"
+  },
+  "juhtuma": {
+    "ru": "случаться",
+    "en": "to happen",
+    "kind": "new",
+    "introducedIn": "0004"
+  },
+  "jõudma": {
+    "ru": "добираться, успевать",
+    "en": "to get to, to arrive (in time)",
+    "kind": "new",
+    "introducedIn": "0004"
+  },
+  "jõulud": {
+    "ru": "Рождество",
+    "en": "Christmas",
+    "kind": "borrowed",
+    "introducedIn": "0006"
+  },
+  "jätma": {
+    "ru": "оставлять",
+    "en": "to leave (behind)",
+    "kind": "new",
+    "introducedIn": "0003"
+  },
+  "kandma": {
+    "ru": "носить (одежду); нести",
+    "en": "to wear; to carry",
+    "kind": "new",
+    "introducedIn": "0003"
+  },
+  "kaotama": {
+    "ru": "терять",
+    "en": "to lose",
+    "kind": "new",
+    "introducedIn": "0004"
+  },
+  "kartma": {
+    "ru": "бояться",
+    "en": "to be afraid",
+    "kind": "borrowed",
+    "introducedIn": "0005"
+  },
+  "keskus": {
+    "ru": "центр",
+    "en": "centre",
+    "kind": "new",
+    "introducedIn": "0002"
+  },
+  "king": {
+    "ru": "туфли",
+    "en": "shoes",
+    "kind": "extra",
+    "introducedIn": "0003"
+  },
+  "kingitus": {
+    "ru": "подарок",
+    "en": "present, gift",
+    "kind": "extra",
+    "introducedIn": "0006"
+  },
+  "kirik": {
+    "ru": "церковь",
+    "en": "church",
+    "kind": "new",
+    "introducedIn": "0006"
+  },
+  "kohver": {
+    "ru": "чемодан",
+    "en": "suitcase",
+    "kind": "borrowed",
+    "introducedIn": "0003"
+  },
+  "kraad": {
+    "ru": "градус",
+    "en": "degree",
+    "kind": "borrowed",
+    "introducedIn": "0003"
+  },
+  "kunagi": {
+    "ru": "когда-нибудь",
+    "en": "some day, ever",
+    "kind": "new",
+    "introducedIn": "0001"
+  },
+  "kutsuma": {
+    "ru": "приглашать, звать",
+    "en": "to invite",
+    "kind": "new",
+    "introducedIn": "0001"
+  },
+  "kõrge": {
+    "ru": "высокий",
+    "en": "high",
+    "kind": "new",
+    "introducedIn": "0005"
+  },
+  "küla": {
+    "ru": "деревня",
+    "en": "village",
+    "kind": "new",
+    "introducedIn": "0007"
+  },
+  "lahe": {
+    "ru": "классно, клёво",
+    "en": "cool",
+    "kind": "colloquial",
+    "introducedIn": "0008"
+  },
+  "lennujaam": {
+    "ru": "аэропорт",
+    "en": "airport",
+    "kind": "borrowed",
+    "introducedIn": "0004"
+  },
+  "lootma": {
+    "ru": "надеяться",
+    "en": "to hope",
+    "kind": "new",
+    "introducedIn": "0001"
+  },
+  "lõpuks": {
+    "ru": "наконец",
+    "en": "finally, at last",
+    "kind": "new",
+    "introducedIn": "0004"
+  },
+  "maanduma": {
+    "ru": "приземляться",
+    "en": "to land",
+    "kind": "borrowed",
+    "introducedIn": "0005"
+  },
+  "mootorratas": {
+    "ru": "мотоцикл",
+    "en": "motorbike",
+    "kind": "extra",
+    "introducedIn": "0007"
+  },
+  "mõni": {
+    "ru": "некоторый, какой-нибудь",
+    "en": "some",
+    "kind": "new",
+    "introducedIn": "0008"
+  },
+  "näiteks": {
+    "ru": "например",
+    "en": "for example",
+    "kind": "new",
+    "introducedIn": "0007"
+  },
+  "otsus": {
+    "ru": "решение",
+    "en": "decision",
+    "kind": "new",
+    "introducedIn": "0001"
+  },
+  "otsustama": {
+    "ru": "решать",
+    "en": "to decide",
+    "kind": "new",
+    "introducedIn": "0001"
+  },
+  "pilv": {
+    "ru": "облако",
+    "en": "cloud",
+    "kind": "extra",
+    "introducedIn": "0005"
+  },
+  "praam": {
+    "ru": "паром",
+    "en": "ferry",
+    "kind": "borrowed",
+    "introducedIn": "0007"
+  },
+  "proovima": {
+    "ru": "пробовать",
+    "en": "to try",
+    "kind": "new",
+    "introducedIn": "0008"
+  },
+  "päkapikk": {
+    "ru": "рождественский гном",
+    "en": "Christmas elf",
+    "kind": "borrowed",
+    "introducedIn": "0006"
+  },
+  "päris": {
+    "ru": "довольно, вполне",
+    "en": "quite, pretty",
+    "kind": "new",
+    "introducedIn": "0008"
+  },
+  "saar": {
+    "ru": "остров",
+    "en": "island",
+    "kind": "new",
+    "introducedIn": "0007"
+  },
+  "salm": {
+    "ru": "стишок",
+    "en": "short verse, rhyme",
+    "kind": "extra",
+    "introducedIn": "0006"
+  },
+  "samuti": {
+    "ru": "также, тоже",
+    "en": "also, likewise",
+    "kind": "new",
+    "introducedIn": "0006"
+  },
+  "soovitama": {
+    "ru": "советовать, рекомендовать",
+    "en": "to recommend",
+    "kind": "new",
+    "introducedIn": "0002"
+  },
+  "suss": {
+    "ru": "тапочек",
+    "en": "slipper",
+    "kind": "extra",
+    "introducedIn": "0006"
+  },
+  "tasuma": {
+    "ru": "платить",
+    "en": "to pay",
+    "kind": "new",
+    "introducedIn": "0008"
+  },
+  "tsau": {
+    "ru": "привет; пока",
+    "en": "hi; bye",
+    "kind": "colloquial",
+    "introducedIn": "0008"
+  },
+  "tunne": {
+    "ru": "чувство, ощущение",
+    "en": "feeling",
+    "kind": "new",
+    "introducedIn": "0005"
+  },
+  "turvavöö": {
+    "ru": "ремень безопасности",
+    "en": "seat belt",
+    "kind": "extra",
+    "introducedIn": "0007"
+  },
+  "tõesti": {
+    "ru": "правда, действительно",
+    "en": "really",
+    "kind": "new",
+    "introducedIn": "0005"
+  },
+  "täis": {
+    "ru": "полный",
+    "en": "full",
+    "kind": "new",
+    "introducedIn": "0003"
+  },
+  "umbes": {
+    "ru": "примерно, около",
+    "en": "about, around",
+    "kind": "new",
+    "introducedIn": "0002"
+  },
+  "vahel": {
+    "ru": "иногда",
+    "en": "sometimes",
+    "kind": "new",
+    "introducedIn": "0008"
+  },
+  "valik": {
+    "ru": "выбор",
+    "en": "choice",
+    "kind": "new",
+    "introducedIn": "0002"
+  },
+  "vanem": {
+    "ru": "родитель",
+    "en": "parent",
+    "kind": "new",
+    "introducedIn": "0006"
+  },
+  "veidi": {
+    "ru": "немного, слегка",
+    "en": "a little, slightly",
+    "kind": "new",
+    "introducedIn": "0003"
+  },
+  "vihmavari": {
+    "ru": "зонт",
+    "en": "umbrella",
+    "kind": "extra",
+    "introducedIn": "0003"
+  },
+  "võimalus": {
+    "ru": "возможность",
+    "en": "chance, opportunity",
+    "kind": "new",
+    "introducedIn": "0001"
+  },
+  "võrdlema": {
+    "ru": "сравнивать",
+    "en": "to compare",
+    "kind": "new",
+    "introducedIn": "0002"
+  },
+  "vähemalt": {
+    "ru": "по меньшей мере, не меньше",
+    "en": "at least",
+    "kind": "new",
+    "introducedIn": "0007"
+  },
+  "õnn": {
+    "ru": "удача; счастье",
+    "en": "luck; happiness",
+    "kind": "new",
+    "introducedIn": "0004"
+  },
+  "äkki": {
+    "ru": "может, а может",
+    "en": "maybe, how about",
+    "kind": "colloquial",
+    "introducedIn": "0008"
+  },
+  "ümber": {
+    "ru": "вокруг",
+    "en": "around",
+    "kind": "new",
+    "introducedIn": "0007"
+  }
+}

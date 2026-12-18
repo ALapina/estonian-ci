@@ -1,0 +1,59 @@
+# Writing a text
+
+You write one text from one entry of `content/plan.json`. The text must be readable on first reading by someone who knows the A1 vocabulary and the earlier Aste, and it teaches the entry's new words through the situation. Background: DESIGN.md sections 3 (content), 4 (difficulty), 5 (the text page) and 6 (quality).
+
+## Inputs
+
+- The plan entry: `id`, `aste`, `format`, `topics`, `series`, `newWords`, `borrowed`, `colloquial`, `repeat`, `characters`, `idea`. The file is `content/texts/<id>.json`, shaped as `TextEntry` in `src/lib/types.ts`.
+- A series episode: read `series/<id>.md` first, and the episodes before yours in `content/texts/`.
+- An explainer: read two to four reliable sources before writing (Estonian Wikipedia, ERR, EKI, museum sites, Visit Estonia). Every factual statement must be supported by one of them.
+- `content/characters.json`: recurring characters and their voices.
+
+## Known words
+
+A text of Aste k counts as known: every etLex A1 lemma; the lemmas of Aste 1 to k-1 (`content/vocab/aste.json`); the new words of earlier texts (lower id, Aste up to k), including the planned words of earlier entries in `content/plan.json`; borrowed and colloquial words introduced by any earlier text; and the names of characters. Compounds of known words count as known (`laua` + `lamp`). `pnpm words --find <lemma>` shows the level and Aste of any word; `pnpm check <id>` lists every unknown word with its Aste, so run it early and often.
+
+Vabamorf sometimes picks the wrong reading, and the check then reports a known word as unknown. Rephrase rather than gloss. Seen so far: *üle jää* read as the verb *jääma*; *arvutist* read as *arvutis*; the partitive *jõule* read as *jõud* (write *jõulusid*); *tasud* (you pay) read as the noun *tasu*; a sentence-initial *Päkapikke* read as a name; *kõrgel* is its own adverb lemma (B1), not a form of *kõrge*. Comparatives and superlatives count as their positive (*soojem* is known when *soe* is), and *näiteks* is its own lemma.
+
+## The story
+
+- Length and grammar follow the curve (DESIGN.md 4.2): Aste 1 is 120-200 words, present tense, simple main clauses (a character's line may use a short simple past, *Ma kaotasin passi!*; the narration stays in the present); Aste 2-3 add the past tense and clauses with *et* and *kui*; and so on. Dialogues take the lower part of the range, stories the middle, explainers the upper part. `pnpm check` prints the exact range.
+- New words. Each planned word (`newWords`, `borrowed`, `colloquial`) appears at least twice, the first time in a sentence whose situation shows its meaning. Use them naturally, in different forms.
+- Words to repeat. Every lemma in `repeat` appears at least once.
+- Unplanned unknown words: at most 2% of the story's tokens (3 in a 150-word text). Proper names and numbers do not count. Each one gets a glossary line with kind `extra`. Prefer a known word whenever one exists.
+- Colloquial words only from `content/vocab/konekeel.json`, at most 3 new ones per text, glossed with kind `colloquial`. An interjection that is not on the list is not allowed: add it to the list first (with Russian and English) or drop it.
+- Estonian quality. Write natural Estonian, not a translation: no calques from English or Russian. Short sentences at low Aste. Use Estonian quotes „…“.
+- Segments. One segment is one sentence of narration (speaker `narrator`) or one line of a character (speaker = the character id). In a story, a spoken line is its own segment and the attribution is a narrator segment: `„Tere!“` (liis) + `ütleb Liis.` (narrator). In a dialogue there is no narrator: every paragraph is one speaker's turn, and the page shows the speaker's name before it. `para` numbers paragraphs from 0; a new speaker starts a new paragraph.
+- Voices. Recurring characters keep their voices from `content/characters.json`. A side character goes in `cast` with a name and a voice that no other speaker of the text uses. Voices: men albert, indrek, meelis, tambet (peeter is the narrator, kalev is Tanel); women kylli, mari (liivika is Liis, vesta is Vika).
+- A series stays consistent with `series/<id>.md` and earlier episodes. Vika is learning Estonian: her small mix-ups may show what a Russian-speaking reader finds hard, explained simply by Liis or Tanel.
+- Neutrality: no real politicians or parties by name, no opinions on current politics. Offices may be named.
+
+## Glossary
+
+`newWords` has one line per planned word and per unplanned unknown word:
+- `form`: as it first appears in the story; `lemma`: lower case, as `pnpm words --find` or the check shows it (verbs in -ma);
+- `ru` and `en`: our translations for the meaning in this text, short (one to three words), the Russian in the form a Russian speaker expects (a verb in the infinitive, a noun in the nominative);
+- `kind`: `new`, `borrowed`, `colloquial` or `extra`.
+
+## Questions
+
+Two or three questions in Estonian, at the level of the text:
+- `choice`: exactly three options, one correct, the others plausible for someone who skimmed;
+- `truefalse`: options exactly `["õige", "vale"]`.
+
+Questions paraphrase the text rather than quote it: the answer must not be findable by matching words (the check warns when a question shares five or more words in a row with the story). Every question has exactly one defensible answer. The `explanation` says in one or two simple Estonian sentences why the answer is right.
+
+## Allikad
+
+`sources`: required for explainers; optional for stories with real details (the Colosseum, a custom). Each entry has the `title` as the source titles itself, the `url` (https) and the `site` ("Vikipeedia", "ERR"). Only sources you actually read and that support the text.
+
+## Other fields
+
+- `title`: short, Estonian, at the text's level.
+- `topics`: ids from `content/topics.json`; `series`: `{ "id", "episode" }` for an episode.
+- `published`: today's date, ISO.
+- `review` and `audio` are set by scripts, never by hand.
+
+## Done
+
+Run `uv run scripts/lemmatize.py --texts <id>`, then `pnpm check <id>`. The text is done when the check prints `<id> ok`; read the `~` warnings too and fix what they point at.

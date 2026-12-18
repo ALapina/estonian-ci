@@ -1,0 +1,108 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 70.532,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 1.144
+      },
+      {
+        "segment": 1,
+        "start": 1.444,
+        "end": 4.288
+      },
+      {
+        "segment": 2,
+        "start": 4.588,
+        "end": 7.201
+      },
+      {
+        "segment": 3,
+        "start": 7.501,
+        "end": 9.765
+      },
+      {
+        "segment": 4,
+        "start": 10.065,
+        "end": 12.967
+      },
+      {
+        "segment": 5,
+        "start": 13.267,
+        "end": 15.694
+      },
+      {
+        "segment": 6,
+        "start": 16.394,
+        "end": 17.856
+      },
+      {
+        "segment": 7,
+        "start": 18.156,
+        "end": 19.77
+      },
+      {
+        "segment": 8,
+        "start": 20.07,
+        "end": 21.533
+      },
+      {
+        "segment": 9,
+        "start": 22.233,
+        "end": 28.835
+      },
+      {
+        "segment": 10,
+        "start": 29.535,
+        "end": 32.529
+      },
+      {
+        "segment": 11,
+        "start": 33.229,
+        "end": 43.206
+      },
+      {
+        "segment": 12,
+        "start": 43.906,
+        "end": 46.449
+      },
+      {
+        "segment": 13,
+        "start": 46.749,
+        "end": 48.154
+      },
+      {
+        "segment": 14,
+        "start": 48.854,
+        "end": 49.98
+      },
+      {
+        "segment": 15,
+        "start": 50.68,
+        "end": 55.448
+      },
+      {
+        "segment": 16,
+        "start": 56.148,
+        "end": 59.397
+      },
+      {
+        "segment": 17,
+        "start": 60.097,
+        "end": 63.798
+      },
+      {
+        "segment": 18,
+        "start": 64.498,
+        "end": 65.497
+      },
+      {
+        "segment": 19,
+        "start": 66.197,
+        "end": 70.282
+      }
+    ]
+  }
+}

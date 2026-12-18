@@ -1,0 +1,30 @@
+[
+  {
+    "id": "narrator",
+    "name": "Jutustaja",
+    "voice": "peeter",
+    "sentence": "Täna on esmaspäev. Ilm on ilus ja päike paistab.",
+    "file": "audio/voices/narrator.mp3"
+  },
+  {
+    "id": "liis",
+    "name": "Liis",
+    "voice": "liivika",
+    "sentence": "Tere! Mina olen Liis. Ma olen kunstiõpetaja.",
+    "file": "audio/voices/liis.mp3"
+  },
+  {
+    "id": "tanel",
+    "name": "Tanel",
+    "voice": "kalev",
+    "sentence": "Tere! Mina olen Tanel. Ma töötan sadamas.",
+    "file": "audio/voices/tanel.mp3"
+  },
+  {
+    "id": "vika",
+    "name": "Vika",
+    "voice": "vesta",
+    "sentence": "Tere! Mina olen Vika. Ma õpin eesti keelt.",
+    "file": "audio/voices/vika.mp3"
+  }
+]

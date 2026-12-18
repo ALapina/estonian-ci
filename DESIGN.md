@@ -91,7 +91,7 @@ Aste is the difficulty of a **text**. It is not the reader's level, which is Tas
 
 | Aste | Story length (words) | New words per text | Grammar |
 |---|---|---|---|
-| 1 | 120-200 | 5-6 | present tense, simple sentences |
+| 1 | 120-200 | 5-6 | present tense, simple sentences; in characters' lines also a short simple past (*kaotasin*, *tulid*) |
 | 2-3 | 200-300 | 6-8 | past tense, clauses with *et*, *kui* |
 | 4-5 | 300-400 | 7-8 | impersonal *-takse/-ti*, *peab*, *võib*, conditional *-ks* |
 | 6-7 | 400-500 | 8-10 | complex sentences, *-des*, *-mata* |
@@ -165,12 +165,12 @@ AI can state invented dates and details with confidence, so every explainer rest
 
 ### 6.4 Human review
 
-An Estonian teacher reviews texts when she has time. The reviewer may change later. The site never names the reviewer, not even by role, and the public repository does not hold her name either.
+A person reviews texts when there is time; the reviewer may change later. The site and the public repository never name the reviewer, not even by role.
 
 Workflow:
 1. A script exports a batch to `.docx`: the Estonian texts and questions only, no translations.
 2. The author uploads it to Google Drive, opens it as a Google Doc and shares it with the reviewer.
-3. The reviewer edits in Suggesting mode and writes "✓" in the heading of every text she has checked.
+3. The reviewer edits in Suggesting mode and writes "✓" in the heading of every checked text.
 4. The author downloads the document as `.docx`, where the suggestions become tracked changes, and puts it in `reviews/`.
 5. The agent applies the changes, regenerates the audio of the changed segments only, and marks the texts with "✓" as reviewed with the date.
 
@@ -292,7 +292,7 @@ Phase 2, decided so far:
 - Code: MIT.
 - Texts, translations, questions and audio: CC BY-NC-SA 4.0. Others may copy and adapt with credit, not commercially, and must share adaptations under the same licence. The author keeps the copyright and may use the texts commercially herself. The licence matches the Neurokõne voice model. Texts already published under it cannot be withdrawn from it; new texts may get another licence.
 - Base vocabulary: etLex lists of the Eesti Keele Instituut, CC BY 4.0, credited.
-- Frequency list: Eesti keele ühendkorpus 2021 lemma frequencies, Eesti Keele Instituut, CC BY, credited.
+- Frequency list: Eesti keele ühendkorpus 2021 lemma frequencies, Eesti Keele Instituut, CC BY, credited (the licence is not fully verified, section 13).
 - Before any monetization: TartuNLP's written consent for the audio, or another TTS (BACKLOG).
 
 ## 12. How a batch is made
@@ -305,13 +305,14 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 5. AI review (section 6.2); fix and recheck.
 6. Audio.
 7. Update the lexicon and the series memory; build; report to the author in Russian.
-8. When the author asks: the review export for the teacher, and commit and push.
+8. When the author asks: the review export, and commit and push.
 
 ## 13. Open questions
 
 - The app's name and a domain. Checked and rejected on 17.12: Saan aru (saanaru.com is a language-learning service), Keel selgeks (a textbook), Lugemik and Lugemisnurk (generic words). Loeme is taken by an unrelated iOS app; Jutukas is close to the Tallinn language school Jutukas Papagoi. A name counts as free only after an extended search, `.com` and `.ee`, App Store, Google Play and GitHub all come back empty.
 - Whether dialogues need a spoken-language frequency list too (OpenSubtitles, FrequencyWords `et_50k`, CC BY-SA, word forms to be lemmatised), if colloquial words come too late with the EKI list. Decide after the first dialogues.
 - The phase 2 backend: Supabase Cloud or an own API on Hetzner.
+- The licence of the frequency list (not verified). Its metashare.ut.ee record gives "CC - BY" in the licence field, while the page footer links CC BY-NC-SA 3.0, which may concern only the record's text. Either way our use is credited and non-commercial; before any monetization, ask EKI. Cite as: Hein, Indrek 2022. Eesti keele ühendkorpuse 2021 lemmade ja sõnavormide sagedusloendid. Eesti Keele Instituut. DOI: 10.15155/3-00-0000-0000-0000-08D1FL.
 
 ## 14. Decision log
 
@@ -327,7 +328,7 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 16.12 | author | Topics: Estonia, travel, and a wide range proposed by the agent; texts on request |
 | 16.12 | author | Formats: stories and series, dialogues, explainers; simple news was added and dropped on 17.12; no podcast |
 | 16.12 | author | PWA on iPhone and Android, no app store; minimal design |
-| 16.12 | author | A teacher reviews texts; the site shows that a text was reviewed |
+| 16.12 | author | A person reviews texts, never named, not even by role; the site shows that a text was reviewed |
 | 16.12 | author | All A1 words count as known; new words start at A2; vocabulary from etLex (Sõnaveeb teacher tools) |
 | 16.12 | author | Words read instead of active reading time |
 | 16.12 | author | Accounts and sync between phone and computer, with local progress for readers without an account; a possible base for monetization |
@@ -363,3 +364,23 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 17.12 | author | B1 steps sized like A2 by texts: about 25 texts, about 225 lemmas, Aste 8-20 |
 | 17.12 | agent | Event log as the state model, so manual sync and later server sync merge without conflicts |
 | 17.12 | agent | Sign-in by code rather than magic link, because of PWA storage on iOS |
+| 17.12 | agent | Text ids are four-digit numbers in order of writing (`0001`), never reused; the library sorts by Aste, not by id |
+| 17.12 | agent | Aste split (`pnpm aste`): lemmas compared in lower case, counts summed over case variants; a lemma already on a lower level stays there (17 in A2, 23 in B1). The corpus list counts single words only, so the multiword lemmas (21 in A2, 204 in B1, mostly particle verbs) are spread evenly over the steps of their level, more frequent words first. Result: Aste 1-6 have 145 lemmas, Aste 7 152; Aste 8-19 about 212, Aste 20 230 |
+| 17.12 | agent | Only the corpus counts of our lemmas are committed (`content/vocab/frequency.json`); the 17 MB list stays in `.cache/` |
+| 17.12 | agent | Known words inside an Aste: the new words of earlier texts (lower id) of that Aste or below count as known; unplanned (`extra`) words do not. The planned words of earlier `content/plan.json` entries count too, so a batch is written in parallel |
+| 17.12 | agent | Lengths by format: dialogues take the lower 60% of the Aste's range, stories the middle 60%, explainers the upper 60% (Aste 1: 120-168, 136-184, 152-200) |
+| 17.12 | agent | New and borrowed words together fill the curve's number of new words; colloquial words come on top, at most 3 a text; every planned word, colloquial ones included, occurs at least twice. A choice question has exactly three options |
+| 17.12 | agent | The kõnekeel list starts with 29 words in `content/vocab/konekeel.json`; okei, ju, vist, jah, aitäh, tere and appi are etLex A1 and so known from the start |
+| 17.12 | agent | Voices: narrator peeter, Liis liivika, Tanel kalev, Vika vesta. Rome series details beyond 3.4 (Vika a hairdresser in Lasnamäe who met Liis at her evening drawing class, Kalamaja, five days in January) are marked "agent" in `series/rooma.md` |
+| 17.12 | agent | Phase 0 already stores the event log (localStorage key `estonian-ci`, events read, undo, rate, answer, speed) and shows Read, Read again once a day, the reread count and the total of words read; Progress, export and import stay in phase 1 |
+| 17.12 | agent | Until the interface switch of phase 1, the glossary shows both the English and the Russian translation |
+| 17.12 | agent | Text page extra: "Words from other texts", the non-A1 words of the story that other texts introduced, with translations from the lexicon, for readers who start anywhere |
+| 17.12 | agent | Dialogues have no narrator: every paragraph is one speaker's turn and the page shows the name |
+| 17.12 | agent | PWA: the service worker is written at build time; it precaches the app shell, keeps every page read once (network-first), and serves texts saved with "Save text and audio for offline" from their own cache, with byte ranges for Safari. Icons are drawn by `pnpm icons`. The installed app is called "Estonian CI" until the app has a name |
+| 17.12 | agent | The review badge stores the date and a hash of title, story and questions; any change drops the badge. `reviews/` is gitignored, because tracked changes in the reviewed `.docx` carry the reviewer's name |
+| 17.12 | agent | Phase 0 also has the Series page and the voice samples page; both cost little and the author can hear the agent's voice choices |
+| 17.12 | agent | A borrowed word may come from outside etLex (beyond B1, e.g. päkapikk): a topic word that a text cannot do without counts as borrowed, not as an extra |
+| 17.12 | agent | Lemmatiser and check: a compound part counts as known when its plural-only lemma is known (jõulu- in jõuluvana from jõulud); a comparative or superlative carries its positive (soojem → soe, parem → hea); adverbs that etLex lists but Vabamorf reads as a case form get their own lemma (näiteks, not näide) |
+| 17.12 | agent | Side characters of one text (a dialogue's café friends) live in the text's `cast` with their own voices, never a voice of the narrator or of a series character |
+| 17.12 | agent | Audio URLs carry `?v=<hash of MP3 and timings>` (set by `pnpm sync`): a text whose audio was regenerated is never played from an old offline copy; the offline button then says the copy is out of date, and saving again drops the old recording |
+| 18.12 | author | Aste 1 allows a short simple past in characters' lines (*kaotasin*, *tulid*); the narration of stories and explainers stays in the present tense |
