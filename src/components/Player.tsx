@@ -2,12 +2,12 @@
 // YouTube-style speed menu. The speed is shared by every player and saved in the event log.
 // Only one player on the page plays at a time.
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { tr, ui, type Lang } from '../lib/i18n';
 import { record, SPEEDS, subscribe, summarise } from '../lib/state';
+import { useLang } from './T';
 
 interface Props {
   src: string;
-  /** Accessible name, for example "Story audio". */
-  label: string;
 }
 
 const PLAY_EVENT = 'player-play';
@@ -18,9 +18,10 @@ const clock = (s: number) => {
   const m = Math.floor(s / 60);
   return `${m}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 };
-const speedLabel = (s: number) => (s === 1 ? 'Normal' : `${s}×`);
+export const speedLabel = (lang: Lang, s: number) => (s === 1 ? tr(lang, ui.normal) : `${s}×`);
 
-export default function Player({ src, label }: Props) {
+export default function Player({ src }: Props) {
+  const lang = useLang();
   const audio = useRef<HTMLAudioElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
   const [playing, setPlaying] = useState(false);
@@ -85,7 +86,7 @@ export default function Player({ src, label }: Props) {
   };
 
   return (
-    <div class="ap" role="group" aria-label={label}>
+    <div class="ap" role="group" aria-label={tr(lang, ui.audio)}>
       <audio
         ref={audio}
         src={src}
@@ -103,13 +104,13 @@ export default function Player({ src, label }: Props) {
         }}
         onDurationChange={(e) => setDuration(e.currentTarget.duration)}
       />
-      <button type="button" class="ap-btn ap-play" onClick={toggle} aria-label={playing ? 'Pause' : 'Play'}>
+      <button type="button" class="ap-btn ap-play" onClick={toggle} aria-label={tr(lang, playing ? ui.pause : ui.play)}>
         {playing ? '❚❚' : '▶'}
       </button>
-      <button type="button" class="ap-btn" onClick={() => skip(-SKIP)} aria-label={`Back ${SKIP} seconds`}>
+      <button type="button" class="ap-btn" onClick={() => skip(-SKIP)} aria-label={tr(lang, ui.back, SKIP)}>
         −{SKIP}
       </button>
-      <button type="button" class="ap-btn" onClick={() => skip(SKIP)} aria-label={`Forward ${SKIP} seconds`}>
+      <button type="button" class="ap-btn" onClick={() => skip(SKIP)} aria-label={tr(lang, ui.forward, SKIP)}>
         +{SKIP}
       </button>
       <span class="ap-time">{clock(time)}</span>
@@ -120,7 +121,7 @@ export default function Player({ src, label }: Props) {
         max={duration || 0}
         step={0.1}
         value={time}
-        aria-label="Position"
+        aria-label={tr(lang, ui.position)}
         onInput={(e) => {
           const a = audio.current;
           if (a) a.currentTime = Number(e.currentTarget.value);
@@ -133,17 +134,17 @@ export default function Player({ src, label }: Props) {
           class="ap-btn ap-speed-btn"
           aria-haspopup="menu"
           aria-expanded={menuOpen}
-          aria-label={`Speed: ${speedLabel(speed)}`}
+          aria-label={`${tr(lang, ui.speed)}: ${speedLabel(lang, speed)}`}
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {speed}×
         </button>
         {menuOpen && (
-          <ul class="ap-menu" role="menu" aria-label="Speed">
+          <ul class="ap-menu" role="menu" aria-label={tr(lang, ui.speed)}>
             {SPEEDS.map((s) => (
               <li role="none">
                 <button type="button" role="menuitemradio" aria-checked={s === speed} onClick={() => pick(s)}>
-                  {speedLabel(s)}
+                  {speedLabel(lang, s)}
                 </button>
               </li>
             ))}

@@ -3,20 +3,24 @@
 // one series in episode order without filters.
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { TextCard } from '../lib/content';
+import { FORMAT, num, tr, ui, wordsN, type Msg } from '../lib/i18n';
 import { subscribe, summarise, type Summary } from '../lib/state';
-import type { Format } from '../lib/types';
+import T, { useLang } from './T';
 
 interface Props {
   cards: TextCard[];
-  topicLabels: Record<string, string>;
-  formatLabels: Record<Format, string>;
+  /** Topic id → label per interface language. */
+  topicLabels: Record<string, Msg>;
   /** Set on a series page: one series, episode order, no filters or recommendations. */
   series?: string;
+  /** The Progress page, linked from the words read. */
+  progressHref?: string;
 }
 
 const READ_NEXT_SHARE = 0.8;
 
-export default function Library({ cards, topicLabels, formatLabels, series }: Props) {
+export default function Library({ cards, topicLabels, series, progressHref }: Props) {
+  const lang = useLang();
   const [state, setState] = useState<Summary | null>(null);
   const [aste, setAste] = useState<string>('all');
   const [format, setFormat] = useState<string>('all');
@@ -33,7 +37,11 @@ export default function Library({ cards, topicLabels, formatLabels, series }: Pr
 
   const reads = (id: string) => state?.texts[id]?.reads.length ?? 0;
   const astes = useMemo(() => [...new Set(cards.map((c) => c.aste))].sort((a, b) => a - b), [cards]);
-  const topicIds = useMemo(() => [...new Set(cards.flatMap((c) => c.topics))].sort((a, b) => (topicLabels[a] ?? a).localeCompare(topicLabels[b] ?? b)), [cards]);
+  const topicName = (id: string) => (topicLabels[id] ? tr(lang, topicLabels[id]) : id);
+  const topicIds = useMemo(
+    () => [...new Set(cards.flatMap((c) => c.topics))].sort((a, b) => topicName(a).localeCompare(topicName(b), lang)),
+    [cards, lang],
+  );
   const seriesIds = useMemo(() => [...new Map(cards.filter((c) => c.series).map((c) => [c.series!.id, c.series!.title]))], [cards]);
   const formats = useMemo(() => [...new Set(cards.map((c) => c.format))], [cards]);
 
@@ -98,16 +106,25 @@ export default function Library({ cards, topicLabels, formatLabels, series }: Pr
           {c.title}
         </a>
         <span class="meta">
-          {[
-            formatLabels[c.format],
-            `Aste ${c.aste}`,
-            `${c.words} words`,
-            showSeries && c.series ? `${c.series.title} ${c.series.episode}` : null,
-          ]
-            .filter(Boolean)
-            .join(' · ')}
-          {c.reviewed && <span class="badge badge-reviewed" lang="et" title="Checked by a person">Kontrollitud</span>}
-          {n > 0 && <span class="badge badge-read">{n === 1 ? 'read' : `read ${n}×`}</span>}
+          <span>
+            <T m={FORMAT[c.format]} /> · Aste {c.aste} · <T m={wordsN} a={[c.words]} />
+            {showSeries && c.series && (
+              <>
+                {' · '}
+                <span lang="et">{c.series.title}</span> {c.series.episode}
+              </>
+            )}
+          </span>
+          {c.reviewed && (
+            <span class="badge badge-reviewed" lang="et" title={tr(lang, ui.checkedTitle)}>
+              Kontrollitud
+            </span>
+          )}
+          {n > 0 && (
+            <span class="badge badge-read">
+              <T m={ui.readBadge} a={[n]} />
+            </span>
+          )}
         </span>
       </li>
     );
@@ -119,13 +136,17 @@ export default function Library({ cards, topicLabels, formatLabels, series }: Pr
         <div class="next">
           {continueSeries.length > 0 && (
             <section>
-              <h2>Continue the series</h2>
+              <h2>
+                <T m={ui.continueSeries} />
+              </h2>
               <ul class="text-list">{continueSeries.map((c) => item(c))}</ul>
             </section>
           )}
           {readNext.length > 0 && (
             <section>
-              <h2>Read next</h2>
+              <h2>
+                <T m={ui.readNext} />
+              </h2>
               <ul class="text-list">{readNext.map((c) => item(c))}</ul>
             </section>
           )}
@@ -133,39 +154,45 @@ export default function Library({ cards, topicLabels, formatLabels, series }: Pr
       )}
 
       {!series && (
-        <form class="filters" aria-label="Filters" onSubmit={(e) => e.preventDefault()}>
+        <form class="filters" aria-label={tr(lang, ui.filters)} onSubmit={(e) => e.preventDefault()}>
           <label>
             <span>Aste</span>
             <select value={aste} onChange={(e) => setAste(e.currentTarget.value)}>
-              <option value="all">All</option>
+              <option value="all">{tr(lang, ui.all)}</option>
               {astes.map((a) => (
                 <option value={String(a)}>{a}</option>
               ))}
             </select>
           </label>
           <label>
-            <span>Format</span>
+            <span>
+              <T m={ui.format} />
+            </span>
             <select value={format} onChange={(e) => setFormat(e.currentTarget.value)}>
-              <option value="all">All</option>
+              <option value="all">{tr(lang, ui.all)}</option>
               {formats.map((f) => (
-                <option value={f}>{formatLabels[f]}</option>
+                <option value={f}>{tr(lang, FORMAT[f])}</option>
               ))}
             </select>
           </label>
           <label>
-            <span>Topic</span>
+            <span>
+              <T m={ui.topic} />
+            </span>
             <select value={topic} onChange={(e) => setTopic(e.currentTarget.value)}>
-              <option value="all">All</option>
+              <option value="all">{tr(lang, ui.all)}</option>
               {topicIds.map((t) => (
-                <option value={t}>{topicLabels[t] ?? t}</option>
+                <option value={t}>{topicName(t)}</option>
               ))}
             </select>
           </label>
           {seriesIds.length > 0 && (
             <label>
-              <span>Series</span>
+              <span>
+                <T m={ui.series} />
+              </span>
               <select value={seriesFilter} onChange={(e) => setSeriesFilter(e.currentTarget.value)}>
-                <option value="all">All</option>
+                <option value="all">{tr(lang, ui.all)}</option>
                 {seriesIds.map(([id, title]) => (
                   <option value={id} lang="et">
                     {title}
@@ -175,10 +202,11 @@ export default function Library({ cards, topicLabels, formatLabels, series }: Pr
             </label>
           )}
           <label class="check">
-            <input type="checkbox" checked={unread} onChange={(e) => setUnread(e.currentTarget.checked)} /> Unread
+            <input type="checkbox" checked={unread} onChange={(e) => setUnread(e.currentTarget.checked)} /> <T m={ui.unread} />
           </label>
           <label class="check">
-            <input type="checkbox" checked={reviewed} onChange={(e) => setReviewed(e.currentTarget.checked)} /> Reviewed
+            <input type="checkbox" checked={reviewed} onChange={(e) => setReviewed(e.currentTarget.checked)} />{' '}
+            <T m={ui.reviewedFilter} />
           </label>
         </form>
       )}
@@ -189,10 +217,22 @@ export default function Library({ cards, topicLabels, formatLabels, series }: Pr
           <ul class="text-list">{g.items.map((c) => item(c, !series))}</ul>
         </section>
       ))}
-      {visible.length === 0 && <p class="empty">No texts match these filters.</p>}
+      {visible.length === 0 && (
+        <p class="empty">
+          <T m={ui.noMatch} />
+        </p>
+      )}
       {state && !series && (
         <p class="words-read">
-          Words read: <strong>{state.wordsRead.toLocaleString('en')}</strong>
+          <T m={ui.wordsRead} />: <strong>{num(lang, state.wordsRead)}</strong>
+          {progressHref && (
+            <>
+              {' · '}
+              <a href={progressHref}>
+                <T m={ui.progress} /> →
+              </a>
+            </>
+          )}
         </p>
       )}
     </div>

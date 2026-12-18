@@ -11,6 +11,17 @@
   --easy: #1a7f45;
   --fine: #5f6670;
   --hard: #b3261e;
+  /* Data marks (validated with the dataviz palette checks): one blue ramp. Levels A1 < A2 < B1 < other
+     are ordinal steps; meters use a pale track of the same ramp. */
+  --lv-a1: #6aabf1;
+  --lv-a2: #2370cd;
+  --lv-b1: #1757ac;
+  --lv-other: #0e3d7e;
+  --track: #dde9f7;
+  --fill: #2370cd;
+  --fill-soft: #6aabf1;
+  --fill-strong: #1757ac;
+  --guide: #5f6670;
   --measure: 44rem;
   --gutter: 1rem;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -40,11 +51,37 @@
     --easy: #7fd1a0;
     --fine: #a0a6ae;
     --hard: #f08a7e;
+    /* On the dark surface "more" is lighter: the ordinal steps run the other way. */
+    --lv-a1: #1757ac;
+    --lv-a2: #257de0;
+    --lv-b1: #6aabf1;
+    --lv-other: #b6d5f8;
+    --track: #232d3a;
+    --fill: #519ced;
+    --fill-soft: #2370cd;
+    --fill-strong: #84b9f3;
+    --guide: #a0a6ae;
   }
 }
 
 * {
   box-sizing: border-box;
+}
+
+/* Interface languages (src/lib/i18n.ts): every string is in the page in each language, and the
+   language on <html data-lang> picks one. Without a language (no script) the page is English. */
+html:not([data-lang='ru']):not([data-lang='et']) [data-l]:not([data-l='en']),
+html[data-lang='ru'] [data-l]:not([data-l='ru']),
+html[data-lang='et'] [data-l]:not([data-l='et']) {
+  display: none !important;
+}
+
+/* Word translations follow the interface: English, Russian, or both (and the separator) in Estonian. */
+html:not([data-lang='ru']):not([data-lang='et']) [data-tr='ru'],
+html:not([data-lang='ru']):not([data-lang='et']) [data-tr='both'],
+html[data-lang='ru'] [data-tr='en'],
+html[data-lang='ru'] [data-tr='both'] {
+  display: none !important;
 }
 
 body {
@@ -84,7 +121,8 @@ main,
 
 .site-header nav {
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
 }
 
 main {
@@ -251,6 +289,12 @@ h2 {
   color: var(--muted);
 }
 
+.backup-reminder {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: -0.25rem 0 1rem;
+}
+
 .cast {
   color: var(--muted);
 }
@@ -318,10 +362,72 @@ h2 {
   font-size: 0.9rem;
 }
 
+/* The CEFR make-up of a text: a thin segmented bar and a legend with the figures (DESIGN.md 5 item 7). */
 .makeup {
   margin-top: 2rem;
   color: var(--muted);
   font-size: 0.85rem;
+}
+
+.makeup-h {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+}
+
+.seg-bar {
+  display: flex;
+  gap: 2px;
+  height: 8px;
+  max-width: 24rem;
+}
+
+.seg {
+  flex: 1 1 0;
+  min-width: 2px;
+  border-radius: 999px;
+}
+
+.lv-A1 {
+  background: var(--lv-a1);
+}
+
+.lv-A2 {
+  background: var(--lv-a2);
+}
+
+.lv-B1 {
+  background: var(--lv-b1);
+}
+
+.lv-other {
+  background: var(--lv-other);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.45rem 0 0;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 3px;
+}
+
+.makeup-note {
+  margin: 0.35rem 0 0;
 }
 
 .marks {
@@ -643,4 +749,327 @@ h2 {
   padding-bottom: max(2rem, env(safe-area-inset-bottom));
   color: var(--muted);
   font-size: 0.85rem;
+}
+
+/* Settings */
+.settings section {
+  margin-bottom: 2rem;
+}
+
+.settings h2 {
+  margin-top: 1.5rem;
+}
+
+.settings h3 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.hint,
+.muted {
+  color: var(--muted);
+}
+
+.hint {
+  font-size: 0.9rem;
+}
+
+.choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.choice:has(input:checked) {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.choice input {
+  accent-color: var(--accent);
+  margin: 0;
+}
+
+.select,
+.textbox {
+  font: inherit;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+}
+
+.textbox {
+  display: block;
+  width: 100%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8rem;
+}
+
+.paste {
+  display: block;
+  margin-top: 0.9rem;
+}
+
+.paste span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.btn {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.btn:disabled {
+  border-color: var(--line);
+  color: var(--muted);
+  cursor: default;
+}
+
+.note {
+  font-size: 0.9rem;
+}
+
+.note.ok {
+  color: var(--easy);
+}
+
+.note.error,
+.warning {
+  color: var(--hard);
+}
+
+/* Progress */
+.empty-note {
+  padding: 0.75rem 1rem;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+}
+
+.tase-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
+
+.hero {
+  font-size: 3rem;
+  line-height: 1.1;
+  font-weight: 650;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.tase-guide {
+  margin: 0;
+}
+
+.tase-meter {
+  margin: 0.75rem 0 0;
+}
+
+.tase-meter .meter {
+  height: 12px;
+}
+
+.meter-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.meter-caption span:nth-child(2) {
+  color: var(--fg);
+  text-align: center;
+}
+
+.meter {
+  position: relative;
+  display: block;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--track);
+}
+
+.meter-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 999px;
+  background: var(--fill);
+}
+
+.meter-met .meter-fill {
+  background: var(--fill-soft);
+}
+
+.meter-familiar .meter-fill {
+  background: var(--fill-strong);
+}
+
+/* The 80% guide: a short dashed tick in the secondary text colour, never a data colour. */
+.meter-mark {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 0;
+  border-left: 1.5px dashed var(--guide);
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.kpis div {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.kpis dt {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.kpis dd {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.scale {
+  margin-top: 1rem;
+}
+
+.scale summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.scale table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.scale th,
+.scale td {
+  text-align: left;
+  padding: 0.3rem 0.5rem 0.3rem 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.scale th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.scale .num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.scale tr.is-current td {
+  font-weight: 700;
+}
+
+.cefr {
+  display: grid;
+  gap: 1rem;
+}
+
+.cefr-name {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+}
+
+/* A meter list: name, bar and figure per row, bars aligned; on a phone the bar drops under the name. */
+.meter-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: 'label figure' 'bar bar';
+  align-items: center;
+  gap: 0.15rem 0.75rem;
+  padding: 0.15rem 0;
+}
+
+.meter-row .meter-label {
+  grid-area: label;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.meter-row .meter {
+  grid-area: bar;
+}
+
+.meter-row .meter-figure {
+  grid-area: figure;
+  text-align: right;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+@media (min-width: 40rem) {
+  .meter-row {
+    grid-template-columns: 8.5rem 1fr 8rem;
+    grid-template-areas: 'label bar figure';
+  }
+}
+
+.history {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.75rem;
+}
+
+.history li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.history .meter {
+  height: 8px;
+}
+
+.day-texts {
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
 }

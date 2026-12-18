@@ -1,0 +1,20 @@
+---
+// Progress (DESIGN.md 7, 9.4): Tase and words read, the CEFR bars, history by day. The lemma counts of the
+// texts travel in the page as JSON, so the page works offline from the service worker's cache.
+import Progress from '../components/Progress';
+import T from '../components/T';
+import Base from '../layouts/Base.astro';
+import { ui } from '../lib/i18n';
+import { progressData } from '../lib/progress-data';
+import { url } from '../lib/url';
+
+// "<" is escaped so no title can close the script element.
+const json = JSON.stringify(progressData()).replace(/</g, '\\u003c');
+---
+
+<Base title={ui.progress}>
+  <h1><T m={ui.progress} /></h1>
+  <p class="lead"><T m={ui.progressLead} /></p>
+  <script is:inline type="application/json" id="progress-data" set:html={json} />
+  <Progress client:load textHref={url('t/')} />
+</Base>

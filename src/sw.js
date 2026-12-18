@@ -1,7 +1,7 @@
 // Service worker (DESIGN.md 9.3), a template: integrations/service-worker.mjs fills in the placeholders
 // and writes dist/sw.js at build time.
 //
-// - The app shell (library, about, series pages, CSS, JS, icons) is cached on install.
+// - The app shell (library, progress, settings, about, voices, series pages, CSS, JS, icons) is cached on install.
 // - Pages are network-first: a page read once opens offline from the cache.
 // - Texts saved for offline (page, audio, timings) live in the cache "estonian-ci-offline", which the
 //   page fills (src/components/OfflineToggle.tsx) and this worker never clears.

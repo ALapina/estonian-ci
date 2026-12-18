@@ -1,74 +1,235 @@
 ---
+// About, sources and privacy (DESIGN.md 9.4), in each interface language; the page shows one.
 import Base from '../layouts/Base.astro';
+import { ui } from '../lib/i18n';
 import { url } from '../lib/url';
+
+const freq = 'https://doi.org/10.15155/3-00-0000-0000-0000-08D1FL';
+const repo = 'https://github.com/ALapina/estonian-ci';
 ---
 
-<Base title="About">
-  <h1>About</h1>
+<Base title={ui.about}>
+  <div data-l="en">
+    <h1>About</h1>
+    <p>
+      A free, non-commercial library of short Estonian texts for learning by comprehensible input: you read texts that
+      are just a little above your level, for their meaning, and the language grows with the amount you read. The
+      texts assume the A1 vocabulary and teach A2, then B1. Audio is a support for reading.
+    </p>
 
-  <p>
-    A free, non-commercial library of short Estonian texts for learning by comprehensible input: you read texts that
-    are just a little above your level, for their meaning, and the language grows with the amount you read. The texts
-    assume the A1 vocabulary and teach A2, then B1. Audio is a support for reading.
-  </p>
+    <h2>How the texts are graded</h2>
+    <p>
+      The A2 words of the etLex list are sorted by how often they occur in Estonian and split into steps of about 150
+      words: <strong>Aste</strong> 1 to 7. The B1 words continue as Aste 8 to 20. A text of Aste 3 counts all A1
+      words and the words of Aste 1 and 2 as known and adds a few new words of Aste 3, each used at least twice and
+      listed under the text with translations. Dialogues may add a few colloquial words, marked "colloq.".
+    </p>
+    <p>
+      Every text passes an automatic check (length, new words, unknown words, voices, questions) and a review by a
+      separate AI agent. Explainers rest on sources listed under the text as <span lang="et">Allikad</span>. Some
+      texts are also checked by a person: a reviewed text shows <span lang="et">Kontrollitud</span> with the date; the
+      others show <span lang="et">AI-tekst, ülevaatamata</span>.
+    </p>
 
-  <h2>How the texts are graded</h2>
-  <p>
-    The A2 words of the etLex list are sorted by how often they occur in Estonian and split into steps of about 150
-    words: <strong>Aste</strong> 1 to 7. The B1 words continue as Aste 8 to 20. A text of Aste 3 counts all A1 words
-    and the words of Aste 1 and 2 as known and adds a few new words of Aste 3, each used at least twice and listed
-    under the text with English and Russian translations. Dialogues may add a few colloquial words, marked "colloq.".
-  </p>
-  <p>
-    Every text passes an automatic check (length, new words, unknown words, voices, questions) and a review by a
-    separate AI agent. Explainers rest on sources listed under the text as <span lang="et">Allikad</span>. Some texts
-    are also checked by a person: a reviewed text shows <span lang="et">Kontrollitud</span> with the date; the
-    others show <span lang="et">AI-tekst, ülevaatamata</span>.
-  </p>
+    <h2>Progress</h2>
+    <p>
+      At the end of a text, mark it as read: its words add to your words read, and a reread counts again, at most
+      once a day. Your level, <strong>Tase</strong>, follows the words read. The <a href={url('progress/')}>Progress</a>
+      page also shows how many words of the A1, A2 and B1 lists you have met.
+    </p>
 
-  <h2>Install as an app</h2>
-  <ul>
-    <li>iPhone and iPad: open the site in Safari, tap Share, then Add to Home Screen.</li>
-    <li>Android: open the site in Chrome, open the menu, then Install app.</li>
-    <li>
-      A text you save for offline, with its audio, opens without a network. On iPhone the Home Screen app keeps its
-      progress apart from Safari.
-    </li>
-  </ul>
+    <h2>Install as an app</h2>
+    <ul>
+      <li>iPhone and iPad: open the site in Safari, tap Share, then Add to Home Screen.</li>
+      <li>Android: open the site in Chrome, open the menu, then Install app.</li>
+      <li>
+        A text you save for offline, with its audio, opens without a network. On iPhone the Home Screen app keeps its
+        progress apart from Safari: move it with export and import in <a href={url('settings/')}>Settings</a>.
+      </li>
+    </ul>
 
-  <h2>Sources and credits</h2>
-  <ul>
-    <li>
-      Vocabulary levels: the etLex A1, A2 and B1 lists of the Institute of the Estonian Language (Eesti Keele
-      Instituut), <a href="https://sonaveeb.ee/teacher-tools/">Sõnaveeb</a> teacher tools, CC BY 4.0.
-    </li>
-    <li>
-      Word frequencies: Hein, Indrek 2022. <span lang="et">Eesti keele ühendkorpuse 2021 lemmade ja sõnavormide
-      sagedusloendid</span>. Eesti Keele Instituut.
-      <a href="https://doi.org/10.15155/3-00-0000-0000-0000-08D1FL">DOI: 10.15155/3-00-0000-0000-0000-08D1FL</a>,
-      CC BY.
-    </li>
-    <li>
-      Lemmas: Vabamorf through <a href="https://github.com/estnltk/estnltk">EstNLTK</a>, University of Tartu.
-    </li>
-    <li>
-      Audio: <a href="https://neurokone.ee/">Neurokõne</a>, TartuNLP, University of Tartu. Rätsep, Lellep &amp; Fishel
-      (2022). Estonian Text-to-Speech Synthesis with Non-autoregressive Transformers. Baltic Journal of Modern
-      Computing 10(3). <a href={url('voices/')}>Voices of the characters</a>.
-    </li>
-  </ul>
+    <h2>Sources and credits</h2>
+    <ul>
+      <li>
+        Vocabulary levels: the etLex A1, A2 and B1 lists of the Institute of the Estonian Language (Eesti Keele
+        Instituut), <a href="https://sonaveeb.ee/teacher-tools/">Sõnaveeb</a> teacher tools, CC BY 4.0.
+      </li>
+      <li>
+        Word frequencies: Hein, Indrek 2022. <span lang="et">Eesti keele ühendkorpuse 2021 lemmade ja sõnavormide
+        sagedusloendid</span>. Eesti Keele Instituut. <a href={freq}>DOI: 10.15155/3-00-0000-0000-0000-08D1FL</a>, CC BY.
+      </li>
+      <li>Lemmas: Vabamorf through <a href="https://github.com/estnltk/estnltk">EstNLTK</a>, University of Tartu.</li>
+      <li>
+        Audio: <a href="https://neurokone.ee/">Neurokõne</a>, TartuNLP, University of Tartu. Rätsep, Lellep &amp;
+        Fishel (2022). Estonian Text-to-Speech Synthesis with Non-autoregressive Transformers. Baltic Journal of Modern
+        Computing 10(3). <a href={url('voices/')}>Voices of the characters</a>.
+      </li>
+    </ul>
 
-  <h2>Licences</h2>
-  <p>
-    Code: MIT. Texts, translations, questions and audio: CC BY-NC-SA 4.0. The etLex lists (CC BY 4.0) and the
-    frequency counts (CC BY) keep their own licences and credits.
-  </p>
+    <h2>Licences</h2>
+    <p>
+      Code: MIT. Texts, translations, questions and audio: CC BY-NC-SA 4.0. The etLex lists (CC BY 4.0) and the
+      frequency counts (CC BY) keep their own licences and credits.
+    </p>
 
-  <h2>Privacy</h2>
-  <p>
-    The site has no accounts, cookies or analytics. What you read, your ratings and answers are stored only in your
-    browser. The site is hosted on GitHub Pages, and GitHub logs visitors' IP addresses.
-  </p>
+    <h2>Privacy</h2>
+    <p>
+      The site has no accounts, cookies or analytics. What you read, your ratings, answers and settings are stored only
+      in your browser; an export is a file that stays with you. The site is hosted on GitHub Pages, and GitHub logs
+      visitors' IP addresses.
+    </p>
 
-  <p>Source code: <a href="https://github.com/ALapina/estonian-ci">github.com/ALapina/estonian-ci</a>.</p>
+    <p>Source code: <a href={repo}>github.com/ALapina/estonian-ci</a>.</p>
+  </div>
+
+  <div data-l="ru">
+    <h1>О проекте</h1>
+    <p>
+      Бесплатная некоммерческая библиотека коротких эстонских текстов для изучения языка через понятный ввод
+      (comprehensible input): вы читаете тексты чуть выше своего уровня ради смысла, и язык растёт вместе с объёмом
+      прочитанного. Тексты исходят из того, что лексика A1 знакома, и учат A2, затем B1. Аудио помогает чтению.
+    </p>
+
+    <h2>Как устроена сложность</h2>
+    <p>
+      Слова уровня A2 из списка etLex отсортированы по частоте в эстонском языке и разбиты на ступени примерно по 150
+      слов: <strong>Aste</strong> 1–7. Слова B1 продолжают шкалу как Aste 8–20. Текст Aste 3 считает известными все
+      слова A1 и слова Aste 1 и 2 и добавляет несколько новых слов Aste 3; каждое встречается не меньше двух раз и
+      приведено под текстом с переводом. В диалогах бывает несколько разговорных слов с пометкой «разг.».
+    </p>
+    <p>
+      Каждый текст проходит автоматическую проверку (длина, новые слова, незнакомые слова, голоса, вопросы) и ревью
+      отдельным ИИ-агентом. Статьи опираются на источники, перечисленные под текстом в блоке
+      <span lang="et">Allikad</span>. Часть текстов проверяет и человек: у проверенного текста стоит
+      <span lang="et">Kontrollitud</span> с датой, у остальных — <span lang="et">AI-tekst, ülevaatamata</span>.
+    </p>
+
+    <h2>Прогресс</h2>
+    <p>
+      В конце текста отметьте его прочитанным: его слова прибавятся к прочитанным, а повторное чтение засчитывается
+      снова, не чаще раза в день. Ваш уровень, <strong>Tase</strong>, растёт с числом прочитанных слов. На странице
+      <a href={url('progress/')}>«Прогресс»</a> видно и то, сколько слов из списков A1, A2 и B1 вы уже встретили.
+    </p>
+
+    <h2>Установить как приложение</h2>
+    <ul>
+      <li>iPhone и iPad: откройте сайт в Safari, нажмите «Поделиться», затем «На экран „Домой“».</li>
+      <li>Android: откройте сайт в Chrome, откройте меню, затем «Установить приложение».</li>
+      <li>
+        Текст, сохранённый для офлайна вместе с аудио, открывается без сети. На iPhone приложение с экрана «Домой»
+        хранит прогресс отдельно от Safari: переносите его экспортом и импортом в
+        <a href={url('settings/')}>настройках</a>.
+      </li>
+    </ul>
+
+    <h2>Источники и благодарности</h2>
+    <ul>
+      <li>
+        Уровни слов: списки etLex A1, A2 и B1 Института эстонского языка (Eesti Keele Instituut), инструменты для
+        учителей <a href="https://sonaveeb.ee/teacher-tools/">Sõnaveeb</a>, CC BY 4.0.
+      </li>
+      <li>
+        Частотность слов: Hein, Indrek 2022. <span lang="et">Eesti keele ühendkorpuse 2021 lemmade ja sõnavormide
+        sagedusloendid</span>. Eesti Keele Instituut. <a href={freq}>DOI: 10.15155/3-00-0000-0000-0000-08D1FL</a>, CC BY.
+      </li>
+      <li>Леммы: Vabamorf через <a href="https://github.com/estnltk/estnltk">EstNLTK</a>, Тартуский университет.</li>
+      <li>
+        Аудио: <a href="https://neurokone.ee/">Neurokõne</a>, TartuNLP, Тартуский университет. Rätsep, Lellep &amp;
+        Fishel (2022). Estonian Text-to-Speech Synthesis with Non-autoregressive Transformers. Baltic Journal of Modern
+        Computing 10(3). <a href={url('voices/')}>Голоса персонажей</a>.
+      </li>
+    </ul>
+
+    <h2>Лицензии</h2>
+    <p>
+      Код: MIT. Тексты, переводы, вопросы и аудио: CC BY-NC-SA 4.0. Списки etLex (CC BY 4.0) и частотные данные
+      (CC BY) сохраняют свои лицензии и указание авторства.
+    </p>
+
+    <h2>Приватность</h2>
+    <p>
+      На сайте нет аккаунтов, cookies и аналитики. Что вы прочитали, ваши оценки, ответы и настройки хранятся только в
+      вашем браузере; экспорт — это файл, который остаётся у вас. Сайт размещён на GitHub Pages, и GitHub записывает
+      IP-адреса посетителей.
+    </p>
+
+    <p>Исходный код: <a href={repo}>github.com/ALapina/estonian-ci</a>.</p>
+  </div>
+
+  <div data-l="et" lang="et">
+    <h1>Projektist</h1>
+    <p>
+      Tasuta ja mitteäriline raamatukogu lühikestest eestikeelsetest tekstidest, mille abil saab keelt õppida
+      arusaadava sisendi kaudu: loed tekste, mis on sinu tasemest veidi kõrgemal, ja keskendud sisule. Keel kasvab
+      koos sellega, kui palju sa loed. Tekstid eeldavad, et A1 sõnavara on tuttav, ja õpetavad A2, seejärel B1
+      sõnavara. Heli toetab lugemist.
+    </p>
+
+    <h2>Kuidas tekstid astmetesse jagunevad</h2>
+    <p>
+      etLexi loendi A2 sõnad on järjestatud selle järgi, kui sageli neid eesti keeles kasutatakse, ja jagatud umbes
+      150 sõnaga astmeteks: <strong>aste</strong> 1 kuni 7. B1 sõnad jätkavad astmetena 8 kuni 20. 3. astme tekst
+      eeldab, et kõik A1 sõnad ning 1. ja 2. astme sõnad on tuttavad, ja lisab mõne uue 3. astme sõna. Iga uus sõna on
+      tekstis vähemalt kaks korda ja teksti all koos tõlkega. Dialoogides võib olla ka mõni kõnekeelne sõna märkega
+      „kõnek.“.
+    </p>
+    <p>
+      Iga tekst läbib automaatse kontrolli (pikkus, uued sõnad, tundmatud sõnad, hääled, küsimused) ja teise
+      tehisaru agendi ülevaatuse. Teabetekstid põhinevad allikatel, mis on teksti all plokis „Allikad“. Osa tekste
+      kontrollib ka inimene: kontrollitud tekstil on märge „Kontrollitud“ koos kuupäevaga, teistel „AI-tekst,
+      ülevaatamata“.
+    </p>
+
+    <h2>Edusammud</h2>
+    <p>
+      Teksti lõpus märgi tekst loetuks: selle sõnad lähevad loetud sõnade hulka. Uuesti lugemine loeb jälle, kuid
+      mitte rohkem kui kord päevas. Sinu <strong>tase</strong> kasvab koos loetud sõnade arvuga.
+      <a href={url('progress/')}>Edusammude</a> lehel on näha ka see, mitu A1, A2 ja B1 loendi sõna oled juba
+      kohanud.
+    </p>
+
+    <h2>Paigalda rakendusena</h2>
+    <ul>
+      <li>iPhone ja iPad: ava sait Safaris, vajuta jagamisnuppu ja lisa sait avaekraanile.</li>
+      <li>Android: ava sait Chrome’is, ava menüü ja paigalda rakendus.</li>
+      <li>
+        Tekst, mille salvestad koos heliga võrguta lugemiseks, avaneb ka ilma võrguta. iPhone’is hoiab avaekraanilt
+        avatud rakendus edusamme Safarist eraldi: vii need üle <a href={url('settings/')}>seadetes</a> ekspordi ja
+        impordi abil.
+      </li>
+    </ul>
+
+    <h2>Allikad ja tänusõnad</h2>
+    <ul>
+      <li>
+        Sõnade tasemed: Eesti Keele Instituudi etLexi A1, A2 ja B1 loendid,
+        <a href="https://sonaveeb.ee/teacher-tools/">Sõnaveebi</a> õpetaja tööriistad, CC BY 4.0.
+      </li>
+      <li>
+        Sõnade sagedus: Hein, Indrek 2022. Eesti keele ühendkorpuse 2021 lemmade ja sõnavormide sagedusloendid. Eesti
+        Keele Instituut. <a href={freq}>DOI: 10.15155/3-00-0000-0000-0000-08D1FL</a>, CC BY.
+      </li>
+      <li>Lemmad: Vabamorf <a href="https://github.com/estnltk/estnltk">EstNLTK</a> kaudu, Tartu Ülikool.</li>
+      <li>
+        Heli: <a href="https://neurokone.ee/">Neurokõne</a>, TartuNLP, Tartu Ülikool. <span lang="en">Rätsep, Lellep
+        &amp; Fishel (2022). Estonian Text-to-Speech Synthesis with Non-autoregressive Transformers. Baltic Journal of
+        Modern Computing 10(3).</span> <a href={url('voices/')}>Tegelaste hääled</a>.
+      </li>
+    </ul>
+
+    <h2>Litsentsid</h2>
+    <p>
+      Kood: MIT. Tekstid, tõlked, küsimused ja heli: CC BY-NC-SA 4.0. etLexi loenditel (CC BY 4.0) ja sagedusandmetel
+      (CC BY) on oma litsentsid ja viited.
+    </p>
+
+    <h2>Privaatsus</h2>
+    <p>
+      Saidil pole kontosid, küpsiseid ega analüütikat. Mida sa lugesid, sinu hinnangud, vastused ja seaded on ainult
+      sinu brauseris; eksport on fail, mis jääb sinu kätte. Sait asub GitHub Pagesis ja GitHub logib külastajate
+      IP-aadresse.
+    </p>
+
+    <p>Lähtekood: <a href={repo}>github.com/ALapina/estonian-ci</a>.</p>
+  </div>
 </Base>

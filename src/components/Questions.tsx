@@ -1,8 +1,10 @@
 // Comprehension questions (DESIGN.md 5 item 5): the reader picks an option, then sees whether it is right
 // and a short explanation in simple Estonian. Answers go to the event log; they do not count as words read.
 import { useEffect, useState } from 'preact/hooks';
+import { ui } from '../lib/i18n';
 import { record, subscribe, summarise } from '../lib/state';
 import type { Question } from '../lib/types';
+import T from './T';
 
 interface Props {
   textId: string;
@@ -29,7 +31,9 @@ export default function Questions({ textId, questions }: Props) {
 
   return (
     <section class="questions" aria-labelledby="questions-h">
-      <h2 id="questions-h">Questions</h2>
+      <h2 id="questions-h">
+        <T m={ui.questions} />
+      </h2>
       {questions.map((q, qi) => {
         const chosen = answers[qi] ?? null;
         const done = chosen !== null;
@@ -60,9 +64,9 @@ export default function Questions({ textId, questions }: Props) {
       })}
       {answered > 0 && (
         <p class="q-summary">
-          {right} of {questions.length} right.{' '}
+          <T m={ui.rightOf} a={[right, questions.length]} />{' '}
           <button type="button" class="link-btn" onClick={() => questions.forEach((_, i) => answer(i, null))}>
-            Answer again
+            <T m={ui.answerAgain} />
           </button>
         </p>
       )}

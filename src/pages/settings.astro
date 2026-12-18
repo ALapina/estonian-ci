@@ -1,0 +1,12 @@
+---
+// Settings (DESIGN.md 9.4): interface language, audio speed, export and import of the reader's data.
+import Settings from '../components/Settings';
+import T from '../components/T';
+import Base from '../layouts/Base.astro';
+import { ui } from '../lib/i18n';
+---
+
+<Base title={ui.settings}>
+  <h1><T m={ui.settings} /></h1>
+  <Settings client:load />
+</Base>

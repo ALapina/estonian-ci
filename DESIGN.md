@@ -120,7 +120,7 @@ Dialogues use colloquial words that etLex lacks or files higher: *tsau, okei, no
 4. New words, one line each: `form ← lemma — translation`, the translation in the interface language (section 2).
 5. Two or three comprehension questions in Estonian: multiple choice with three options or õige/vale. They paraphrase the text rather than quote it, so the answer cannot be found by matching words. After an answer, a short explanation in simple Estonian. Answers are stored but do not count toward words read.
 6. Explainers only: the block **Allikad** with links to the sources (section 6.3).
-7. The word-level make-up of the text: the share of story tokens whose lemma is A1, A2, B1 or outside the lists, for example `A1 71% · A2 22% · B1 5% · other 2%`. Names and numbers are left out. etLex has no B2 list, so anything above B1 is "other".
+7. The word-level make-up of the text: the share of story tokens whose lemma is A1, A2, B1 or outside the lists, for example `A1 71% · A2 22% · B1 5% · other 2%`, drawn as a thin bar with the figures in its legend. Names and numbers are left out. etLex has no B2 list, so anything above B1 is "other".
 8. "Read" and, after the first time, "Read again", with the number of times the text was read; the rating easy / fine / hard.
 9. Footer: the audio credit.
 
@@ -194,7 +194,9 @@ The progress page shows, for each of A1, A2 and B1, two bars:
 - **met**: lemmas of that list that occur in at least one text the reader marked read;
 - **familiar**: lemmas met at least 5 times in at least 2 different texts. Every reading, rereads included, adds encounters.
 
-For example `A2: met 640 / 1057, familiar 410`. Familiar for at least 80% of the A2 lemmas is the guide for a confident A2 in reading. It measures vocabulary, not grammar or speaking, and the threshold may move later.
+For example `A2: met 640 / 1022, familiar 410`. The totals count distinct lemmas, each at its lowest level: 694 A1, 1022 A2 and 2771 B1, fewer than the list entries because homonyms share a lemma and some words are listed on two levels. Familiar for at least 80% of the A2 lemmas is the guide for a confident A2 in reading; the bars mark 80% on every level. It measures vocabulary, not grammar or speaking, and the threshold may move later.
+
+How tokens become lemmas for the bars: a token counts toward its first analysis that etLex lists; a compound that etLex lacks counts toward each listed part (*lennujaam*: *lend*, *jaam*); a multiword lemma (*nõus olema*) counts where its words occur close together. Names, numbers and punctuation are left out, as in the make-up of a text.
 
 ### 7.3 Tase: the reader's level
 
@@ -248,13 +250,15 @@ The layout is minimal and works on phones and computers alike.
 - **Library**: filters by Aste, format, topic, series, unread, reviewed; "Read next" and "Continue the series" on top.
 - **Series**: description and episodes in order.
 - **Text**: section 5.
-- **Progress**: Tase and words read, the CEFR bars, history by day.
+- **Progress**: Tase with the way to the next threshold and its guide, words read, texts read, rereads and reading days, the Tase scale, the CEFR bars, history by day (words and texts per day, the last 14 reading days first).
 - **Settings**: interface language, audio speed, export and import, later the account.
 - **About and Privacy**.
 
 ### 9.5 Interface languages
 
-English (default), Russian and Estonian, switched in Settings. The Estonian interface is extra input; it shows both translations of a word (section 2).
+English (default), Russian and Estonian, switched in Settings. The Estonian interface is extra input; it shows both translations of a word (section 2). Study content stays Estonian in every interface: texts, questions, explanations, Allikad and the review badges.
+
+Every interface string is in the page in all three languages, and the language stored in the browser picks one before the page is drawn, so the static pages and the offline copies need no version per language. The language is an event in the log, so an import carries it.
 
 ### 9.6 State and sync
 
@@ -263,8 +267,9 @@ All state lives on the device as an **event log**: "text X read, N words, time",
 - State refers only to stable ids: a text keeps its id once published.
 - Storage is wrapped in try/catch; the site works without it.
 - **Manual sync**: Export writes the whole log to a file or copies it as text. Import **merges** a log into the local one and drops duplicates; nothing is overwritten. So the author can sync phone and computer in either direction, even after reading on both in between.
+- After a merge the same text may have a read from each device on one day; only the first counts, so the once-a-day rule of section 7.1 holds.
 - Transfer: as a file (iPhone share sheet: AirDrop, Telegram, Files; a download elsewhere), or as text through "Copy as text" and paste.
-- If the last export is more than 14 days old, the home screen shows a quiet "Make a backup" line.
+- If the last export is more than 14 days old, the home screen shows a quiet "Make a backup" line. It counts only progress made in this browser that no export holds yet: with nothing new since the last export, or only imported events, there is no reminder. Before the first export the 14 days run from the oldest such event.
 
 Phase 2 adds accounts on the same log (section 10).
 
@@ -384,3 +389,12 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 17.12 | agent | Side characters of one text (a dialogue's café friends) live in the text's `cast` with their own voices, never a voice of the narrator or of a series character |
 | 17.12 | agent | Audio URLs carry `?v=<hash of MP3 and timings>` (set by `pnpm sync`): a text whose audio was regenerated is never played from an old offline copy; the offline button then says the copy is out of date, and saving again drops the old recording |
 | 18.12 | author | Aste 1 allows a short simple past in characters' lines (*kaotasin*, *tulid*); the narration of stories and explainers stays in the present tense |
+| 18.12 | agent | Interface languages: every string is rendered in English, Russian and Estonian and CSS shows the one on `<html data-lang>`; a head script sets it from storage before the first paint. Islands draw visible text the same way and switch only attributes and `<option>` texts after hydration. No per-language routes, so offline copies and links stay as they are |
+| 18.12 | agent | The interface language is a `lang` event in the log, last one wins like the speed, mirrored under the storage key `estonian-ci-lang` for the head script. The glossary now shows the translation of the interface language, both in Estonian (replaces the phase 0 row on showing both) |
+| 18.12 | agent | Interface labels: formats Story / Рассказ / Lugu, Dialogue / Диалог / Dialoog, Explainer / Статья / Teabetekst; Aste and Tase stay as terms in every language. The About page is written in all three languages |
+| 18.12 | agent | Export file `estonian-ci-<date>.json`: `{app, version, exported, events}`, compact JSON, the same text for "Copy as text". Import accepts it, the stored object or a bare list of events; refuses another app's file, files over 10 MB and text without one valid event; adds events with new ids only and keeps the log in time order. Phones and tablets with file sharing get the share sheet, other devices a download; without clipboard access the text is shown to copy by hand |
+| 18.12 | agent | The time of the last export is kept per browser beside the log (`exported`), not as an event, so an import never resets another device's reminder. The reminder counts only this browser's reads, rates, answers and undos not yet exported |
+| 18.12 | agent | Words read counts at most one read per text and local day even after a merge; undo removes all of that day's reads of the text |
+| 18.12 | agent | Progress page: the per-text lemma counts travel in the page as JSON (no extra request), and the page and Settings join the precached app shell, so both open offline. Tase is the hero figure with a meter to the next threshold; the CEFR bars are meters (met, familiar) per level with a dashed 80% mark; the history lists days with a bar of words and the texts read. Colours come from one blue ramp checked with the dataviz palette rules, its own steps in dark mode |
+| 18.12 | agent | The make-up of a text is drawn as a thin segmented bar in four ordinal blue steps (A1 → other) with a legend of the figures; the text figures stay, so nothing depends on colour |
+| 18.12 | agent | The header carries Library, Progress, Settings and About; the library's words read links to Progress |

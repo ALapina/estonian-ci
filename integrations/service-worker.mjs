@@ -1,6 +1,7 @@
-// Writes dist/sw.js from src/sw.js after the build (DESIGN.md 9.3): fills in the base path, the app shell
-// to precache and a version that changes whenever a precached file changes. Text pages and audio are not
-// precached: they are cached when read or when the reader saves a text for offline.
+// Writes dist/sw.js from src/sw.js after the build (DESIGN.md 9.3): fills in the base path, the app shell to
+// precache (library, progress, settings, about, voices, series pages, assets) and a version that changes
+// whenever a precached file changes. Text pages and audio are not precached: they are cached when read or
+// when the reader saves a text for offline.
 
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
@@ -8,7 +9,18 @@ import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 /** Files under dist/ that form the app shell. */
-const SHELL = [/^index\.html$/, /^about\/index\.html$/, /^voices\/index\.html$/, /^s\/[^/]+\/index\.html$/, /^_astro\//, /^icons\//, /^favicon\.svg$/, /^manifest\.webmanifest$/];
+const SHELL = [
+  /^index\.html$/,
+  /^about\/index\.html$/,
+  /^voices\/index\.html$/,
+  /^progress\/index\.html$/,
+  /^settings\/index\.html$/,
+  /^s\/[^/]+\/index\.html$/,
+  /^_astro\//,
+  /^icons\//,
+  /^favicon\.svg$/,
+  /^manifest\.webmanifest$/,
+];
 
 function walk(dir) {
   return readdirSync(dir).flatMap((name) => {

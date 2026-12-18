@@ -1,9 +1,12 @@
 ---
 import '../styles/global.css';
+import T from '../components/T';
+import { DEFAULT_LANG, LANG_EVENT, LANG_KEY, LANGS, ui, type Msg } from '../lib/i18n';
 import { url } from '../lib/url';
 
 interface Props {
-  title?: string;
+  /** A page title: one string (an Estonian text title) or one per interface language. */
+  title?: string | Msg;
   description?: string;
   /** Pages with audio credit the voices in the footer (DESIGN.md 8). */
   audio?: boolean;
@@ -15,11 +18,16 @@ const {
   audio = false,
 } = Astro.props;
 const APP = 'Estonian CI';
-const fullTitle = title ? `${title} · ${APP}` : APP;
+const titleIn = (l: keyof Msg) => {
+  const t = typeof title === 'string' ? title : title?.[l];
+  return t ? `${t} · ${APP}` : APP;
+};
+// Every language's title on <html>, so the head script and the switch can set document.title.
+const titleAttrs = Object.fromEntries(LANGS.map((l) => [`data-title-${l}`, titleIn(l)]));
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={DEFAULT_LANG} {...titleAttrs}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -34,14 +42,40 @@ const fullTitle = title ? `${title} · ${APP}` : APP;
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content={APP} />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <title>{fullTitle}</title>
+    <title>{titleIn(DEFAULT_LANG)}</title>
+    <!-- The interface language before the first paint (src/lib/i18n.ts), and in step with other tabs. -->
+    <script is:inline define:vars={{ key: LANG_KEY, langs: LANGS, fallback: DEFAULT_LANG, event: LANG_EVENT }}>
+      (function () {
+        var html = document.documentElement;
+        function apply(l) {
+          if (langs.indexOf(l) < 0) l = fallback;
+          html.setAttribute('data-lang', l);
+          html.lang = l;
+          var t = html.getAttribute('data-title-' + l);
+          if (t) document.title = t;
+        }
+        var stored = null;
+        try {
+          stored = localStorage.getItem(key);
+        } catch (e) {}
+        apply(stored);
+        window.addEventListener('storage', function (e) {
+          if (e.key === key) {
+            apply(e.newValue);
+            window.dispatchEvent(new CustomEvent(event));
+          }
+        });
+      })();
+    </script>
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href={url()}>{APP}</a>
-      <nav aria-label="Sections">
-        <a href={url()}>Library</a>
-        <a href={url('about/')}>About</a>
+      <nav aria-label={ui.sections.en}>
+        <a href={url()}><T m={ui.library} /></a>
+        <a href={url('progress/')}><T m={ui.progress} /></a>
+        <a href={url('settings/')}><T m={ui.settings} /></a>
+        <a href={url('about/')}><T m={ui.about} /></a>
       </nav>
     </header>
     <main>
@@ -50,7 +84,7 @@ const fullTitle = title ? `${title} · ${APP}` : APP;
     <footer class="site-footer">
       {audio && <p lang="et">Heli: Neurokõne (TartuNLP)</p>}
       <p>
-        Free and non-commercial. Texts CC BY-NC-SA 4.0. <a href={url('about/')}>About, sources and privacy</a>.
+        <T m={ui.footerFree} /> <a href={url('about/')}><T m={ui.footerAbout} /></a>.
       </p>
     </footer>
     {

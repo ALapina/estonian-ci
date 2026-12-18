@@ -3,6 +3,8 @@
 // Audio URLs carry the recording's version (?v=): when a text gets new audio, the saved copy is "out of
 // date" until the reader saves it again, which also drops the old recording.
 import { useEffect, useState } from 'preact/hooks';
+import { ui } from '../lib/i18n';
+import T from './T';
 
 export const OFFLINE_CACHE = 'estonian-ci-offline';
 
@@ -57,20 +59,26 @@ export default function OfflineToggle({ files }: Props) {
     <p class="offline">
       {status === 'saved' ? (
         <>
-          <span class="offline-ok">✓ Available offline</span>{' '}
+          <span class="offline-ok">
+            <T m={ui.offlineSaved} />
+          </span>{' '}
           <button type="button" class="link-btn" onClick={remove}>
-            remove
+            <T m={ui.offlineRemove} />
           </button>
         </>
       ) : (
         <button type="button" class="link-btn" onClick={save} disabled={status === 'saving'}>
-          {status === 'saving'
-            ? 'Saving…'
-            : status === 'error'
-              ? 'Could not save; try again'
-              : status === 'stale'
-                ? 'The offline copy is out of date: save again'
-                : 'Save text and audio for offline'}
+          <T
+            m={
+              status === 'saving'
+                ? ui.offlineSaving
+                : status === 'error'
+                  ? ui.offlineError
+                  : status === 'stale'
+                    ? ui.offlineStale
+                    : ui.offlineSave
+            }
+          />
         </button>
       )}
     </p>

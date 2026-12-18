@@ -6,20 +6,21 @@ import OfflineToggle from '../../components/OfflineToggle';
 import Player from '../../components/Player';
 import Questions from '../../components/Questions';
 import ReadMarks from '../../components/ReadMarks';
+import T from '../../components/T';
 import Base from '../../layouts/Base.astro';
 import {
   allTexts,
   characters,
-  FORMAT_LABELS,
   makeup,
   paragraphs,
   reviewed,
   seriesById,
-  topicById,
+  topicLabels,
   words,
   wordsFromOtherTexts,
 } from '../../lib/content';
-import type { NewWord, TextEntry } from '../../lib/types';
+import { FORMAT, LANGS, ui, wordsN } from '../../lib/i18n';
+import type { TextEntry } from '../../lib/types';
 import { url } from '../../lib/url';
 
 export function getStaticPaths() {
@@ -37,6 +38,7 @@ const series = text.series ? seriesById.get(text.series.id) : undefined;
 const isReviewed = reviewed(text);
 const count = words(text);
 const mix = makeup(text);
+const levelParts = (['A1', 'A2', 'B1', 'other'] as const).map((key) => ({ key, share: mix[key] }));
 const others = wordsFromOtherTexts(text);
 const nameOf = (speaker: string) => text.cast?.[speaker]?.name ?? characters[speaker]?.name ?? speaker;
 const date = (iso: string) => iso.split('-').reverse().join('.');
@@ -47,7 +49,6 @@ const at = episodes.findIndex((t) => t.id === text.id);
 const prev = at > 0 ? episodes[at - 1] : undefined;
 const next = at >= 0 ? episodes[at + 1] : undefined;
 
-const KIND: Record<NewWord['kind'], string | null> = { new: null, borrowed: null, colloquial: 'colloq.', extra: null };
 // Audio URLs carry the recording's version, so a regenerated MP3 is never served from an old offline copy.
 const audioUrl = (path: string) => `${url(path)}${text.audio?.version ? `?v=${text.audio.version}` : ''}`;
 const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audioUrl(text.audio.story), audioUrl(text.audio.timings)] : [])];
@@ -56,17 +57,20 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
 <Base title={text.title} audio={!!storyAudio}>
   <article class={`text text-${text.format}`}>
     <p class="kicker">
-      {FORMAT_LABELS[text.format]} · Aste {text.aste} · {count} words
-      {series && text.series && <> · <a href={url(`s/${series.id}/`)} lang="et">{series.title}</a>, episode {text.series.episode}</>}
+      <T m={FORMAT[text.format]} /> · Aste {text.aste} · <T m={wordsN} a={[count]} />
+      {series && text.series && <> · <a href={url(`s/${series.id}/`)} lang="et">{series.title}</a>, <T m={ui.episode} a={[text.series.episode]} /></>}
     </p>
     <h1 lang="et">{text.title}</h1>
     <p class="tags">
-      {text.topics.map((id) => <span class="tag">{topicById.get(id)?.en ?? id}</span>)}
+      {text.topics.map((id) => <span class="tag">{topicLabels[id] ? <T m={topicLabels[id]} /> : id}</span>)}
       {
-        isReviewed ? (
-          <span class="badge badge-reviewed" lang="et" title="Checked by a person">Kontrollitud {date(text.review!.date)}</span>
-        ) : (
-          <span class="badge badge-ai" lang="et" title="Written by AI, not yet checked by a person">AI-tekst, ülevaatamata</span>
+        /* The badge text is Estonian (DESIGN.md 6.4); its tooltip follows the interface, so it is drawn once per language. */
+        LANGS.map((l) =>
+          isReviewed ? (
+            <span class="badge badge-reviewed" data-l={l} lang="et" title={ui.checkedTitle[l]}>Kontrollitud {date(text.review!.date)}</span>
+          ) : (
+            <span class="badge badge-ai" data-l={l} lang="et" title={ui.aiTitle[l]}>AI-tekst, ülevaatamata</span>
+          ),
         )
       }
     </p>
@@ -74,7 +78,7 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
     {
       storyAudio && (
         <div class="player">
-          <Player client:load src={audioUrl(storyAudio)} label="Audio" />
+          <Player client:load src={audioUrl(storyAudio)} />
         </div>
       )
     }
@@ -97,7 +101,7 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
     {
       text.newWords.length > 0 && (
         <section class="new-words" aria-labelledby="new-words-h">
-          <h2 id="new-words-h">New words</h2>
+          <h2 id="new-words-h"><T m={ui.newWords} /></h2>
           <ul>
             {text.newWords.map((w) => (
               <li>
@@ -109,10 +113,10 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
                   </>
                 )}
                 {' — '}
-                {KIND[w.kind] && <span class="kind">{KIND[w.kind]} </span>}
-                <span lang="en">{w.en}</span>
-                <span class="sep"> · </span>
-                <span lang="ru">{w.ru}</span>
+                {w.kind === 'colloquial' && <span class="kind"><T m={ui.colloq} /> </span>}
+                <span lang="en" data-tr="en">{w.en}</span>
+                <span class="sep" data-tr="both"> · </span>
+                <span lang="ru" data-tr="ru">{w.ru}</span>
               </li>
             ))}
           </ul>
@@ -123,13 +127,13 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
     {
       others.length > 0 && (
         <details class="other-words">
-          <summary>Words from other texts ({others.length})</summary>
+          <summary><T m={ui.otherWords} a={[others.length]} /></summary>
           <ul>
             {others.map((o) => (
               <li>
-                <span lang="et">{o.lemma}</span> — <span lang="en">{o.entry.en}</span>
-                <span class="sep"> · </span>
-                <span lang="ru">{o.entry.ru}</span>
+                <span lang="et">{o.lemma}</span> — <span lang="en" data-tr="en">{o.entry.en}</span>
+                <span class="sep" data-tr="both"> · </span>
+                <span lang="ru" data-tr="ru">{o.entry.ru}</span>
               </li>
             ))}
           </ul>
@@ -154,9 +158,24 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
       )
     }
 
-    <p class="makeup" title="Share of the story's words by etLex level; names and numbers left out">
-      Words by level: A1 {mix.A1}% · A2 {mix.A2}% · B1 {mix.B1}% · other {mix.other}%
-    </p>
+    <section class="makeup" aria-labelledby="makeup-h">
+      <h2 id="makeup-h" class="makeup-h"><T m={ui.makeup} /></h2>
+      {/* A thin segmented bar; the legend beside it carries every figure (DESIGN.md 5 item 7). */}
+      <div class="seg-bar" aria-hidden="true">
+        {levelParts.filter((p) => p.share > 0).map((p) => <span class={`seg lv-${p.key}`} style={`flex-grow: ${p.share}`} />)}
+      </div>
+      <ul class="legend">
+        {
+          levelParts.map((p) => (
+            <li>
+              <span class={`swatch lv-${p.key}`} aria-hidden="true" />
+              <span>{p.key === 'other' ? <T m={ui.otherLevel} /> : p.key} {p.share}%</span>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="makeup-note"><T m={ui.makeupNote} /></p>
+    </section>
 
     <ReadMarks client:load id={text.id} words={count} />
     <OfflineToggle client:idle files={offlineFiles} />
@@ -164,9 +183,9 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
 
   {
     series && (prev || next) && (
-      <nav class="pager" aria-label="Episodes">
-        {prev ? <a href={url(`t/${prev.id}/`)}>← Episode {prev.series!.episode}</a> : <span />}
-        {next ? <a href={url(`t/${next.id}/`)}>Episode {next.series!.episode} →</a> : <span />}
+      <nav class="pager" aria-label={ui.episodes.en}>
+        {prev ? <a href={url(`t/${prev.id}/`)}><T m={ui.prevEpisode} a={[prev.series!.episode]} /></a> : <span />}
+        {next ? <a href={url(`t/${next.id}/`)}><T m={ui.nextEpisode} a={[next.series!.episode]} /></a> : <span />}
       </nav>
     )
   }

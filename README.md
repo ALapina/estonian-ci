@@ -7,11 +7,12 @@ Site: https://alapina.github.io/estonian-ci/ (a Progressive Web App: add it to t
 ## How it works
 
 - Stories and series, everyday dialogues and explainers about Estonia and many other topics.
-- Texts assume the A1 vocabulary and teach A2, then B1. The A2 words of EKI's etLex list are ordered by corpus frequency and split into steps of about 150 words, **Aste** 1-7; B1 continues as Aste 8-20. Each text adds a few new words of its Aste, each used at least twice and listed under the text with English and Russian translations.
+- Texts assume the A1 vocabulary and teach A2, then B1. The A2 words of EKI's etLex list are ordered by corpus frequency and split into steps of about 150 words, **Aste** 1-7; B1 continues as Aste 8-20. Each text adds a few new words of its Aste, each used at least twice and listed under the text with a translation.
 - Two or three comprehension questions in Estonian under each text; explainers list their sources (Allikad).
 - Audio from [Neurokõne](https://neurokone.ee/) by TartuNLP, generated in advance as static MP3.
 - Every text passes an automatic check and an AI review; some texts are also checked by a person, and the site marks them.
-- Progress is stored in the browser as an event log; there are no accounts yet.
+- The interface is in English, Russian or Estonian; word translations follow it (both in the Estonian interface).
+- Progress (words read, the reader's level Tase, the words of the A1, A2 and B1 lists met so far, history by day) is computed from an event log in the browser; there are no accounts yet. Export and import move the log between devices and merge it.
 
 ## Documents
 

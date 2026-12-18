@@ -2,8 +2,10 @@
 // Voice samples (DESIGN.md 3.4). The author listens and may change the mapping in content/characters.json.
 import fs from 'node:fs';
 import path from 'node:path';
+import T from '../components/T';
 import Base from '../layouts/Base.astro';
 import { characters } from '../lib/content';
+import { ui } from '../lib/i18n';
 import { url } from '../lib/url';
 
 interface Sample {
@@ -19,11 +21,16 @@ const samples: Sample[] = fs.existsSync(indexFile) ? JSON.parse(fs.readFileSync(
 const sampleById = new Map(samples.map((s) => [s.id, s]));
 ---
 
-<Base title="Voices">
-  <h1>Voices</h1>
+<Base title={ui.voices}>
+  <h1><T m={ui.voices} /></h1>
   <p class="lead">
-    The voices are synthesised by Neurokõne (TartuNLP). Each recurring character keeps one voice, and no two speakers
-    of one text share a voice.
+    <T
+      m={{
+        en: 'The voices are synthesised by Neurokõne (TartuNLP). Each recurring character keeps one voice, and no two speakers of one text share a voice.',
+        ru: 'Голоса синтезирует Neurokõne (TartuNLP). У каждого постоянного персонажа один голос, и в одном тексте у двух говорящих никогда не бывает одного голоса.',
+        et: 'Hääled sünteesib Neurokõne (TartuNLP). Igal korduval tegelasel on oma hääl ja ühes tekstis pole kahel kõnelejal sama häält.',
+      }}
+    />
   </p>
   <ul class="voices">
     {
@@ -31,7 +38,7 @@ const sampleById = new Map(samples.map((s) => [s.id, s]));
         const s = sampleById.get(id);
         return (
           <li>
-            <strong lang="et">{c.name}</strong> · {c.note ?? id} · voice <code>{c.voice}</code>
+            <strong lang="et">{c.name}</strong> · <span lang="en">{c.note ?? id}</span> · <code>{c.voice}</code>
             {s && (
               <>
                 <div lang="et">{s.sentence}</div>

@@ -2,16 +2,23 @@
  * Reader state in the browser as an event log (DESIGN.md 9.6).
  *
  * Every action is an event with a unique id: "text read", "text rated", "question answered", "speed
- * changed". Read marks, reread counts, words read, ratings and answers are computed from the log, so
- * an import (phase 1) merges two logs by event id and never overwrites anything.
+ * changed", "language changed". Read marks, reread counts, words read, ratings, answers and settings are
+ * computed from the log, so an import merges two logs by event id and never overwrites anything.
  *
  * The origin alapina.github.io is shared with the predecessor, so the localStorage key carries the
  * project name. Every read and write is wrapped in try/catch: without storage the site still works and
  * marks last until the page closes. A version bump adds a migration in `migrate` and never wipes data.
+ *
+ * Export writes the whole log; import merges a log into this one by event id (DESIGN.md 9.6). The time of
+ * the last export is kept per browser, outside the log, for the backup reminder.
  */
+
+import { isLang, LANG_KEY, type Lang } from './i18n';
 
 export const STORAGE_KEY = 'estonian-ci';
 const VERSION = 1;
+/** Name of the app in an export file, so an import can refuse another site's file. */
+const APP = 'estonian-ci';
 
 export type Rating = 'easy' | 'fine' | 'hard';
 export const RATINGS: Rating[] = ['easy', 'fine', 'hard'];
@@ -29,7 +36,8 @@ export type ReaderEvent =
   | (EventBase & { type: 'undo'; event: string })
   | (EventBase & { type: 'rate'; text: string; rating: Rating | null })
   | (EventBase & { type: 'answer'; text: string; question: number; option: number | null })
-  | (EventBase & { type: 'speed'; speed: number });
+  | (EventBase & { type: 'speed'; speed: number })
+  | (EventBase & { type: 'lang'; lang: Lang });
 
 /** An event as the callers create it, before it gets an id and a time. */
 export type NewEvent = ReaderEvent extends infer E ? (E extends ReaderEvent ? Omit<E, 'id' | 'at'> : never) : never;
@@ -39,6 +47,8 @@ interface Stored {
   /** Random id of this browser's storage, part of every event id. */
   device: string;
   events: ReaderEvent[];
+  /** ISO time of the last export from this browser; not an event, so it never travels to another device. */
+  exported?: string;
 }
 
 const CHANGE_EVENT = 'estonian-ci-state-change';
@@ -64,6 +74,8 @@ function isEvent(x: unknown): x is ReaderEvent {
       return typeof e.text === 'string' && typeof e.question === 'number' && (e.option === null || typeof e.option === 'number');
     case 'speed':
       return typeof e.speed === 'number' && SPEEDS.includes(e.speed);
+    case 'lang':
+      return isLang(e.lang);
     default:
       // An event type from a newer build: kept, ignored by this one.
       return true;
@@ -74,7 +86,9 @@ function migrate(raw: unknown): Stored {
   const obj = (raw && typeof raw === 'object' ? raw : {}) as Partial<Stored>;
   // Version 1 is the first one. Later versions add their steps here, in order.
   const events = Array.isArray(obj.events) ? obj.events.filter(isEvent) : [];
-  return { version: VERSION, device: typeof obj.device === 'string' ? obj.device : randomId(), events };
+  const out: Stored = { version: VERSION, device: typeof obj.device === 'string' ? obj.device : randomId(), events };
+  if (typeof obj.exported === 'string') out.exported = obj.exported;
+  return out;
 }
 
 function load(): Stored {
@@ -92,10 +106,33 @@ function save(state: Stored): void {
   memory = state;
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    // The head script reads the language before the page is drawn, without parsing the whole log.
+    const lang = lastLang(state.events);
+    if (lang && window.localStorage.getItem(LANG_KEY) !== lang) window.localStorage.setItem(LANG_KEY, lang);
   } catch {
     // Private mode or full storage: the mark lives until the page closes.
   }
   window.dispatchEvent(new CustomEvent(CHANGE_EVENT));
+}
+
+function lastLang(list: ReaderEvent[]): Lang | null {
+  for (let i = list.length - 1; i >= 0; i--) {
+    const e = list[i]!;
+    if (e.type === 'lang') return e.lang;
+  }
+  return null;
+}
+
+/** False when the browser refuses storage (some private modes): progress then lasts until the page closes. */
+export function storageWorks(): boolean {
+  try {
+    const probe = `${STORAGE_KEY}-probe`;
+    window.localStorage.setItem(probe, '1');
+    window.localStorage.removeItem(probe);
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 /** Appends an event and returns it. */
@@ -131,9 +168,18 @@ function effective(list: ReaderEvent[]): ReaderEvent[] {
   return list.filter((e) => e.type !== 'undo' && !undone.has(e.id));
 }
 
+export interface Read {
+  /** The read event that counts. */
+  id: string;
+  at: string;
+  words: number;
+  /** Every read event of this text on the same day, this one first: two merged devices may both hold one. */
+  ids: string[];
+}
+
 export interface TextProgress {
-  /** Read events, oldest first. */
-  reads: { id: string; at: string; words: number }[];
+  /** Reads that count, oldest first: at most one per text and day (DESIGN.md 7.1). */
+  reads: Read[];
   rating: Rating | null;
   /** Chosen option per question index. */
   answers: Record<number, number | null>;
@@ -142,6 +188,8 @@ export interface TextProgress {
 export interface Summary {
   texts: Record<string, TextProgress>;
   speed: number;
+  /** The interface language the reader chose, or null for the default. */
+  lang: Lang | null;
   wordsRead: number;
 }
 
@@ -155,20 +203,115 @@ export function summarise(list: ReaderEvent[] = events()): Summary {
   const texts: Record<string, TextProgress> = {};
   const of = (id: string) => (texts[id] ??= { reads: [], rating: null, answers: {} });
   let speed = 1;
+  let lang: Lang | null = null;
   let wordsRead = 0;
-  for (const e of [...effective(list)].sort((a, b) => a.at.localeCompare(b.at))) {
+  for (const e of [...effective(list)].sort((a, b) => a.at.localeCompare(b.at) || a.id.localeCompare(b.id))) {
     if (e.type === 'read') {
-      of(e.text).reads.push({ id: e.id, at: e.at, words: e.words });
-      wordsRead += e.words;
+      // After a merge two devices may each have counted the same text on the same day: only the first counts.
+      const reads = of(e.text).reads;
+      const same = reads.find((r) => dayOf(r.at) === dayOf(e.at));
+      if (same) same.ids.push(e.id);
+      else {
+        reads.push({ id: e.id, at: e.at, words: e.words, ids: [e.id] });
+        wordsRead += e.words;
+      }
     } else if (e.type === 'rate') of(e.text).rating = e.rating;
     else if (e.type === 'answer') of(e.text).answers[e.question] = e.option;
     else if (e.type === 'speed') speed = e.speed;
+    else if (e.type === 'lang') lang = e.lang;
   }
-  return { texts, speed, wordsRead };
+  return { texts, speed, lang, wordsRead };
 }
 
 /** DESIGN.md 7.1: "Read again" counts at most once a day per text. */
 export function readToday(p: TextProgress | undefined): boolean {
   const today = dayOf(new Date().toISOString());
   return !!p?.reads.some((r) => dayOf(r.at) === today);
+}
+
+// Export, import and the backup reminder (DESIGN.md 9.6) --------------------------------------------
+
+/** The whole log as the text of an export file. */
+export function exportText(): string {
+  const { events: list } = load();
+  return JSON.stringify({ app: APP, version: VERSION, exported: new Date().toISOString(), events: list });
+}
+
+/** Records that the reader exported the log from this browser, which resets the backup reminder. */
+export function markExported(): void {
+  save({ ...load(), exported: new Date().toISOString() });
+}
+
+export function lastExport(): string | null {
+  return load().exported ?? null;
+}
+
+export type ImportResult =
+  | { ok: true; added: number; duplicates: number; skipped: number }
+  | { ok: false; reason: 'broken' | 'foreign' };
+
+/**
+ * Merges two logs: every event of `incoming` whose id `local` lacks is added; nothing is changed or removed.
+ * Pure, so it can be tested on its own. The result is in time order.
+ */
+export function mergeEvents(
+  local: ReaderEvent[],
+  incoming: unknown[],
+): { events: ReaderEvent[]; added: number; duplicates: number; skipped: number } {
+  const ids = new Set(local.map((e) => e.id));
+  const fresh: ReaderEvent[] = [];
+  let duplicates = 0;
+  let skipped = 0;
+  for (const x of incoming) {
+    if (!isEvent(x)) skipped++;
+    else if (ids.has(x.id)) duplicates++;
+    else {
+      ids.add(x.id);
+      fresh.push(x);
+    }
+  }
+  const events = [...local, ...fresh].sort((a, b) => a.at.localeCompare(b.at) || a.id.localeCompare(b.id));
+  return { events, added: fresh.length, duplicates, skipped };
+}
+
+/** Reads an export (or the stored object, or a bare list of events) and merges it into the local log. */
+export function importText(text: string): ImportResult {
+  let data: unknown;
+  try {
+    data = JSON.parse(text.trim());
+  } catch {
+    return { ok: false, reason: 'broken' };
+  }
+  let incoming: unknown;
+  if (Array.isArray(data)) incoming = data;
+  else if (data && typeof data === 'object') {
+    const obj = data as Record<string, unknown>;
+    if ('app' in obj && obj.app !== APP) return { ok: false, reason: 'foreign' };
+    incoming = obj.events;
+  }
+  if (!Array.isArray(incoming)) return { ok: false, reason: 'broken' };
+  const state = load();
+  const merged = mergeEvents(state.events, incoming);
+  // Nothing but unreadable entries: not a log of this site.
+  if (merged.skipped > 0 && merged.added === 0 && merged.duplicates === 0) return { ok: false, reason: 'broken' };
+  if (merged.added > 0) save({ ...state, events: merged.events });
+  return { ok: true, added: merged.added, duplicates: merged.duplicates, skipped: merged.skipped };
+}
+
+export const BACKUP_DAYS = 14;
+const PROGRESS_TYPES = new Set(['read', 'undo', 'rate', 'answer']);
+
+/**
+ * The backup reminder (DESIGN.md 9.6): due when this browser holds progress made here that no export
+ * contains yet, and the last export, or else the oldest such event, is more than 14 days old. Settings
+ * changes do not count, and neither do imported events, which already live in a file.
+ */
+export function backupDue(now = Date.now()): boolean {
+  const state = load();
+  const own = state.events.filter(
+    (e) => PROGRESS_TYPES.has(e.type) && e.id.startsWith(`${state.device}-`) && (!state.exported || e.at > state.exported),
+  );
+  if (own.length === 0) return false;
+  const since = state.exported ?? own.reduce((min, e) => (e.at < min ? e.at : min), own[0]!.at);
+  return now - Date.parse(since) > BACKUP_DAYS * 86_400_000;
 }

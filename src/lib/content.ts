@@ -3,6 +3,7 @@
 import asteJson from '../../content/vocab/aste.json';
 import baseJson from '../../content/vocab/base.json';
 import charactersJson from '../../content/characters.json';
+import type { Msg } from './i18n';
 import konekeelJson from '../../content/vocab/konekeel.json';
 import lexiconJson from '../../content/vocab/lexicon.json';
 import seriesJson from '../../content/series.json';
@@ -50,11 +51,8 @@ export function allTexts(): TextEntry[] {
 export const topicById = new Map(topics.map((t) => [t.id, t]));
 export const seriesById = new Map(seriesList.map((s) => [s.id, s]));
 
-export const FORMAT_LABELS: Record<Format, string> = {
-  story: 'Story',
-  dialogue: 'Dialogue',
-  explainer: 'Explainer',
-};
+/** Topic id → its label in each interface language. */
+export const topicLabels: Record<string, Msg> = Object.fromEntries(topics.map((t) => [t.id, { en: t.en, ru: t.ru, et: t.et }]));
 
 /** Consecutive segments with the same `para` form one paragraph. */
 export function paragraphs(text: TextEntry): { seg: Segment; index: number }[][] {

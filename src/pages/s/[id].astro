@@ -1,8 +1,10 @@
 ---
 // A series page (DESIGN.md 9.4): description and episodes in order.
 import Library from '../../components/Library';
+import T from '../../components/T';
 import Base from '../../layouts/Base.astro';
-import { allTexts, card, characters, FORMAT_LABELS, seriesList, topics } from '../../lib/content';
+import { allTexts, card, characters, seriesList, topicLabels } from '../../lib/content';
+import { ui } from '../../lib/i18n';
 import type { Series } from '../../lib/types';
 import { url } from '../../lib/url';
 
@@ -18,16 +20,17 @@ const { series } = Astro.props;
 const cards = allTexts()
   .filter((t) => t.series?.id === series.id)
   .map((t) => card(t, url(`t/${t.id}/`)));
-const topicLabels = Object.fromEntries(topics.map((t) => [t.id, t.en]));
 ---
 
 <Base title={series.title}>
-  <p class="kicker">Series · {cards.length} of {series.planned} episodes</p>
+  <p class="kicker"><T m={ui.seriesKicker} a={[cards.length, series.planned]} /></p>
   <h1 lang="et">{series.title}</h1>
-  <p class="lead">{series.summary.en}</p>
+  <p class="lead">
+    <span data-l="en">{series.summary.en}</span><span data-l="ru">{series.summary.ru}</span><span data-l="et" lang="et">{series.summary.et}</span>
+  </p>
   <p class="cast">
     {series.characters.map((id) => characters[id]).filter(Boolean).map((c, i) => <>{i > 0 && ', '}<span lang="et">{c!.name}</span></>)}
   </p>
-  {cards.length === 0 && <p>The first episode is coming soon.</p>}
-  {cards.length > 0 && <Library client:load cards={cards} topicLabels={topicLabels} formatLabels={FORMAT_LABELS} series={series.id} />}
+  {cards.length === 0 && <p><T m={ui.firstEpisodeSoon} /></p>}
+  {cards.length > 0 && <Library client:load cards={cards} topicLabels={topicLabels} series={series.id} />}
 </Base>
