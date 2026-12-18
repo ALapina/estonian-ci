@@ -1,4 +1,10 @@
 {
+  "ehk": {
+    "ru": "может быть",
+    "en": "perhaps, maybe",
+    "kind": "new",
+    "introducedIn": "0009"
+  },
   "enam": {
     "ru": "больше (не)",
     "en": "(not) any more",
@@ -11,11 +17,65 @@
     "kind": "new",
     "introducedIn": "0006"
   },
+  "gladiaator": {
+    "ru": "гладиатор",
+    "en": "gladiator",
+    "kind": "borrowed",
+    "introducedIn": "0010"
+  },
+  "hiiglane": {
+    "ru": "великан",
+    "en": "giant",
+    "kind": "borrowed",
+    "introducedIn": "0012"
+  },
+  "hiljem": {
+    "ru": "позже",
+    "en": "later",
+    "kind": "new",
+    "introducedIn": "0013"
+  },
+  "hoidma": {
+    "ru": "держать",
+    "en": "to hold",
+    "kind": "new",
+    "introducedIn": "0012"
+  },
+  "hoone": {
+    "ru": "здание",
+    "en": "building",
+    "kind": "new",
+    "introducedIn": "0010"
+  },
   "hotell": {
     "ru": "гостиница, отель",
     "en": "hotel",
     "kind": "new",
     "introducedIn": "0002"
+  },
+  "ikkagi": {
+    "ru": "всё-таки, всё равно",
+    "en": "anyway, after all",
+    "kind": "new",
+    "introducedIn": "0015"
+  },
+  "jagama": {
+    "ru": "делить",
+    "en": "to split, to share",
+    "kind": "new",
+    "introducedIn": "0015"
+  },
+  "joonistama": {
+    "ru": "рисовать",
+    "en": "to draw",
+    "kind": "extra",
+    "introducedIn": "0010"
+  },
+  "jube": {
+    "ru": "ужасно, жутко",
+    "en": "terribly, awfully",
+    "kind": "colloquial",
+    "introducedIn": "0016"
   },
   "juhtuma": {
     "ru": "случаться",
@@ -35,11 +95,35 @@
     "kind": "borrowed",
     "introducedIn": "0006"
   },
+  "jätkama": {
+    "ru": "продолжать",
+    "en": "to continue",
+    "kind": "new",
+    "introducedIn": "0016"
+  },
   "jätma": {
     "ru": "оставлять",
     "en": "to leave (behind)",
     "kind": "new",
     "introducedIn": "0003"
+  },
+  "jääma": {
+    "ru": "оставаться; отставать",
+    "en": "to stay; to be left behind",
+    "kind": "new",
+    "introducedIn": "0016"
+  },
+  "kabel": {
+    "ru": "капелла",
+    "en": "chapel",
+    "kind": "extra",
+    "introducedIn": "0011"
+  },
+  "kaduma": {
+    "ru": "пропадать, исчезать",
+    "en": "to disappear, to get lost",
+    "kind": "new",
+    "introducedIn": "0012"
   },
   "kandma": {
     "ru": "носить (одежду); нести",
@@ -59,11 +143,29 @@
     "kind": "borrowed",
     "introducedIn": "0005"
   },
+  "katus": {
+    "ru": "крыша",
+    "en": "roof",
+    "kind": "extra",
+    "introducedIn": "0013"
+  },
+  "keegi": {
+    "ru": "кто-то, кто-нибудь; (не) никто",
+    "en": "someone, anyone; (not) anyone",
+    "kind": "new",
+    "introducedIn": "0010"
+  },
   "keskus": {
     "ru": "центр",
     "en": "centre",
     "kind": "new",
     "introducedIn": "0002"
+  },
+  "kiire": {
+    "ru": "спешка",
+    "en": "hurry, rush",
+    "kind": "new",
+    "introducedIn": "0016"
   },
   "king": {
     "ru": "туфли",
@@ -83,11 +185,23 @@
     "kind": "new",
     "introducedIn": "0006"
   },
+  "kohta": {
+    "ru": "за, на (каждый)",
+    "en": "per",
+    "kind": "new",
+    "introducedIn": "0015"
+  },
   "kohver": {
     "ru": "чемодан",
     "en": "suitcase",
     "kind": "borrowed",
     "introducedIn": "0003"
+  },
+  "kokk": {
+    "ru": "повар",
+    "en": "cook, chef",
+    "kind": "extra",
+    "introducedIn": "0009"
   },
   "kraad": {
     "ru": "градус",
@@ -107,6 +221,18 @@
     "kind": "new",
     "introducedIn": "0001"
   },
+  "kuule": {
+    "ru": "слушай",
+    "en": "listen, hey",
+    "kind": "colloquial",
+    "introducedIn": "0015"
+  },
+  "kuuluma": {
+    "ru": "принадлежать, входить в состав",
+    "en": "to belong, to be part of",
+    "kind": "new",
+    "introducedIn": "0011"
+  },
   "kõrge": {
     "ru": "высокий",
     "en": "high",
@@ -124,6 +250,12 @@
     "en": "cool",
     "kind": "colloquial",
     "introducedIn": "0008"
+  },
+  "legend": {
+    "ru": "легенда",
+    "en": "legend",
+    "kind": "borrowed",
+    "introducedIn": "0012"
   },
   "lennujaam": {
     "ru": "аэропорт",
@@ -143,11 +275,53 @@
     "kind": "new",
     "introducedIn": "0004"
   },
+  "lööma": {
+    "ru": "бить, ударять",
+    "en": "to hit, to strike",
+    "kind": "new",
+    "introducedIn": "0012"
+  },
   "maanduma": {
     "ru": "приземляться",
     "en": "to land",
     "kind": "borrowed",
     "introducedIn": "0005"
+  },
+  "maha": {
+    "ru": "вниз, на землю",
+    "en": "down",
+    "kind": "new",
+    "introducedIn": "0012"
+  },
+  "maitsev": {
+    "ru": "вкусный",
+    "en": "tasty, delicious",
+    "kind": "borrowed",
+    "introducedIn": "0009"
+  },
+  "menüü": {
+    "ru": "меню",
+    "en": "menu",
+    "kind": "borrowed",
+    "introducedIn": "0009"
+  },
+  "mhm": {
+    "ru": "угу",
+    "en": "uh-huh",
+    "kind": "colloquial",
+    "introducedIn": "0015"
+  },
+  "mingi": {
+    "ru": "какой-то",
+    "en": "some (kind of)",
+    "kind": "new",
+    "introducedIn": "0014"
+  },
+  "miski": {
+    "ru": "что-то, что-нибудь",
+    "en": "something, anything",
+    "kind": "new",
+    "introducedIn": "0009"
   },
   "mootorratas": {
     "ru": "мотоцикл",
@@ -155,17 +329,65 @@
     "kind": "extra",
     "introducedIn": "0007"
   },
+  "muu": {
+    "ru": "другой, иной",
+    "en": "other, else",
+    "kind": "new",
+    "introducedIn": "0009"
+  },
+  "muuseum": {
+    "ru": "музей",
+    "en": "museum",
+    "kind": "borrowed",
+    "introducedIn": "0011"
+  },
+  "muutuma": {
+    "ru": "становиться, меняться",
+    "en": "to become, to change",
+    "kind": "new",
+    "introducedIn": "0013"
+  },
   "mõni": {
     "ru": "некоторый, какой-нибудь",
     "en": "some",
     "kind": "new",
     "introducedIn": "0008"
   },
+  "mäng": {
+    "ru": "игра",
+    "en": "game",
+    "kind": "new",
+    "introducedIn": "0010"
+  },
+  "naaber": {
+    "ru": "сосед, соседка",
+    "en": "neighbour",
+    "kind": "borrowed",
+    "introducedIn": "0014"
+  },
+  "no": {
+    "ru": "ну",
+    "en": "well",
+    "kind": "colloquial",
+    "introducedIn": "0015"
+  },
+  "noh": {
+    "ru": "ну, так",
+    "en": "well, so",
+    "kind": "colloquial",
+    "introducedIn": "0016"
+  },
   "näiteks": {
     "ru": "например",
     "en": "for example",
     "kind": "new",
     "introducedIn": "0007"
+  },
+  "oi": {
+    "ru": "ой",
+    "en": "oh",
+    "kind": "colloquial",
+    "introducedIn": "0016"
   },
   "otsus": {
     "ru": "решение",
@@ -179,11 +401,35 @@
     "kind": "new",
     "introducedIn": "0001"
   },
+  "paavst": {
+    "ru": "Папа Римский",
+    "en": "the Pope",
+    "kind": "extra",
+    "introducedIn": "0011"
+  },
+  "paremini": {
+    "ru": "лучше",
+    "en": "better",
+    "kind": "new",
+    "introducedIn": "0016"
+  },
   "pilv": {
     "ru": "облако",
     "en": "cloud",
     "kind": "extra",
     "introducedIn": "0005"
+  },
+  "pime": {
+    "ru": "тёмный",
+    "en": "dark",
+    "kind": "borrowed",
+    "introducedIn": "0013"
+  },
+  "pitsa": {
+    "ru": "пицца",
+    "en": "pizza",
+    "kind": "extra",
+    "introducedIn": "0009"
   },
   "praam": {
     "ru": "паром",
@@ -191,11 +437,29 @@
     "kind": "borrowed",
     "introducedIn": "0007"
   },
+  "probleem": {
+    "ru": "проблема",
+    "en": "problem",
+    "kind": "new",
+    "introducedIn": "0013"
+  },
   "proovima": {
     "ru": "пробовать",
     "en": "to try",
     "kind": "new",
     "introducedIn": "0008"
+  },
+  "põhjus": {
+    "ru": "причина",
+    "en": "reason",
+    "kind": "new",
+    "introducedIn": "0011"
+  },
+  "põlv": {
+    "ru": "колено",
+    "en": "knee",
+    "kind": "extra",
+    "introducedIn": "0016"
   },
   "päkapikk": {
     "ru": "рождественский гном",
@@ -209,11 +473,23 @@
     "kind": "new",
     "introducedIn": "0008"
   },
+  "riik": {
+    "ru": "государство, страна",
+    "en": "country, state",
+    "kind": "new",
+    "introducedIn": "0011"
+  },
   "saar": {
     "ru": "остров",
     "en": "island",
     "kind": "new",
     "introducedIn": "0007"
+  },
+  "saatma": {
+    "ru": "посылать, отправлять",
+    "en": "to send",
+    "kind": "new",
+    "introducedIn": "0014"
   },
   "salm": {
     "ru": "стишок",
@@ -227,6 +503,12 @@
     "kind": "new",
     "introducedIn": "0006"
   },
+  "siiski": {
+    "ru": "всё же, всё-таки",
+    "en": "still, all the same",
+    "kind": "new",
+    "introducedIn": "0011"
+  },
   "soovitama": {
     "ru": "советовать, рекомендовать",
     "en": "to recommend",
@@ -238,6 +520,18 @@
     "en": "slipper",
     "kind": "extra",
     "introducedIn": "0006"
+  },
+  "suusk": {
+    "ru": "лыжа",
+    "en": "ski",
+    "kind": "extra",
+    "introducedIn": "0013"
+  },
+  "suutma": {
+    "ru": "мочь, быть в силах",
+    "en": "to be able, can",
+    "kind": "new",
+    "introducedIn": "0011"
   },
   "tasuma": {
     "ru": "платить",
@@ -269,11 +563,23 @@
     "kind": "new",
     "introducedIn": "0005"
   },
+  "tõttu": {
+    "ru": "из-за",
+    "en": "because of",
+    "kind": "new",
+    "introducedIn": "0016"
+  },
   "täis": {
     "ru": "полный",
     "en": "full",
     "kind": "new",
     "introducedIn": "0003"
+  },
+  "täpselt": {
+    "ru": "точно, именно",
+    "en": "exactly",
+    "kind": "new",
+    "introducedIn": "0015"
   },
   "umbes": {
     "ru": "примерно, около",
@@ -281,11 +587,29 @@
     "kind": "new",
     "introducedIn": "0002"
   },
+  "uuesti": {
+    "ru": "снова, заново",
+    "en": "again",
+    "kind": "new",
+    "introducedIn": "0015"
+  },
+  "vaenlane": {
+    "ru": "враг",
+    "en": "enemy",
+    "kind": "extra",
+    "introducedIn": "0012"
+  },
   "vahel": {
     "ru": "иногда",
     "en": "sometimes",
     "kind": "new",
     "introducedIn": "0008"
+  },
+  "vaid": {
+    "ru": "а (не …, а …)",
+    "en": "but (not …, but …)",
+    "kind": "new",
+    "introducedIn": "0010"
   },
   "valik": {
     "ru": "выбор",
@@ -293,11 +617,29 @@
     "kind": "new",
     "introducedIn": "0002"
   },
+  "vanapagan": {
+    "ru": "Ванапаган (чёрт)",
+    "en": "Vanapagan (the devil)",
+    "kind": "extra",
+    "introducedIn": "0012"
+  },
   "vanem": {
     "ru": "родитель",
     "en": "parent",
     "kind": "new",
     "introducedIn": "0006"
+  },
+  "varem": {
+    "ru": "раньше",
+    "en": "earlier",
+    "kind": "new",
+    "introducedIn": "0013"
+  },
+  "vastu tulema": {
+    "ru": "выходить навстречу",
+    "en": "to come to meet",
+    "kind": "new",
+    "introducedIn": "0014"
   },
   "veidi": {
     "ru": "немного, слегка",
@@ -317,6 +659,12 @@
     "kind": "new",
     "introducedIn": "0001"
   },
+  "võitma": {
+    "ru": "победить, выиграть",
+    "en": "to win",
+    "kind": "new",
+    "introducedIn": "0010"
+  },
   "võrdlema": {
     "ru": "сравнивать",
     "en": "to compare",
@@ -329,6 +677,12 @@
     "kind": "new",
     "introducedIn": "0007"
   },
+  "välja nägema": {
+    "ru": "выглядеть",
+    "en": "to look (good, tasty)",
+    "kind": "new",
+    "introducedIn": "0009"
+  },
   "õnn": {
     "ru": "удача; счастье",
     "en": "luck; happiness",
@@ -340,6 +694,12 @@
     "en": "maybe, how about",
     "kind": "colloquial",
     "introducedIn": "0008"
+  },
+  "ära minema": {
+    "ru": "уходить, уезжать",
+    "en": "to go away, to leave",
+    "kind": "new",
+    "introducedIn": "0014"
   },
   "ümber": {
     "ru": "вокруг",

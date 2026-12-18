@@ -1,0 +1,78 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 60.07,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 2.477
+      },
+      {
+        "segment": 1,
+        "start": 3.177,
+        "end": 7.005
+      },
+      {
+        "segment": 2,
+        "start": 7.705,
+        "end": 11.267
+      },
+      {
+        "segment": 3,
+        "start": 11.967,
+        "end": 16.561
+      },
+      {
+        "segment": 4,
+        "start": 17.261,
+        "end": 23.248
+      },
+      {
+        "segment": 5,
+        "start": 23.948,
+        "end": 25.318
+      },
+      {
+        "segment": 6,
+        "start": 26.018,
+        "end": 29.815
+      },
+      {
+        "segment": 7,
+        "start": 30.515,
+        "end": 35.074
+      },
+      {
+        "segment": 8,
+        "start": 35.774,
+        "end": 38.663
+      },
+      {
+        "segment": 9,
+        "start": 39.363,
+        "end": 46.149
+      },
+      {
+        "segment": 10,
+        "start": 46.849,
+        "end": 50.017
+      },
+      {
+        "segment": 11,
+        "start": 50.717,
+        "end": 54.95
+      },
+      {
+        "segment": 12,
+        "start": 55.65,
+        "end": 58.017
+      },
+      {
+        "segment": 13,
+        "start": 58.717,
+        "end": 59.82
+      }
+    ]
+  }
+}

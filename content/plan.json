@@ -2,52 +2,539 @@
   "about": "Planned texts of the current and earlier batches (DESIGN.md 12 step 2, docs/batch.md). The check treats the planned words of entries with a lower id as introduced, so writers can work in parallel.",
   "entries": [
     {
-      "id": "0001", "aste": 1, "format": "story", "topics": ["travel", "italy"], "series": { "id": "rooma", "episode": 1 },
-      "newWords": ["otsustama", "otsus", "võimalus", "kunagi", "lootma", "kutsuma"], "borrowed": [], "colloquial": [], "repeat": [],
-      "characters": ["narrator", "liis", "tanel", "vika"],
+      "id": "0001",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "travel",
+        "italy"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 1
+      },
+      "newWords": [
+        "otsustama",
+        "otsus",
+        "võimalus",
+        "kunagi",
+        "lootma",
+        "kutsuma"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
       "idea": "A dark, rainy November evening in Kalamaja. Liis looks at pictures of Rome; she has always wanted to go one day. Tanel has a holiday in January and says: why not now? They hope the tickets are cheap and decide to go. Liis calls Vika and invites her; Vika says yes and asks if there is snow in Rome."
     },
     {
-      "id": "0002", "aste": 1, "format": "story", "topics": ["travel", "italy", "money"], "series": { "id": "rooma", "episode": 2 },
-      "newWords": ["hotell", "valik", "võrdlema", "umbes", "soovitama", "keskus"], "borrowed": [], "colloquial": [], "repeat": ["otsustama"],
-      "characters": ["narrator", "liis", "tanel", "vika"],
+      "id": "0002",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "travel",
+        "italy",
+        "money"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 2
+      },
+      "newWords": [
+        "hotell",
+        "valik",
+        "võrdlema",
+        "umbes",
+        "soovitama",
+        "keskus"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "otsustama"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
       "idea": "Saturday at Liis and Tanel's flat; Vika comes too. They buy plane tickets online and look for a hotel. Many hotels: a big choice. Tanel compares prices; one hotel is cheap but far from the centre, one is in the centre and costs more. Vika's colleague recommends a small hotel near the centre. They decide together. Vika mixes up a word and Liis explains."
     },
     {
-      "id": "0003", "aste": 1, "format": "story", "topics": ["travel", "italy", "weather"], "series": { "id": "rooma", "episode": 3 },
-      "newWords": ["kandma", "täis", "jätma", "veidi"], "borrowed": ["kohver", "kraad"], "colloquial": [], "repeat": ["hotell", "umbes"],
-      "characters": ["narrator", "liis", "tanel", "vika"],
+      "id": "0003",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "travel",
+        "italy",
+        "weather"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 3
+      },
+      "newWords": [
+        "kandma",
+        "täis",
+        "jätma",
+        "veidi"
+      ],
+      "borrowed": [
+        "kohver",
+        "kraad"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "hotell",
+        "umbes"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
       "idea": "The evening before the trip, packing. In Tallinn it is about minus five degrees; in Rome in January about twelve degrees in the day and three at night, sometimes rain. Liis wants to take many clothes; the suitcase is full. Tanel says what to wear and what to leave at home: a light jacket and an umbrella, not a winter hat. Vika calls: her suitcase is full of shoes."
     },
     {
-      "id": "0004", "aste": 1, "format": "story", "topics": ["travel", "transport"], "series": { "id": "rooma", "episode": 4 },
-      "newWords": ["jõudma", "kaotama", "juhtuma", "lõpuks", "õnn"], "borrowed": ["lennujaam"], "colloquial": [], "repeat": ["kohver"],
-      "characters": ["narrator", "liis", "tanel", "vika"],
+      "id": "0004",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "travel",
+        "transport"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 4
+      },
+      "newWords": [
+        "jõudma",
+        "kaotama",
+        "juhtuma",
+        "lõpuks",
+        "õnn"
+      ],
+      "borrowed": [
+        "lennujaam"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "kohver"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
       "idea": "Early morning at Tallinn airport. Liis and Tanel arrive in time; Vika is late, the bus is slow. Then Vika cannot find her passport and thinks she has lost it: what happens now? It is in her coat pocket. Luck! Finally all three sit at the gate."
     },
     {
-      "id": "0005", "aste": 1, "format": "story", "topics": ["travel", "transport"], "series": { "id": "rooma", "episode": 5 },
-      "newWords": ["tunne", "kõrge", "tõesti", "enam"], "borrowed": ["kartma", "maanduma"], "colloquial": [], "repeat": ["lennujaam", "lootma"],
-      "characters": ["narrator", "liis", "tanel", "vika"],
+      "id": "0005",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "travel",
+        "transport"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 5
+      },
+      "newWords": [
+        "tunne",
+        "kõrge",
+        "tõesti",
+        "enam"
+      ],
+      "borrowed": [
+        "kartma",
+        "maanduma"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "lennujaam",
+        "lootma"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
       "idea": "The flight. Tanel is a little afraid of flying; the plane goes high, he has a strange feeling. Liis holds his hand, Vika talks about Rome. Over the clouds the sun shines. Tanel is really surprised that he is no longer afraid. The plane lands in Rome; it is warm and green."
     },
     {
-      "id": "0006", "aste": 1, "format": "explainer", "topics": ["traditions", "food"],
-      "newWords": ["kirik", "vanem", "eriti", "samuti"], "borrowed": ["jõulud", "päkapikk"], "colloquial": [], "repeat": ["jätma"],
-      "characters": ["narrator"],
+      "id": "0006",
+      "aste": 1,
+      "format": "explainer",
+      "topics": [
+        "traditions",
+        "food"
+      ],
+      "newWords": [
+        "kirik",
+        "vanem",
+        "eriti",
+        "samuti"
+      ],
+      "borrowed": [
+        "jõulud",
+        "päkapikk"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "jätma"
+      ],
+      "characters": [
+        "narrator"
+      ],
       "idea": "Christmas in Estonia, from the sources: 24 December is a day off since 2005; in many families with children a slipper goes on the windowsill in the evenings before Christmas and a päkapikk brings sweets; päkapikud are jõuluvana's helpers who check whether children behave; a tree in the room; jõuluvana brings gifts and children say a verse; traditional food: verivorst, roast pork, potatoes and sauerkraut, gingerbread; many people go to church and light candles on relatives' graves."
     },
     {
-      "id": "0007", "aste": 1, "format": "explainer", "topics": ["islands", "nature"],
-      "newWords": ["saar", "küla", "ümber", "näiteks", "vähemalt"], "borrowed": ["praam"], "colloquial": [], "repeat": ["umbes"],
-      "characters": ["narrator"],
+      "id": "0007",
+      "aste": 1,
+      "format": "explainer",
+      "topics": [
+        "islands",
+        "nature"
+      ],
+      "newWords": [
+        "saar",
+        "küla",
+        "ümber",
+        "näiteks",
+        "vähemalt"
+      ],
+      "borrowed": [
+        "praam"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "umbes"
+      ],
+      "characters": [
+        "narrator"
+      ],
       "idea": "Estonian islands, from the sources: 2317 sea islands (2020); the biggest are Saaremaa, Hiiumaa and Muhu, where almost all island people live; small islands with one village; people go by ferry or plane; in cold winters ice roads open when the ice is thick enough (over 22 cm), only in daylight, no seat belts; Kihnu, its culture on the UNESCO list since 2003, where motorbikes are common."
     },
     {
-      "id": "0008", "aste": 1, "format": "dialogue", "topics": ["food", "everyday"],
-      "newWords": ["proovima", "päris", "tasuma", "vahel", "mõni"], "borrowed": [], "colloquial": ["tsau", "äkki", "lahe"], "repeat": ["soovitama", "valik"],
-      "characters": ["kertu", "anneli", "teenindaja"],
+      "id": "0008",
+      "aste": 1,
+      "format": "dialogue",
+      "topics": [
+        "food",
+        "everyday"
+      ],
+      "newWords": [
+        "proovima",
+        "päris",
+        "tasuma",
+        "vahel",
+        "mõni"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "tsau",
+        "äkki",
+        "lahe"
+      ],
+      "repeat": [
+        "soovitama",
+        "valik"
+      ],
+      "characters": [
+        "kertu",
+        "anneli",
+        "teenindaja"
+      ],
       "idea": "Two friends, Kertu and Anneli, meet in a café after work. They greet, look at the cakes, the café worker recommends one, they try something new, talk about how often they come here, and pay by card."
+    },
+    {
+      "id": "0009",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "italy",
+        "food",
+        "travel"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 6
+      },
+      "newWords": [
+        "miski",
+        "välja nägema",
+        "muu",
+        "ehk"
+      ],
+      "borrowed": [
+        "maitsev",
+        "menüü"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "proovima",
+        "soovitama",
+        "valik",
+        "päris",
+        "tasuma"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
+      "idea": "The first evening in Rome. The three walk from the hotel to a small restaurant nearby. Everything on the menu looks good; Tanel wants pizza, Liis wants to try something new, the waiter recommends a dish. Vika's mix-up shows a Russian speaker's difficulty with long and short sounds: she orders 'kokki' (a cook) instead of 'kooki' (a cake), and Liis explains. They taste each other's food, pay, and eat ice cream on the way back."
+    },
+    {
+      "id": "0010",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "italy",
+        "travel",
+        "history"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 7
+      },
+      "newWords": [
+        "hoone",
+        "mäng",
+        "võitma",
+        "keegi",
+        "vaid"
+      ],
+      "borrowed": [
+        "gladiaator"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "kunagi",
+        "umbes",
+        "tõesti",
+        "kõrge",
+        "juhtuma"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
+      "idea": "Day two: the Colosseum. A long queue in the morning sun. Inside, the old building is huge. Real details only from the sources: built almost 2000 years ago (70-80 AD), tens of thousands of spectators, gladiator fights and animal hunts as games. Tanel asks who won; Vika thinks about the animals; Liis draws the arches in her notebook. Sources: et.wikipedia Colosseum (and en.wikipedia if needed), listed in sources."
+    },
+    {
+      "id": "0011",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "italy",
+        "travel",
+        "history"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 8
+      },
+      "newWords": [
+        "riik",
+        "põhjus",
+        "kuuluma",
+        "siiski",
+        "suutma"
+      ],
+      "borrowed": [
+        "muuseum"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "kirik",
+        "eriti",
+        "samuti",
+        "lootma",
+        "võimalus"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
+      "idea": "Day three: the Vatican, the smallest country in the world, inside Rome but not part of Italy; the Pope lives there. They see St Peter's Church and the Vatican Museums; in the Sistine Chapel Liis looks up at Michelangelo's ceiling, the reason she wanted to come to Rome, and cannot speak. Tanel is tired of museums but still likes it; Vika buys postcards. Real details only from the sources (et.wikipedia Vatikan, Sixtuse kabel), listed in sources."
+    },
+    {
+      "id": "0012",
+      "aste": 1,
+      "format": "explainer",
+      "topics": [
+        "legends",
+        "islands"
+      ],
+      "newWords": [
+        "lööma",
+        "kaduma",
+        "hoidma",
+        "maha"
+      ],
+      "borrowed": [
+        "legend",
+        "hiiglane"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "saar",
+        "küla",
+        "ümber",
+        "näiteks",
+        "vanem"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Suur Tõll, the giant of Saaremaa legends, told in the present tense ('Legendi järgi ...'): his size and strength, his wife Piret, how he helps the island people and fights the devil (Vanapagan) or enemies, what is told of his death, and places on Saaremaa and Muhu linked to him. Only what the sources say: et.wikipedia Suur Tõll and one more reliable source (e.g. an ERR or museum page), listed in sources."
+    },
+    {
+      "id": "0013",
+      "aste": 1,
+      "format": "explainer",
+      "topics": [
+        "weather",
+        "nature"
+      ],
+      "newWords": [
+        "muutuma",
+        "varem",
+        "hiljem",
+        "probleem"
+      ],
+      "borrowed": [
+        "pime"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "kraad",
+        "umbes",
+        "eriti",
+        "vähemalt",
+        "enam"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Winter in Estonia: short dark days (how long the shortest day is in Tallinn), snow and ice, typical temperatures, how the coast and the islands differ from the inland, the sea freezing, what people do (skiing, ice roads, sauna). Real facts from the sources (et.wikipedia Eesti kliima or Talv, Keskkonnaagentuur / ilmateenistus), listed in sources."
+    },
+    {
+      "id": "0014",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "pets",
+        "home"
+      ],
+      "newWords": [
+        "ära minema",
+        "vastu tulema",
+        "mingi",
+        "saatma"
+      ],
+      "borrowed": [
+        "naaber"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "kaotama",
+        "õnn",
+        "lõpuks",
+        "keegi",
+        "kaduma"
+      ],
+      "characters": [
+        "narrator",
+        "kadri",
+        "helgi"
+      ],
+      "idea": "A standalone story. Kadri lives in a Tallinn block of flats. Her old neighbour Helgi goes away to her daughter for a few days and asks Kadri to look after her cat Mirri. On the second day Mirri is gone. Kadri looks everywhere; in the evening the cat comes to meet her at the door: it was in the wardrobe all the time. Kadri sends Helgi a photo."
+    },
+    {
+      "id": "0015",
+      "aste": 1,
+      "format": "dialogue",
+      "topics": [
+        "shopping",
+        "food",
+        "everyday"
+      ],
+      "newWords": [
+        "täpselt",
+        "kohta",
+        "ikkagi",
+        "uuesti",
+        "jagama"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "kuule",
+        "no",
+        "mhm"
+      ],
+      "repeat": [
+        "tasuma",
+        "valik",
+        "proovima",
+        "päris",
+        "vahel"
+      ],
+      "characters": [
+        "kadri",
+        "martin"
+      ],
+      "idea": "Kadri and her brother Martin shop for a dinner for friends in a supermarket: the list, where things are, prices per kilo, Martin wants the expensive cheese, Kadri the cheaper one, they forget the bread and go back, pay at the self-checkout or by card."
+    },
+    {
+      "id": "0016",
+      "aste": 1,
+      "format": "dialogue",
+      "topics": [
+        "weather",
+        "everyday"
+      ],
+      "newWords": [
+        "kiire",
+        "jätkama",
+        "tõttu",
+        "paremini",
+        "jääma"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "oi",
+        "jube",
+        "noh"
+      ],
+      "repeat": [
+        "kraad",
+        "umbes",
+        "tunne",
+        "veidi",
+        "enam"
+      ],
+      "characters": [
+        "helgi",
+        "toomas"
+      ],
+      "idea": "Small talk on the stairs: Helgi (Kadri's old neighbour from 0014, back home) meets Toomas from the third floor in the morning. Snow all night, minus ten, the bus was late; the forecast says it goes on; Toomas is in a hurry to work; Helgi says her knees feel the weather; they wish each other a good day."
     }
   ]
 }

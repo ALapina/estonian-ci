@@ -1,0 +1,1405 @@
+{
+  "id": "0010",
+  "title": "Kes võitis?",
+  "format": "story",
+  "aste": 1,
+  "topics": [
+    "italy",
+    "travel",
+    "history"
+  ],
+  "series": {
+    "id": "rooma",
+    "episode": 7
+  },
+  "published": "2026-12-18",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "On teine päev Roomas.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "On",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "teine",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "päev",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "Roomas",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Hommikul lähevad Liis, Tanel ja Vika Colosseumi juurde.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Hommikul",
+          "l": "hommik",
+          "p": "S"
+        },
+        {
+          "f": "lähevad",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tanel",
+          "l": "Tanel",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
+        },
+        {
+          "f": "Colosseumi",
+          "l": "Colosseum",
+          "p": "H",
+          "alt": [
+            "Colosseumi"
+          ]
+        },
+        {
+          "f": "juurde",
+          "l": "juurde",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Päike paistab ja taevas on sinine.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Päike",
+          "l": "päike",
+          "p": "S"
+        },
+        {
+          "f": "paistab",
+          "l": "paistma",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "taevas",
+          "l": "taevas",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sinine",
+          "l": "sinine",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Colosseumi ees on palju inimesi.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Colosseumi",
+          "l": "Colosseum",
+          "p": "H",
+          "alt": [
+            "Colosseumi"
+          ]
+        },
+        {
+          "f": "ees",
+          "l": "ees",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "inimesi",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ka nemad ootavad seal tund aega.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "nemad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ootavad",
+          "l": "ootama",
+          "p": "V"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "tund",
+          "l": "tund",
+          "p": "S"
+        },
+        {
+          "f": "aega",
+          "l": "aeg",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lõpuks on nad sees.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Lõpuks",
+          "l": "lõpuks",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "sees",
+          "l": "sees",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vana hoone on väga suur.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "hoone",
+          "l": "hoone",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Kui suur! Siin saab jalgpalli mängida.“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "jalgpalli",
+          "l": "jalgpall",
+          "p": "S",
+          "parts": [
+            "jalg",
+            "pall"
+          ]
+        },
+        {
+          "f": "mängida",
+          "l": "mängima",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Liis loeb telefonist.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": "loeb",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "telefonist",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Colosseum on umbes kaks tuhat aastat vana. Hoone on nelikümmend kaheksa meetrit kõrge.“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Colosseum",
+          "l": "Colosseum",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "kaks",
+          "l": "kaks",
+          "p": "N"
+        },
+        {
+          "f": "tuhat",
+          "l": "tuhat",
+          "p": "N"
+        },
+        {
+          "f": "aastat",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Hoone",
+          "l": "hoone",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nelikümmend",
+          "l": "nelikümmend",
+          "p": "N",
+          "parts": [
+            "neli",
+            "kümmend"
+          ]
+        },
+        {
+          "f": "kaheksa",
+          "l": "kaheksa",
+          "p": "N"
+        },
+        {
+          "f": "meetrit",
+          "l": "meeter",
+          "p": "S"
+        },
+        {
+          "f": "kõrge",
+          "l": "kõrge",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Tõesti? Mis siin kunagi juhtus?“",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tõesti",
+          "l": "tõesti",
+          "p": "D"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "kunagi",
+          "l": "kunagi",
+          "p": "D"
+        },
+        {
+          "f": "juhtus",
+          "l": "juhtuma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Siin olid gladiaatorite mängud. Kunagi istus siin umbes viiskümmend tuhat inimest.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "gladiaatorite",
+          "l": "gladiaator",
+          "p": "S"
+        },
+        {
+          "f": "mängud",
+          "l": "mäng",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kunagi",
+          "l": "kunagi",
+          "p": "D"
+        },
+        {
+          "f": "istus",
+          "l": "istuma",
+          "p": "V"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "viiskümmend",
+          "l": "viiskümmend",
+          "p": "N",
+          "parts": [
+            "viis",
+            "kümmend"
+          ]
+        },
+        {
+          "f": "tuhat",
+          "l": "tuhat",
+          "p": "N"
+        },
+        {
+          "f": "inimest",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Esimene suur pidu siin oli sada päeva pikk.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "pidu",
+          "l": "pidu",
+          "p": "S"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sada",
+          "l": "sada",
+          "p": "N"
+        },
+        {
+          "f": "päeva",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "pikk",
+          "l": "pikk",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Sada päeva! Ja kes võitis?“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sada",
+          "l": "sada",
+          "p": "N"
+        },
+        {
+          "f": "päeva",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "võitis",
+          "l": "võitma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Seda ma ei tea. Aga esimestel mängudel suri üle üheksa tuhande looma.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tea",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "esimestel",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "mängudel",
+          "l": "mäng",
+          "p": "S"
+        },
+        {
+          "f": "suri",
+          "l": "surema",
+          "p": "V"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "üheksa",
+          "l": "üheksa",
+          "p": "N"
+        },
+        {
+          "f": "tuhande",
+          "l": "tuhat",
+          "p": "N"
+        },
+        {
+          "f": "looma",
+          "l": "loom",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Üheksa tuhat looma! Kas keegi mõtles loomadele?“",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Üheksa",
+          "l": "üheksa",
+          "p": "N"
+        },
+        {
+          "f": "tuhat",
+          "l": "tuhat",
+          "p": "N"
+        },
+        {
+          "f": "looma",
+          "l": "loom",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "keegi",
+          "l": "keegi",
+          "p": "P"
+        },
+        {
+          "f": "mõtles",
+          "l": "mõtlema",
+          "p": "V"
+        },
+        {
+          "f": "loomadele",
+          "l": "loom",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vika vaatab alla ja mõtleb loomadele.",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
+        },
+        {
+          "f": "vaatab",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "alla",
+          "l": "alla",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "mõtleb",
+          "l": "mõtlema",
+          "p": "V"
+        },
+        {
+          "f": "loomadele",
+          "l": "loom",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Jalgpall on parem mäng. Seal võidab üks, aga keegi ei sure.“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jalgpall",
+          "l": "jalgpall",
+          "p": "S",
+          "parts": [
+            "jalg",
+            "pall"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "parem",
+          "l": "parem",
+          "p": "C",
+          "alt": [
+            "hea"
+          ]
+        },
+        {
+          "f": "mäng",
+          "l": "mäng",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "võidab",
+          "l": "võitma",
+          "p": "V"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "keegi",
+          "l": "keegi",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "sure",
+          "l": "surema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Täna ei ole siin gladiaatoreid, vaid palju inimesi telefonidega.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Täna",
+          "l": "täna",
+          "p": "D"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "gladiaatoreid",
+          "l": "gladiaator",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vaid",
+          "l": "vaid",
+          "p": "J"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "inimesi",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "telefonidega",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Liis ei räägi, vaid joonistab vihikusse vana hoonet.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "räägi",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vaid",
+          "l": "vaid",
+          "p": "J"
+        },
+        {
+          "f": "joonistab",
+          "l": "joonistama",
+          "p": "V"
+        },
+        {
+          "f": "vihikusse",
+          "l": "vihik",
+          "p": "S"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "hoonet",
+          "l": "hoone",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tanel vaatab Liisi pilti.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Tanel",
+          "l": "Tanel",
+          "p": "H"
+        },
+        {
+          "f": "vaatab",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "Liisi",
+          "l": "Liis",
+          "p": "H",
+          "alt": [
+            "Liisi"
+          ]
+        },
+        {
+          "f": "pilti",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Väga ilus. Aga nüüd ma tahan süüa.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "ilus",
+          "l": "ilus",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tahan",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "süüa",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vika naerab.",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
+        },
+        {
+          "f": "naerab",
+          "l": "naerma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Tanel, sina tahad alati süüa!“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tanel",
+          "l": "Tanel",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sina",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "tahad",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "alati",
+          "l": "alati",
+          "p": "D"
+        },
+        {
+          "f": "süüa",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "hoone",
+      "lemma": "hoone",
+      "ru": "здание",
+      "en": "building",
+      "kind": "new"
+    },
+    {
+      "form": "gladiaatorite",
+      "lemma": "gladiaator",
+      "ru": "гладиатор",
+      "en": "gladiator",
+      "kind": "borrowed"
+    },
+    {
+      "form": "mängud",
+      "lemma": "mäng",
+      "ru": "игра",
+      "en": "game",
+      "kind": "new"
+    },
+    {
+      "form": "võitis",
+      "lemma": "võitma",
+      "ru": "победить, выиграть",
+      "en": "to win",
+      "kind": "new"
+    },
+    {
+      "form": "keegi",
+      "lemma": "keegi",
+      "ru": "кто-то, кто-нибудь; (не) никто",
+      "en": "someone, anyone; (not) anyone",
+      "kind": "new"
+    },
+    {
+      "form": "vaid",
+      "lemma": "vaid",
+      "ru": "а (не …, а …)",
+      "en": "but (not …, but …)",
+      "kind": "new"
+    },
+    {
+      "form": "joonistab",
+      "lemma": "joonistama",
+      "ru": "рисовать",
+      "en": "to draw",
+      "kind": "extra"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Mis on Taneli arvates parem kui gladiaatorite mängud?",
+      "options": [
+        "Jalgpall.",
+        "Vanad pildid.",
+        "Pikk pidu."
+      ],
+      "answer": 0,
+      "explanation": "Tanel ütleb: jalgpall on parem, sest seal ei sure keegi."
+    },
+    {
+      "type": "truefalse",
+      "text": "Täna näeb Colosseumis gladiaatoreid ja loomi.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Gladiaatorid ja loomad olid seal väga kaua aega tagasi. Täna on seal ainult inimesed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Colosseum",
+      "url": "https://et.wikipedia.org/wiki/Colosseum",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Colosseum",
+      "url": "https://en.wikipedia.org/wiki/Colosseum",
+      "site": "Wikipedia"
+    }
+  ],
+  "audio": {
+    "story": "audio/0010/story.mp3",
+    "timings": "audio/0010/timings.json",
+    "version": "8bc3da14a4"
+  }
+}

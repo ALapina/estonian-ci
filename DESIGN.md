@@ -91,7 +91,7 @@ Aste is the difficulty of a **text**. It is not the reader's level, which is Tas
 
 | Aste | Story length (words) | New words per text | Grammar |
 |---|---|---|---|
-| 1 | 120-200 | 5-6 | present tense, simple sentences; in characters' lines also a short simple past (*kaotasin*, *tulid*) |
+| 1 | 120-200 | 5-6 | present tense, simple sentences; in characters' lines and question explanations also a short simple past (*kaotasin*, *tulid*); short *sest* clauses and indirect questions (*keegi ei tea, kus see on*) |
 | 2-3 | 200-300 | 6-8 | past tense, clauses with *et*, *kui* |
 | 4-5 | 300-400 | 7-8 | impersonal *-takse/-ti*, *peab*, *võib*, conditional *-ks* |
 | 6-7 | 400-500 | 8-10 | complex sentences, *-des*, *-mata* |
@@ -398,3 +398,5 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 18.12 | agent | Progress page: the per-text lemma counts travel in the page as JSON (no extra request), and the page and Settings join the precached app shell, so both open offline. Tase is the hero figure with a meter to the next threshold; the CEFR bars are meters (met, familiar) per level with a dashed 80% mark; the history lists days with a bar of words and the texts read. Colours come from one blue ramp checked with the dataviz palette rules, its own steps in dark mode |
 | 18.12 | agent | The make-up of a text is drawn as a thin segmented bar in four ordinal blue steps (A1 → other) with a legend of the figures; the text figures stay, so nothing depends on colour |
 | 18.12 | agent | The header carries Library, Progress, Settings and About; the library's words read links to Progress |
+| 18.12 | agent | Characters who recur outside a series (Kadri, Helgi) go to `content/characters.json` with a note of their facts and the texts they appear in, so later writers keep them; each gets a sample sentence on the Voices page |
+| 18.12 | author | Aste 1 also allows short *sest* clauses and short indirect questions, and a short simple past in question explanations; *et/kui* clauses, relative clauses and modals stay from Aste 2 on |

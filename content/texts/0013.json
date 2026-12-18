@@ -1,0 +1,1506 @@
+{
+  "id": "0013",
+  "title": "Talv Eestis",
+  "format": "explainer",
+  "aste": 1,
+  "topics": [
+    "weather",
+    "nature"
+  ],
+  "published": "2026-12-18",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Talvel on Eestis päevad lühikesed.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eestis",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "päevad",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "lühikesed",
+          "l": "lühike",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Hommikul läheb hiljem valgeks ja õhtul varem pimedaks.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Hommikul",
+          "l": "hommik",
+          "p": "S"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "hiljem",
+          "l": "hiljem",
+          "p": "D"
+        },
+        {
+          "f": "valgeks",
+          "l": "valge",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "varem",
+          "l": "varem",
+          "p": "D"
+        },
+        {
+          "f": "pimedaks",
+          "l": "pime",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eriti pime on detsembri lõpus: kõige pikem öö on 21. või 22. detsembril.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Eriti",
+          "l": "eriti",
+          "p": "D"
+        },
+        {
+          "f": "pime",
+          "l": "pime",
+          "p": "A"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "detsembri",
+          "l": "detsember",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "pikem",
+          "l": "pikem",
+          "p": "C",
+          "alt": [
+            "pikk"
+          ]
+        },
+        {
+          "f": "öö",
+          "l": "öö",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "21.",
+          "l": "21.",
+          "p": "O"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "22.",
+          "l": "22.",
+          "p": "O"
+        },
+        {
+          "f": "detsembril",
+          "l": "detsember",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis on Tallinnas valge ainult kuus tundi ja kaks minutit.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Tallinnas",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": "valge",
+          "l": "valge",
+          "p": "A"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "kuus",
+          "l": "kuus",
+          "p": "N"
+        },
+        {
+          "f": "tundi",
+          "l": "tund",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kaks",
+          "l": "kaks",
+          "p": "N"
+        },
+        {
+          "f": "minutit",
+          "l": "minut",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lõuna-Eestis on see päev veidi pikem.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Lõuna-Eestis",
+          "l": "Lõuna-Eesti",
+          "p": "H",
+          "alt": [
+            "Lõuna-Eest"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "päev",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "veidi",
+          "l": "veidi",
+          "p": "D"
+        },
+        {
+          "f": "pikem",
+          "l": "pikem",
+          "p": "C",
+          "alt": [
+            "pikk"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pärast seda muutuvad päevad jälle pikemaks.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "muutuvad",
+          "l": "muutuma",
+          "p": "V"
+        },
+        {
+          "f": "päevad",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "jälle",
+          "l": "jälle",
+          "p": "D"
+        },
+        {
+          "f": "pikemaks",
+          "l": "pikem",
+          "p": "C",
+          "alt": [
+            "pikk"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõige külmem kuu on tihti veebruar.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "külmem",
+          "l": "külmem",
+          "p": "C",
+          "alt": [
+            "külm"
+          ]
+        },
+        {
+          "f": "kuu",
+          "l": "kuu",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tihti",
+          "l": "tihti",
+          "p": "D"
+        },
+        {
+          "f": "veebruar",
+          "l": "veebruar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Jaanuaris on Kesk- ja Ida-Eestis umbes neli kraadi külma.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Jaanuaris",
+          "l": "jaanuar",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Kesk-",
+          "l": "Kesk",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Ida-Eestis",
+          "l": "Ida-Eest",
+          "p": "H",
+          "alt": [
+            "Ida-Eesti"
+          ]
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "neli",
+          "l": "neli",
+          "p": "N"
+        },
+        {
+          "f": "kraadi",
+          "l": "kraad",
+          "p": "S"
+        },
+        {
+          "f": "külma",
+          "l": "külm",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Saartel on talv soojem: meri hoiab seal sooja.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Saartel",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "talv",
+          "l": "talv",
+          "p": "S"
+        },
+        {
+          "f": "soojem",
+          "l": "soojem",
+          "p": "C",
+          "alt": [
+            "soe"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "meri",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "hoiab",
+          "l": "hoidma",
+          "p": "V"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "sooja",
+          "l": "soe",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal on jaanuaris ainult umbes üks kraad külma.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "jaanuaris",
+          "l": "jaanuar",
+          "p": "S"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "kraad",
+          "l": "kraad",
+          "p": "S"
+        },
+        {
+          "f": "külma",
+          "l": "külm",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Külmi talvi on nüüd vähem kui varem.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Külmi",
+          "l": "külm",
+          "p": "A"
+        },
+        {
+          "f": "talvi",
+          "l": "tali",
+          "p": "S",
+          "alt": [
+            "talv"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "vähem",
+          "l": "vähem",
+          "p": "D"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "varem",
+          "l": "varem",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Maa on lume all umbes 75 kuni 135 päeva aastas.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Maa",
+          "l": "maa",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "lume",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "all",
+          "l": "all",
+          "p": "K"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "75",
+          "l": "75",
+          "p": "N"
+        },
+        {
+          "f": "kuni",
+          "l": "kuni",
+          "p": "K"
+        },
+        {
+          "f": "135",
+          "l": "135",
+          "p": "N"
+        },
+        {
+          "f": "päeva",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "aastas",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõige vähem lund on saartel.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "vähem",
+          "l": "vähem",
+          "p": "D"
+        },
+        {
+          "f": "lund",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "saartel",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõige varem, juba detsembri alguses, on maa lume all kõrgetes kohtades, näiteks Haanjas.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "varem",
+          "l": "varem",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
+        },
+        {
+          "f": "detsembri",
+          "l": "detsember",
+          "p": "S"
+        },
+        {
+          "f": "alguses",
+          "l": "algus",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "maa",
+          "l": "maa",
+          "p": "S"
+        },
+        {
+          "f": "lume",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "all",
+          "l": "all",
+          "p": "K"
+        },
+        {
+          "f": "kõrgetes",
+          "l": "kõrge",
+          "p": "A"
+        },
+        {
+          "f": "kohtades",
+          "l": "koht",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "näiteks",
+          "l": "näiteks",
+          "p": "D",
+          "alt": [
+            "näide"
+          ]
+        },
+        {
+          "f": "Haanjas",
+          "l": "Haanja",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lumi kaob tihti märtsi lõpus või aprilli alguses.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Lumi",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "kaob",
+          "l": "kaduma",
+          "p": "V"
+        },
+        {
+          "f": "tihti",
+          "l": "tihti",
+          "p": "D"
+        },
+        {
+          "f": "märtsi",
+          "l": "märts",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "aprilli",
+          "l": "aprill",
+          "p": "S"
+        },
+        {
+          "f": "alguses",
+          "l": "algus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Paks lumi on katusele probleem.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Paks",
+          "l": "paks",
+          "p": "A"
+        },
+        {
+          "f": "lumi",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "katusele",
+          "l": "katus",
+          "p": "S"
+        },
+        {
+          "f": "probleem",
+          "l": "probleem",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Üle seitsme kraadi külmaga on lumi kerge.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "seitsme",
+          "l": "seitse",
+          "p": "N"
+        },
+        {
+          "f": "kraadi",
+          "l": "kraad",
+          "p": "S",
+          "alt": [
+            "kraat"
+          ]
+        },
+        {
+          "f": "külmaga",
+          "l": "külm",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "lumi",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "kerge",
+          "l": "kerge",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Soojema ilmaga muutub lumi raskemaks.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Soojema",
+          "l": "Soojem",
+          "p": "H",
+          "alt": [
+            "Soojema"
+          ]
+        },
+        {
+          "f": "ilmaga",
+          "l": "ilm",
+          "p": "S"
+        },
+        {
+          "f": "muutub",
+          "l": "muutuma",
+          "p": "V"
+        },
+        {
+          "f": "lumi",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "raskemaks",
+          "l": "raskem",
+          "p": "C",
+          "alt": [
+            "raske"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis on probleem veel suurem.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "probleem",
+          "l": "probleem",
+          "p": "S"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "suurem",
+          "l": "suurem",
+          "p": "C",
+          "alt": [
+            "suur"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Igal talvel on Eesti ümber merel jää.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Igal",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "ümber",
+          "l": "ümber",
+          "p": "K"
+        },
+        {
+          "f": "merel",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "jää",
+          "l": "jää",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Saarte vahel on meri tihti jaanuaris kinni.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Saarte",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": "vahel",
+          "l": "vahel",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "meri",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "tihti",
+          "l": "tihti",
+          "p": "D"
+        },
+        {
+          "f": "jaanuaris",
+          "l": "jaanuar",
+          "p": "S"
+        },
+        {
+          "f": "kinni",
+          "l": "kinni",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Inimest kannab ainult tugev jää: see on vähemalt viis kuni kaheksa sentimeetrit paks.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Inimest",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "kannab",
+          "l": "kandma",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "tugev",
+          "l": "tugev",
+          "p": "A"
+        },
+        {
+          "f": "jää",
+          "l": "jää",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vähemalt",
+          "l": "vähemalt",
+          "p": "D"
+        },
+        {
+          "f": "viis",
+          "l": "viis",
+          "p": "N"
+        },
+        {
+          "f": "kuni",
+          "l": "kuni",
+          "p": "K"
+        },
+        {
+          "f": "kaheksa",
+          "l": "kaheksa",
+          "p": "N"
+        },
+        {
+          "f": "sentimeetrit",
+          "l": "sentimeeter",
+          "p": "S",
+          "parts": [
+            "sent",
+            "meeter"
+          ]
+        },
+        {
+          "f": "paks",
+          "l": "paks",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tihti ei ole aprilli lõpus merel enam jääd.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Tihti",
+          "l": "tihti",
+          "p": "D"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "aprilli",
+          "l": "aprill",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "merel",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "jääd",
+          "l": "jää",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Soojal talvel kaob jää varem, külmal talvel hiljem.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Soojal",
+          "l": "soe",
+          "p": "A"
+        },
+        {
+          "f": "talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "kaob",
+          "l": "kaduma",
+          "p": "V"
+        },
+        {
+          "f": "jää",
+          "l": "jää",
+          "p": "S"
+        },
+        {
+          "f": "varem",
+          "l": "varem",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "külmal",
+          "l": "külm",
+          "p": "A"
+        },
+        {
+          "f": "talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "hiljem",
+          "l": "hiljem",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Otepää on Eesti talvepealinn.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Otepää",
+          "l": "Otepää",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "talvepealinn",
+          "l": "talvepealinn",
+          "p": "S",
+          "parts": [
+            "talv",
+            "pea",
+            "linn"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal sõidavad inimesed suuskadega.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "sõidavad",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "suuskadega",
+          "l": "suusk",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "hiljem",
+      "lemma": "hiljem",
+      "ru": "позже",
+      "en": "later",
+      "kind": "new"
+    },
+    {
+      "form": "pimedaks",
+      "lemma": "pime",
+      "ru": "тёмный",
+      "en": "dark",
+      "kind": "borrowed"
+    },
+    {
+      "form": "varem",
+      "lemma": "varem",
+      "ru": "раньше",
+      "en": "earlier",
+      "kind": "new"
+    },
+    {
+      "form": "muutuvad",
+      "lemma": "muutuma",
+      "ru": "становиться, меняться",
+      "en": "to become, to change",
+      "kind": "new"
+    },
+    {
+      "form": "katusele",
+      "lemma": "katus",
+      "ru": "крыша",
+      "en": "roof",
+      "kind": "extra"
+    },
+    {
+      "form": "probleem",
+      "lemma": "probleem",
+      "ru": "проблема",
+      "en": "problem",
+      "kind": "new"
+    },
+    {
+      "form": "suuskadega",
+      "lemma": "suusk",
+      "ru": "лыжа",
+      "en": "ski",
+      "kind": "extra"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Kus on talvel kõige soojem?",
+      "options": [
+        "Saartel.",
+        "Ida-Eestis.",
+        "Haanjas."
+      ],
+      "answer": 0,
+      "explanation": "Meri hoiab saartel sooja. Jaanuaris on seal ainult umbes üks kraad külma, Ida-Eestis aga umbes neli."
+    },
+    {
+      "type": "truefalse",
+      "text": "Sooja ilmaga on lumi katusel kergem.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Külma ilmaga on lumi kerge. Sooja ilmaga on lumi raske ja katusele veel suurem probleem."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eesti kliima",
+      "url": "https://et.wikipedia.org/wiki/Eesti_kliima",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Talvine pööripäev",
+      "url": "https://et.wikipedia.org/wiki/Talvine_p%C3%B6%C3%B6rip%C3%A4ev",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Lumi",
+      "url": "https://www.ilmateenistus.ee/ilmatarkus/kasulik-teada/lumi/",
+      "site": "Keskkonnaagentuur"
+    },
+    {
+      "title": "Läänemeri",
+      "url": "https://et.wikipedia.org/wiki/L%C3%A4%C3%A4nemeri",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Jäätee",
+      "url": "https://et.wikipedia.org/wiki/J%C3%A4%C3%A4tee",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Winter in Estonia",
+      "url": "https://www.visitestonia.com/en/winter-in-estonia",
+      "site": "Visit Estonia"
+    }
+  ],
+  "audio": {
+    "story": "audio/0013/story.mp3",
+    "timings": "audio/0013/timings.json",
+    "version": "21478e5356"
+  }
+}

@@ -8,6 +8,8 @@ const SENTENCES: Record<string, string> = {
   liis: 'Tere! Mina olen Liis. Ma olen kunstiõpetaja.',
   tanel: 'Tere! Mina olen Tanel. Ma töötan sadamas.',
   vika: 'Tere! Mina olen Vika. Ma õpin eesti keelt.',
+  kadri: 'Tere! Mina olen Kadri. Ma elan Tallinnas.',
+  helgi: 'Tere! Mina olen Helgi. Mul on hall kass.',
 };
 
 /** The sample sentence of a character; `fallback` is true for a character added after this list. */

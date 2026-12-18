@@ -1,0 +1,1614 @@
+{
+  "id": "0011",
+  "title": "Kõige väiksem riik",
+  "format": "story",
+  "aste": 1,
+  "topics": [
+    "italy",
+    "travel",
+    "history"
+  ],
+  "series": {
+    "id": "rooma",
+    "episode": 8
+  },
+  "published": "2026-12-18",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "On kolmas päev Roomas.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "On",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kolmas",
+          "l": "kolmas",
+          "p": "O"
+        },
+        {
+          "f": "päev",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "Roomas",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Täna lähevad Liis, Tanel ja Vika Vatikani.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Täna",
+          "l": "täna",
+          "p": "D"
+        },
+        {
+          "f": "lähevad",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tanel",
+          "l": "Tanel",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
+        },
+        {
+          "f": "Vatikani",
+          "l": "Vatikan",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Vatikan on maailma kõige väiksem riik.“",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vatikan",
+          "l": "Vatikan",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "maailma",
+          "l": "maailm",
+          "p": "S",
+          "parts": [
+            "maa",
+            "ilm"
+          ]
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "väiksem",
+          "l": "väiksem",
+          "p": "C",
+          "alt": [
+            "väike"
+          ]
+        },
+        {
+          "f": "riik",
+          "l": "riik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Riik? Aga me oleme Roomas!“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Riik",
+          "l": "riik",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "oleme",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Roomas",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Jah, Vatikan on Rooma sees, aga see ei kuulu Itaaliale. Siin elab paavst.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vatikan",
+          "l": "Vatikan",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Rooma",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": "sees",
+          "l": "sees",
+          "p": "K"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "kuulu",
+          "l": "kuuluma",
+          "p": "V"
+        },
+        {
+          "f": "Itaaliale",
+          "l": "Itaalia",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "elab",
+          "l": "elama",
+          "p": "V"
+        },
+        {
+          "f": "paavst",
+          "l": "paavst",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Kaks riiki ühel päeval!“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kaks",
+          "l": "kaks",
+          "p": "N"
+        },
+        {
+          "f": "riiki",
+          "l": "riik",
+          "p": "S"
+        },
+        {
+          "f": "ühel",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "päeval",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Hommikul käivad nad suures Peetri kirikus.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Hommikul",
+          "l": "hommik",
+          "p": "S"
+        },
+        {
+          "f": "käivad",
+          "l": "käima",
+          "p": "V"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "suures",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "Peetri",
+          "l": "Peeter",
+          "p": "H",
+          "alt": [
+            "Peetri"
+          ]
+        },
+        {
+          "f": "kirikus",
+          "l": "kirik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis lähevad nad Vatikani muuseumidesse.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "lähevad",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "Vatikani",
+          "l": "Vatikan",
+          "p": "H"
+        },
+        {
+          "f": "muuseumidesse",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Muuseumid kuuluvad samuti Vatikanile.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Muuseumid",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": "kuuluvad",
+          "l": "kuuluma",
+          "p": "V"
+        },
+        {
+          "f": "samuti",
+          "l": "samuti",
+          "p": "D"
+        },
+        {
+          "f": "Vatikanile",
+          "l": "Vatikan",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal on väga palju vanu pilte ja Liis vaatab neid eriti kaua.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "vanu",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "pilte",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": "vaatab",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "neid",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "eriti",
+          "l": "eriti",
+          "p": "D"
+        },
+        {
+          "f": "kaua",
+          "l": "kaua",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kolme tunni pärast valutavad Tanelil jalad.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Kolme",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "tunni",
+          "l": "tund",
+          "p": "S"
+        },
+        {
+          "f": "pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "valutavad",
+          "l": "valutama",
+          "p": "V"
+        },
+        {
+          "f": "Tanelil",
+          "l": "Tanel",
+          "p": "H"
+        },
+        {
+          "f": "jalad",
+          "l": "jalg",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Liis, ma ei suuda enam. Miks me oleme veel muuseumis?“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "suuda",
+          "l": "suutma",
+          "p": "V"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Miks",
+          "l": "miks",
+          "p": "D"
+        },
+        {
+          "f": "me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "oleme",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "muuseumis",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Põhjus on muuseumi lõpus. Tule!“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Põhjus",
+          "l": "põhjus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "muuseumi",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tule",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lõpuks jõuavad nad Sixtuse kabelisse.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Lõpuks",
+          "l": "lõpuks",
+          "p": "D"
+        },
+        {
+          "f": "jõuavad",
+          "l": "jõudma",
+          "p": "V"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "Sixtuse",
+          "l": "Sixtus",
+          "p": "H"
+        },
+        {
+          "f": "kabelisse",
+          "l": "kabel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Liis vaatab üles.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": "vaatab",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "üles",
+          "l": "üles",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kogu lagi on Michelangelo pilte täis.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Kogu",
+          "l": "kogu",
+          "p": "A"
+        },
+        {
+          "f": "lagi",
+          "l": "lagi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Michelangelo",
+          "l": "Michelangelo",
+          "p": "H"
+        },
+        {
+          "f": "pilte",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": "täis",
+          "l": "täis",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Need on üle viiesaja aasta vanad.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "viiesaja",
+          "l": "viissada",
+          "p": "N",
+          "parts": [
+            "viis",
+            "sada"
+          ]
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "vanad",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Liis ei suuda midagi öelda.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "suuda",
+          "l": "suutma",
+          "p": "V"
+        },
+        {
+          "f": "midagi",
+          "l": "miski",
+          "p": "P"
+        },
+        {
+          "f": "öelda",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Liis, kas kõik on hästi?“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hästi",
+          "l": "hästi",
+          "p": "D"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Jah. Ma lootsin seda kunagi näha. Ja nüüd ma näen seda!“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "lootsin",
+          "l": "lootma",
+          "p": "V",
+          "alt": [
+            "lootsima"
+          ]
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kunagi",
+          "l": "kunagi",
+          "p": "D"
+        },
+        {
+          "f": "näha",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "näen",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd teab Tanel põhjust.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "teab",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": "Tanel",
+          "l": "Tanel",
+          "p": "H"
+        },
+        {
+          "f": "põhjust",
+          "l": "põhjus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tanel ei armasta muuseume, aga see lagi meeldib talle siiski.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Tanel",
+          "l": "Tanel",
+          "p": "H"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "armasta",
+          "l": "armastama",
+          "p": "V"
+        },
+        {
+          "f": "muuseume",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "lagi",
+          "l": "lagi",
+          "p": "S"
+        },
+        {
+          "f": "meeldib",
+          "l": "meeldima",
+          "p": "V"
+        },
+        {
+          "f": "talle",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "siiski",
+          "l": "siiski",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Michelangelo tegi seda tööd neli aastat.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Michelangelo",
+          "l": "Michelangelo",
+          "p": "H"
+        },
+        {
+          "f": "tegi",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "tööd",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": "neli",
+          "l": "neli",
+          "p": "N"
+        },
+        {
+          "f": "aastat",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Neli aastat! Siis ma saan siin veel natuke seista.“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Neli",
+          "l": "neli",
+          "p": "N"
+        },
+        {
+          "f": "aastat",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "saan",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "natuke",
+          "l": "natuke",
+          "p": "D"
+        },
+        {
+          "f": "seista",
+          "l": "seisma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Muuseumi poes on Michelangelo pildid ka kaartidel.",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "Muuseumi",
+          "l": "Muuseum",
+          "p": "H",
+          "alt": [
+            "Muuseumi"
+          ]
+        },
+        {
+          "f": "poes",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Michelangelo",
+          "l": "Michelangelo",
+          "p": "H"
+        },
+        {
+          "f": "pildid",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "kaartidel",
+          "l": "kaart",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Mul ei ole enam palju raha.“",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mul",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "raha",
+          "l": "raha",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aga ta ostab siiski kümme kaarti.",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ostab",
+          "l": "ostma",
+          "p": "V"
+        },
+        {
+          "f": "siiski",
+          "l": "siiski",
+          "p": "D"
+        },
+        {
+          "f": "kümme",
+          "l": "kümme",
+          "p": "N"
+        },
+        {
+          "f": "kaarti",
+          "l": "kaart",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Homme on veel üks võimalus: Rooma muuseumid!“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Homme",
+          "l": "homme",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "võimalus",
+          "l": "võimalus",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Rooma",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": "muuseumid",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Appi!“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Appi",
+          "l": "appi",
+          "p": "I"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "riik",
+      "lemma": "riik",
+      "ru": "государство, страна",
+      "en": "country, state",
+      "kind": "new"
+    },
+    {
+      "form": "kuulu",
+      "lemma": "kuuluma",
+      "ru": "принадлежать, входить в состав",
+      "en": "to belong, to be part of",
+      "kind": "new"
+    },
+    {
+      "form": "paavst",
+      "lemma": "paavst",
+      "ru": "Папа Римский",
+      "en": "the Pope",
+      "kind": "extra"
+    },
+    {
+      "form": "muuseumidesse",
+      "lemma": "muuseum",
+      "ru": "музей",
+      "en": "museum",
+      "kind": "borrowed"
+    },
+    {
+      "form": "suuda",
+      "lemma": "suutma",
+      "ru": "мочь, быть в силах",
+      "en": "to be able, can",
+      "kind": "new"
+    },
+    {
+      "form": "Põhjus",
+      "lemma": "põhjus",
+      "ru": "причина",
+      "en": "reason",
+      "kind": "new"
+    },
+    {
+      "form": "kabelisse",
+      "lemma": "kabel",
+      "ru": "капелла",
+      "en": "chapel",
+      "kind": "extra"
+    },
+    {
+      "form": "siiski",
+      "lemma": "siiski",
+      "ru": "всё же, всё-таки",
+      "en": "still, all the same",
+      "kind": "new"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Mida tahab Liis Roomas kõige rohkem näha?",
+      "options": [
+        "Sixtuse kabeli lage.",
+        "Peetri kirikut.",
+        "Paavsti."
+      ],
+      "answer": 0,
+      "explanation": "Liis vaatab kabelis üles ja ei saa midagi öelda. Neid pilte lootis ta näha juba kaua."
+    },
+    {
+      "type": "truefalse",
+      "text": "Vatikan on osa Itaaliast.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Vatikan on küll Roomas, aga see on teine riik."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vatikan",
+      "url": "https://et.wikipedia.org/wiki/Vatikan",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Sixtuse kabel",
+      "url": "https://et.wikipedia.org/wiki/Sixtuse_kabel",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Rooma Peetri kirik",
+      "url": "https://et.wikipedia.org/wiki/Rooma_Peetri_kirik",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Vatican Museums",
+      "url": "https://en.wikipedia.org/wiki/Vatican_Museums",
+      "site": "Wikipedia"
+    }
+  ],
+  "audio": {
+    "story": "audio/0011/story.mp3",
+    "timings": "audio/0011/timings.json",
+    "version": "5167b88bea"
+  }
+}

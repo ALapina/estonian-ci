@@ -1,0 +1,118 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 73.811,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 3.338
+      },
+      {
+        "segment": 1,
+        "start": 3.638,
+        "end": 6.46
+      },
+      {
+        "segment": 2,
+        "start": 6.76,
+        "end": 9.558
+      },
+      {
+        "segment": 3,
+        "start": 9.858,
+        "end": 12.841
+      },
+      {
+        "segment": 4,
+        "start": 13.541,
+        "end": 16.688
+      },
+      {
+        "segment": 5,
+        "start": 16.988,
+        "end": 18.508
+      },
+      {
+        "segment": 6,
+        "start": 18.808,
+        "end": 22.326
+      },
+      {
+        "segment": 7,
+        "start": 22.626,
+        "end": 26.353
+      },
+      {
+        "segment": 8,
+        "start": 27.053,
+        "end": 30.722
+      },
+      {
+        "segment": 9,
+        "start": 31.022,
+        "end": 34.389
+      },
+      {
+        "segment": 10,
+        "start": 35.089,
+        "end": 37.805
+      },
+      {
+        "segment": 11,
+        "start": 38.105,
+        "end": 40.172
+      },
+      {
+        "segment": 12,
+        "start": 40.472,
+        "end": 43.038
+      },
+      {
+        "segment": 13,
+        "start": 43.338,
+        "end": 45.462
+      },
+      {
+        "segment": 14,
+        "start": 45.762,
+        "end": 47.957
+      },
+      {
+        "segment": 15,
+        "start": 48.257,
+        "end": 51.438
+      },
+      {
+        "segment": 16,
+        "start": 51.738,
+        "end": 53.63
+      },
+      {
+        "segment": 17,
+        "start": 54.33,
+        "end": 57.57
+      },
+      {
+        "segment": 18,
+        "start": 57.87,
+        "end": 61.712
+      },
+      {
+        "segment": 19,
+        "start": 62.012,
+        "end": 67.504
+      },
+      {
+        "segment": 20,
+        "start": 67.804,
+        "end": 70.277
+      },
+      {
+        "segment": 21,
+        "start": 70.577,
+        "end": 73.561
+      }
+    ]
+  }
+}

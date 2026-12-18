@@ -26,5 +26,19 @@
     "voice": "vesta",
     "sentence": "Tere! Mina olen Vika. Ma õpin eesti keelt.",
     "file": "audio/voices/vika.mp3"
+  },
+  {
+    "id": "kadri",
+    "name": "Kadri",
+    "voice": "kylli",
+    "sentence": "Tere! Mina olen Kadri. Ma elan Tallinnas.",
+    "file": "audio/voices/kadri.mp3"
+  },
+  {
+    "id": "helgi",
+    "name": "Helgi",
+    "voice": "mari",
+    "sentence": "Tere! Mina olen Helgi. Mul on hall kass.",
+    "file": "audio/voices/helgi.mp3"
   }
 ]

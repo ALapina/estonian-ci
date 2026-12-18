@@ -7,7 +7,7 @@ Read this file before writing an episode; update it after every batch (DESIGN.md
 | Id | Name | Voice | Facts |
 |---|---|---|---|
 | `liis` | Liis | liivika | Estonian, 32, an art teacher (author). Teaches art at a school in Tallinn and runs an evening drawing class for adults (agent). Loves museums and old paintings; Rome is her dream (agent). |
-| `tanel` | Tanel | kalev | Liis's husband, 34, works in the port (author). Works shifts at the Tallinn port, Vanasadam (agent). Practical, likes food and football, a little afraid of flying (agent). |
+| `tanel` | Tanel | kalev | Liis's husband, 34, works in the port (author). Works shifts at the Tallinn port, Vanasadam (agent). Practical, likes food and football, a little afraid of flying, does not love museums (agent). |
 | `vika` | Vika | vesta | Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian (author). About 30, lives in Lasnamäe, a hairdresser (agent). Met Liis at Liis's evening drawing class (agent). Speaks Estonian slowly and sometimes mixes up words; Liis or Tanel explains (author: her mix-ups explain what a Russian speaker finds hard). |
 | `narrator` | Jutustaja | peeter | The narrator. |
 
@@ -24,6 +24,9 @@ Planned arc (DESIGN.md 3.4): the decision to go, tickets and hotel, packing and 
 | 3 | 0003 | 1 | Kohver on täis | The evening before all three fly, in January; −5 °C in Tallinn. Rome in January: about +12 °C in the day, about +3 °C at night. Liis's suitcase is full; Tanel says they are there only five days and the hotel room is small: take one warm thing, a few light things and an umbrella, leave the thick winter things at home. Vika phones: her suitcase has eight pairs of shoes. |
 | 4 | 0004 | 1 | Kus on pass? | 4 a.m., taxi to the airport, there at 5; the plane leaves at 7. Vika is late, her bus is slow; she arrives at half past five with a big heavy suitcase. She cannot find her passport and thinks she has lost it; it is in her bag, under her phone. "Mul on õnne!" All three wait for the plane. |
 | 5 | 0005 | 1 | Tanel lendab | On the plane Tanel sits at the window, Liis next to him. He is a little afraid of flying and does not say so, but Liis knows. Above the clouds the sun shines and he is no longer afraid. The plane lands in Rome: warmer than Tallinn, sunny, green trees even in January. Tanel: flying is nice, landing is even better. |
+| 6 | 0009 | 1 | Kokk või kook? | The first evening in Rome. A small restaurant next to the hotel, only six tables. Tanel takes pizza; Liis wants something new, speaks English with the waiter and takes the fish he recommends; Vika takes soup. They taste each other's food. Vika points at a cake on the menu and calls it "kokk" (cook); Liis explains "kook" with a long o, and Vika says Russian has no long o. Too full for cake; Tanel pays; ice cream on the way back. Vika: tomorrow we try cake. |
+| 7 | 0010 | 1 | Kes võitis? | Day two: the Colosseum, sunny. They queue for an hour. Liis reads facts from her phone: about 2000 years old, 48 metres tall, about 50 000 spectators, gladiator games, the first big festival 100 days long, over 9000 animals died at the first games. Tanel asks who won; Liis does not know. Vika thinks about the animals. Tanel: football is a better game, nobody dies. Liis draws the building in her notebook (vihik). Tanel wants to eat. |
+| 8 | 0011 | 1 | Kõige väiksem riik | Day three: the Vatican, the smallest country in the world, inside Rome but not part of Italy; the Pope lives there. St Peter's Church in the morning, then the Vatican Museums; after three hours Tanel's feet hurt. The Sistine Chapel at the end of the route: Michelangelo's ceiling, over 500 years old, four years of work. Liis cannot speak: she had hoped to see it one day. Tanel does not love museums but likes the ceiling. Vika has little money left but buys ten postcards. Liis proposes Rome's museums for tomorrow; Tanel: "Appi!" |
 
 ## Words the series introduced
 
@@ -34,5 +37,8 @@ Filled after every batch from the texts' glossaries, so later episodes can repea
 - Ep 3: kraad, kohver (borrowed); täis, kandma, veidi, jätma; vihmavari, king (extras).
 - Ep 4: lennujaam (borrowed); jõudma, lõpuks, kaotama, juhtuma, õnn.
 - Ep 5: kartma, maanduma (borrowed); tunne, kõrge, enam, tõesti; pilv (extra).
+- Ep 6: maitsev, menüü (borrowed); miski, välja nägema, muu, ehk; pitsa, kokk (extras).
+- Ep 7: gladiaator (borrowed); hoone, mäng, võitma, keegi, vaid; joonistama (extra).
+- Ep 8: muuseum (borrowed); riik, kuuluma, suutma, põhjus, siiski; paavst, kabel (extras).
 
-Facts that later episodes must keep: the hotel is small, in the centre of Rome, recommended by Vika's friend; three tickets; the trip is about five days in January; Tanel stopped being afraid of flying on the way there (Liis hopes it lasts on the way back); Vika packed eight pairs of shoes.
+Facts that later episodes must keep: the hotel is small, in the centre of Rome, recommended by Vika's friend; three tickets; the trip is about five days in January; Tanel stopped being afraid of flying on the way there (Liis hopes it lasts on the way back); Vika packed eight pairs of shoes. The restaurant next to the hotel has six tables (agent). Liis speaks English with Italians (agent). Vika still wants to try cake (agent). Liis carries a notebook and draws (agent). Vika has little money left after day three (agent). Episodes 6-8 are evening 1, day 2 and day 3 of the five days; ep 9 (getting lost) can be day 4, which Liis wanted for Rome's museums.
