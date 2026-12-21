@@ -58,7 +58,9 @@ Series have a new cast; the Ivanov family of the predecessor may appear in cameo
 |---|---|
 | Liis | Estonian, 32, an art teacher |
 | Tanel | Liis's husband, 34, works in the port |
-| Vika | Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian. Her mix-ups let a text explain what a Russian-speaking reader finds hard |
+| Vika | Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian. Her rare mix-ups, always corrected on the page, let a text explain what a Russian-speaking reader finds hard |
+
+A reader never meets an uncorrected error (author, 21.12). Readers learn from every line and may memorise a wrong form, so Vika, and any other character who is learning Estonian, speaks correct standard Estonian. She sounds like a learner through simple words, short sentences, hesitation or asking for a word, never through wrong grammar. A mix-up stays only when the scene depends on it, such as a joke, and then another character corrects it clearly in the same scene, so the correct form also appears on the page (*soovib* → *soovitab* in episode 2, *kokk* → *kook* in episode 6). Questions, explanations and the glossary quote the correct form, or name the wrong one as wrong.
 
 About ten episodes: the decision to go, tickets and hotel, packing and January weather, the airport, the flight from Tallinn, food, the Colosseum and the Vatican, getting lost, coming home and telling the neighbours. The series is not tied to the date of the author's own trip.
 
@@ -147,6 +149,7 @@ Dropped from the predecessor: law references, law editions, the exam word list, 
 A fresh agent that did not write the texts reviews each writer's run and lists:
 - facts not supported by the text's sources (section 6.3);
 - Estonian errors and unnatural phrasing, especially calques from English or Russian;
+- an error in the line of a character who is learning Estonian (Vika): every such line is correct, unless the scene depends on a mix-up that another character corrects clearly on the page (section 3.4); the same holds for questions, explanations and glossary forms that quote her;
 - grammar or sentence length above the text's Aste, which the check does not see;
 - wrong Russian or English translations;
 - questions with more than one defensible answer, and questions that quote the text instead of paraphrasing it;
@@ -400,3 +403,4 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 18.12 | agent | The header carries Library, Progress, Settings and About; the library's words read links to Progress |
 | 18.12 | agent | Characters who recur outside a series (Kadri, Helgi) go to `content/characters.json` with a note of their facts and the texts they appear in, so later writers keep them; each gets a sample sentence on the Voices page |
 | 18.12 | author | Aste 1 also allows short *sest* clauses and short indirect questions, and a short simple past in question explanations; *et/kui* clauses, relative clauses and modals stay from Aste 2 on |
+| 21.12 | author | A reader never meets an uncorrected error: Vika and any other character learning Estonian speak correct Estonian and sound like learners only through simple words, hesitation or asking for a word. A mix-up stays only when the scene depends on it, and another character then corrects it clearly on the page. The AI review checks this (sections 3.4, 6.2) |

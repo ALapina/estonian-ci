@@ -828,7 +828,7 @@
     },
     {
       "speaker": "vika",
-      "text": "„Jah, jah, soovitab! Hotell on keskuses ja ei ole kallis.“",
+      "text": "„Jah, jah, soovitab! Hotell on keskuses, aga ei ole kallis.“",
       "para": 6,
       "tokens": [
         {
@@ -882,8 +882,13 @@
           "p": "S"
         },
         {
-          "f": "ja",
-          "l": "ja",
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
           "p": "J"
         },
         {
@@ -1338,6 +1343,6 @@
   "audio": {
     "story": "audio/0002/story.mp3",
     "timings": "audio/0002/timings.json",
-    "version": "0e07f4698b"
+    "version": "a2e1daa86d"
   }
 }

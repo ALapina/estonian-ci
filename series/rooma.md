@@ -8,7 +8,7 @@ Read this file before writing an episode; update it after every batch (DESIGN.md
 |---|---|---|---|
 | `liis` | Liis | liivika | Estonian, 32, an art teacher (author). Teaches art at a school in Tallinn and runs an evening drawing class for adults (agent). Loves museums and old paintings; Rome is her dream (agent). |
 | `tanel` | Tanel | kalev | Liis's husband, 34, works in the port (author). Works shifts at the Tallinn port, Vanasadam (agent). Practical, likes food and football, a little afraid of flying, does not love museums (agent). |
-| `vika` | Vika | vesta | Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian (author). About 30, lives in Lasnamäe, a hairdresser (agent). Met Liis at Liis's evening drawing class (agent). Speaks Estonian slowly and sometimes mixes up words; Liis or Tanel explains (author: her mix-ups explain what a Russian speaker finds hard). |
+| `vika` | Vika | vesta | Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian (author). About 30, lives in Lasnamäe, a hairdresser (agent). Met Liis at Liis's evening drawing class (agent). Speaks Estonian slowly, in simple words, and always correctly (author, 21.12: a reader never meets an uncorrected error). A rare mix-up only when the scene depends on it, and Liis or Tanel corrects it clearly on the page (author: her mix-ups explain what a Russian speaker finds hard). Mix-ups so far: *soovib* for *soovitab* (ep 2), *kokk* for *kook* (ep 6). |
 | `narrator` | Jutustaja | peeter | The narrator. |
 
 Liis and Tanel live in a flat in Kalamaja, Tallinn (agent). They have no children (agent). The trip is in January, about five days (agent; DESIGN.md 3.4 names January weather). The series is not tied to a real date.

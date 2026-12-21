@@ -684,7 +684,7 @@
     },
     {
       "speaker": "vika",
-      "text": "„Ei! Ma kaotasin passi! Mis nüüd juhtub? Ma ei saa Rooma sõita!“",
+      "text": "„Ei! Ma kaotasin passi! Mis nüüd saab? Ma ei saa Rooma sõita!“",
       "para": 7,
       "tokens": [
         {
@@ -733,8 +733,8 @@
           "p": "D"
         },
         {
-          "f": "juhtub",
-          "l": "juhtuma",
+          "f": "saab",
+          "l": "saama",
           "p": "V"
         },
         {
@@ -838,7 +838,7 @@
     },
     {
       "speaker": "vika",
-      "text": "„Ma ei tea!“",
+      "text": "„Ma ei tea, kus see juhtus!“",
       "para": 9,
       "tokens": [
         {
@@ -859,6 +859,26 @@
         {
           "f": "tea",
           "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "juhtus",
+          "l": "juhtuma",
           "p": "V"
         },
         {
@@ -1265,7 +1285,7 @@
       "kind": "new"
     },
     {
-      "form": "juhtub",
+      "form": "juhtus",
       "lemma": "juhtuma",
       "ru": "случаться",
       "en": "to happen",
@@ -1306,6 +1326,6 @@
   "audio": {
     "story": "audio/0004/story.mp3",
     "timings": "audio/0004/timings.json",
-    "version": "13e1f7e4c9"
+    "version": "eb8724be13"
   }
 }
