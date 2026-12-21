@@ -472,6 +472,12 @@ h2 {
   font-size: 0.9rem;
 }
 
+.read-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
 .rating {
   display: flex;
   flex-wrap: wrap;
@@ -1071,5 +1077,95 @@ h2 {
 
 .day-texts {
   margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+}
+
+/* Daily goal (DESIGN.md 7.5): today's words against the reader's goal. The fill turns green when the goal is
+   reached, and the text says so too, so nothing depends on colour. */
+.goal {
+  margin: 0 0 1.5rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.goal.is-pending {
+  visibility: hidden;
+}
+
+.goal-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  margin-bottom: 0.45rem;
+}
+
+.goal-title {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.goal-figure {
+  font-variant-numeric: tabular-nums;
+}
+
+.goal-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 1rem;
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+}
+
+.goal-foot .link-btn {
+  margin-left: auto;
+}
+
+.goal.is-off .goal-head {
+  margin-bottom: 0;
+}
+
+.goal.is-met .meter-fill {
+  background: var(--easy);
+}
+
+.goal-met,
+.goal-check {
+  color: var(--easy);
+}
+
+.goal-edit {
+  margin-top: 0.75rem;
+}
+
+.goal-edit .hint {
+  margin: 0.6rem 0;
+}
+
+.goal-own {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.goal-own .note {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.goal-input {
+  width: 7rem;
+}
+
+.goal-line {
+  margin: 0;
+  color: var(--muted);
   font-size: 0.9rem;
 }

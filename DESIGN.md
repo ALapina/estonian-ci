@@ -9,7 +9,7 @@ Status markers. An inference or an unverified fact is marked "(not verified)" an
 Build the author's Estonian through comprehensible input, in the spirit of Dreaming Spanish: a library of short graded Estonian texts on many topics, read for meaning, with audio as a support.
 
 - The author's level is A1-A2 with some B1. The project assumes all A1 words are known and starts teaching A2 words.
-- There is no deadline and no daily target. The aim is to start and keep reading. Progress is measured by the amount of reading (section 7).
+- There is no deadline. The aim is to start and keep reading. Progress is measured by the amount of reading (section 7). A soft daily goal in words, which each reader sets or turns off, helps keep the habit; a missed day costs nothing (section 7.5).
 - The text comes first; the audio is a support. The synthesised audio is not good enough for listening-first study. Listening-first and video wait until real voices are available (BACKLOG).
 - The predecessor is `estonian-constitution-ci` (Põhiseadus lugudes), which prepared the author for the citizenship exam on 12.12.2026 with about 30 000 words of stories in 105 texts. Its pipeline (lemmatiser, checks, TTS, player, browser state) carries over; everything about the law and the exam does not.
 
@@ -123,7 +123,7 @@ Dialogues use colloquial words that etLex lacks or files higher: *tsau, okei, no
 5. Two or three comprehension questions in Estonian: multiple choice with three options or õige/vale. They paraphrase the text rather than quote it, so the answer cannot be found by matching words. After an answer, a short explanation in simple Estonian. Answers are stored but do not count toward words read.
 6. Explainers only: the block **Allikad** with links to the sources (section 6.3).
 7. The word-level make-up of the text: the share of story tokens whose lemma is A1, A2, B1 or outside the lists, for example `A1 71% · A2 22% · B1 5% · other 2%`, drawn as a thin bar with the figures in its legend. Names and numbers are left out. etLex has no B2 list, so anything above B1 is "other".
-8. "Read" and, after the first time, "Read again", with the number of times the text was read; the rating easy / fine / hard.
+8. "Read" and, after the first time, "Read again", with the number of times the text was read, and under it today's words against the daily goal (section 7.5); the rating easy / fine / hard.
 9. Footer: the audio credit.
 
 ## 6. Quality
@@ -185,7 +185,7 @@ The reviewer checks the Estonian text and the questions. The author checks the R
 
 ### 7.1 Words read
 
-The main measure is **words read**, as in LingQ. Active reading time was rejected: a page can stay open while nobody reads it. Audio time and a conversion of words into hours come later (BACKLOG).
+The main measure is **words read**, as in LingQ. Active reading time was rejected: a page can stay open while nobody reads it. The daily goal uses a rough conversion of about 100 words a minute (section 7.5); audio time and hours of input come later (BACKLOG).
 
 - Marking a text "Read" adds the number of word tokens of its story. Glossary, questions and Allikad do not count.
 - "Read again" adds the full count again, at most once a day per text. The text shows how many times it was read.
@@ -221,6 +221,25 @@ How the guide was estimated: a word sticks after about 8-12 encounters in contex
 
 The library's "Read next" block recommends texts from the lowest Aste in which the reader has read fewer than 80% of the texts, plus "Continue the series". The reader can pick an Aste by hand; every text stays visible.
 
+### 7.5 Daily goal
+
+A bar of today's words read against a goal in words that each reader sets. It supports the habit of reading at least one text a day without pressure.
+
+- **Unit: words**, the measure the site already counts. Minutes would depend on each reader's speed. The presets show approximate minutes.
+- **Presets**: 100 words (one text: every text of the library is longer), 500 (≈ 5 min), 1 500 (≈ 15 min), 3 000 (≈ 30 min); the reader's own number from 10 to 20 000; or no goal. **Default: 100 words**, so any one text reaches it, at every Aste.
+- **What counts**: the words of the texts marked read today, by the rule of section 7.1: a reread counts in full, at most once per text per day. Listening without "Read" does not count.
+- **Day**: the local calendar day, as in 7.1. The bar starts again at midnight, also in a page left open overnight.
+- **Where**: a bar on top of the Library and of the Progress page, and a line "Today: N / goal" under "Read" on the text page. The goal is changed from the bar ("change") and in Settings. With no goal, the Library and the text page show nothing and Progress offers to set one.
+- **Reached**: the bar turns green and says "Done for today". The history by day on Progress marks the days that reached their goal with ✓, each day by the goal that held that day.
+- **No streak** and no calendar of goal days for now (BACKLOG): a streak punishes a missed day. Duolingo found that learners with the highest daily goal were the least likely to keep a streak, and unlinked the streak from the goal ([blog, 2020](https://blog.duolingo.com/improving-the-streak)). Missing one day does not slow the forming of a habit; many missed days do (Lally et al. 2010, European Journal of Social Psychology).
+- **Storage**: a `goal` event in the log, last one wins, like the speed; 0 means no goal. Export and import carry it; it does not count toward the backup reminder (section 9.6).
+
+How the minutes were estimated (21.12.2026):
+- Our audio, measured on the 16 texts of Aste 1: 136 words a minute at 1× (115-159 per text; dialogues 120, stories 139, explainers 142), 164 without the pauses between phrases. So 5 / 15 / 30 minutes of listening are about 680 / 2 040 / 4 090 words at 1× and 510 / 1 530 / 3 070 at 0.75×. The voices speak at about 5 syllables a second (a rough count), close to Estonian adults reading aloud: 4.4 syllables a second in Lippus et al. 2023, 4.9-5.3 in Meister & Meister 2022.
+- Reading: native readers of English read 238-260 words a minute silently (Brysbaert 2019, a meta-analysis). The same text translated is read at 228 words a minute in English and 161 in Finnish, whose long, case-marked words are like Estonian ones (IReST, Trauzettel-Klosinski & Dietz 2012). Readers in a second language are much slower: below 100 words a minute is common, for example 139 with good comprehension and 61 without (Hirai 1999, cited by Brysbaert). No study of learners of Estonian was found, so the speed of an A2 reader of our Aste 1 texts is an estimate: 60-100 words a minute (not verified).
+- Rule of thumb: about **100 words a minute** of reading or listening at A2. Aste 1 words are short (4.7 letters, like English); longer words at higher Aste will lower the figure, so the hints may be recalibrated on real data.
+- One Aste 1 text, about 165 words, is about 1.2 minutes of audio and 2 minutes of silent reading, and about 5 minutes with the audio, the glossary and the questions (an estimate).
+
 ## 8. Audio
 
 As in the predecessor: Neurokõne by TartuNLP, synthesised in advance per segment, joined, encoded as MP3 48 kbit/s mono and served as static files with `timings.json`. The audio of a text is committed with its batch, and only changed texts are regenerated. A comparison with other Estonian TTS is in BACKLOG.
@@ -250,11 +269,11 @@ The layout is minimal and works on phones and computers alike.
 
 ### 9.4 Screens
 
-- **Library**: filters by Aste, format, topic, series, unread, reviewed; "Read next" and "Continue the series" on top.
+- **Library**: the daily goal bar (section 7.5), then "Read next" and "Continue the series"; filters by Aste, format, topic, series, unread, reviewed.
 - **Series**: description and episodes in order.
 - **Text**: section 5.
-- **Progress**: Tase with the way to the next threshold and its guide, words read, texts read, rereads and reading days, the Tase scale, the CEFR bars, history by day (words and texts per day, the last 14 reading days first).
-- **Settings**: interface language, audio speed, export and import, later the account.
+- **Progress**: the daily goal bar; Tase with the way to the next threshold and its guide, words read, texts read, rereads and reading days, the Tase scale, the CEFR bars, history by day (words and texts per day, the last 14 reading days first, ✓ on the days that reached the goal).
+- **Settings**: interface language, audio speed, daily goal, export and import, later the account.
 - **About and Privacy**.
 
 ### 9.5 Interface languages
@@ -265,7 +284,7 @@ Every interface string is in the page in all three languages, and the language s
 
 ### 9.6 State and sync
 
-All state lives on the device as an **event log**: "text X read, N words, time", "text X rated", "question answered", "speed changed". Words read, Tase, the CEFR bars and reread counts are computed from the log.
+All state lives on the device as an **event log**: "text X read, N words, time", "text X rated", "question answered", "speed changed", "language changed", "daily goal changed". Words read, Tase, the CEFR bars, reread counts and today's words against the goal are computed from the log.
 
 - State refers only to stable ids: a text keeps its id once published.
 - Storage is wrapped in try/catch; the site works without it.
@@ -320,6 +339,7 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 - The app's name and a domain. Checked and rejected on 17.12: Saan aru (saanaru.com is a language-learning service), Keel selgeks (a textbook), Lugemik and Lugemisnurk (generic words). Loeme is taken by an unrelated iOS app; Jutukas is close to the Tallinn language school Jutukas Papagoi. A name counts as free only after an extended search, `.com` and `.ee`, App Store, Google Play and GitHub all come back empty.
 - Whether dialogues need a spoken-language frequency list too (OpenSubtitles, FrequencyWords `et_50k`, CC BY-SA, word forms to be lemmatised), if colloquial words come too late with the EKI list. Decide after the first dialogues.
 - The phase 2 backend: Supabase Cloud or an own API on Hetzner.
+- The reading speed behind the daily goal's minute hints (section 7.5, not verified): 60-100 words a minute for an A2 reader is inferred from studies of English as a second language. Check it against real reading when the reader's own speed or listening time is measured (BACKLOG).
 - The licence of the frequency list (not verified). Its metashare.ut.ee record gives "CC - BY" in the licence field, while the page footer links CC BY-NC-SA 3.0, which may concern only the record's text. Either way our use is credited and non-commercial; before any monetization, ask EKI. Cite as: Hein, Indrek 2022. Eesti keele ühendkorpuse 2021 lemmade ja sõnavormide sagedusloendid. Eesti Keele Instituut. DOI: 10.15155/3-00-0000-0000-0000-08D1FL.
 
 ## 14. Decision log
@@ -404,3 +424,12 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 18.12 | agent | Characters who recur outside a series (Kadri, Helgi) go to `content/characters.json` with a note of their facts and the texts they appear in, so later writers keep them; each gets a sample sentence on the Voices page |
 | 18.12 | author | Aste 1 also allows short *sest* clauses and short indirect questions, and a short simple past in question explanations; *et/kui* clauses, relative clauses and modals stay from Aste 2 on |
 | 21.12 | author | A reader never meets an uncorrected error: Vika and any other character learning Estonian speak correct Estonian and sound like learners only through simple words, hesitation or asking for a word. A mix-up stays only when the scene depends on it, and another character then corrects it clearly on the page. The AI review checks this (sections 3.4, 6.2) |
+| 21.12 | author | A soft daily goal in words, set by each reader, to keep the habit of reading at least one text a day; it replaces the "no daily target" of 16.12 |
+| 21.12 | author | Goal presets 100 (one text), 500 (≈ 5 min), 1 500 (≈ 15 min), 3 000 (≈ 30 min), an own number, or no goal; default 100 words; the presets show approximate minutes at about 100 words a minute |
+| 21.12 | author | The goal bar on top of the Library and the Progress page and a line under "Read" on the text page; the goal is changed from the bar and in Settings |
+| 21.12 | author | Today's words count by the rule of 7.1 (a reread at most once per text a day); the day starts at local midnight |
+| 21.12 | author | No streak counter: ✓ on the days that reached the goal in the history by day; a streak and a calendar of goal days go to BACKLOG |
+| 21.12 | agent | The goal is a `goal` event in the log (0 = no goal), last one wins like the speed, so export and import carry it; it is a setting, so the backup reminder ignores it. A past day is judged by the last goal set by the end of that day, and days before the first goal event by the default |
+| 21.12 | agent | The bar keeps its place, hidden, until the log is read, so the library does not jump; it moves to the new day by a timer at local midnight and whenever the page comes back to the front. The meter of the Progress page is shared with it |
+| 21.12 | agent | Minute hints measured on our audio (136 words a minute at 1× on Aste 1) and estimated for an A2 reader (60-100 words a minute); details and sources in 7.5 |
+| 21.12 | agent | Service worker: offline, a page of the app shell (Library, Progress, Settings, About, Voices, series) opens from this version's shell before the pages cache, because a copy read before an update names scripts the update removed and its islands would not start. Hashed assets are matched ignoring Vary, so a server that sends `Vary: Origin` (the local preview) still serves module scripts offline |

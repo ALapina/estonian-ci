@@ -1,8 +1,9 @@
-// The Progress page (DESIGN.md 7, 9.4): Tase and words read, the CEFR bars, and the history by day.
+// The Progress page (DESIGN.md 7, 9.4): Tase and words read, the CEFR bars, and the history by day with a
+// tick on the days that reached the daily goal (7.5). The goal bar itself is its own island above this one.
 // Everything is computed from the reader's event log and the per-text lemma counts that the page carries
 // as JSON (#progress-data), so the page works offline once cached.
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { LOCALES, num, TASE, ui, type Lang } from '../lib/i18n';
+import { LOCALES, num, TASE, tr, ui, type Lang } from '../lib/i18n';
 import {
   CEFR_LEVELS,
   cefrProgress,
@@ -12,7 +13,8 @@ import {
   totals,
   type ProgressData,
 } from '../lib/progress';
-import { subscribe, summarise, type Summary } from '../lib/state';
+import { goalOn, subscribe, summarise, type Summary } from '../lib/state';
+import Meter from './Meter';
 import T, { useLang } from './T';
 
 interface Props {
@@ -28,17 +30,6 @@ function readData(): ProgressData | null {
   } catch {
     return null;
   }
-}
-
-/** A single ratio against a whole: a track and a fill, optionally a guide mark. The figure sits beside it. */
-function Meter({ value, max, kind, mark }: { value: number; max: number; kind: string; mark?: number }) {
-  const pct = max > 0 ? Math.min(100, (value / max) * 100) : 0;
-  return (
-    <span class={`meter meter-${kind}`} aria-hidden="true">
-      {pct > 0 && <span class="meter-fill" style={{ width: `${Math.max(pct, 1.5)}%` }} />}
-      {mark !== undefined && <span class="meter-mark" style={{ left: `${mark * 100}%` }} />}
-    </span>
-  );
 }
 
 const dayLabel = (lang: Lang, day: string) => {
@@ -70,6 +61,12 @@ export default function Progress({ textHref }: Props) {
   const maxDay = Math.max(1, ...days.map((d) => d.words));
   const shown = allDays ? days : days.slice(0, RECENT_DAYS);
   const titleOf = (id: string) => data?.texts[id]?.title ?? id;
+  // A past day is judged by the goal that held that day, so lowering the goal later changes nothing.
+  const goalMet = (d: { day: string; words: number }) => {
+    const goal = goalOn(state, d.day);
+    return goal > 0 && d.words >= goal;
+  };
+  const anyMet = shown.some(goalMet);
 
   return (
     <div class="progress">
@@ -214,7 +211,14 @@ export default function Progress({ textHref }: Props) {
                 <div class="meter-row">
                   <span class="meter-label">{dayLabel(lang, d.day)}</span>
                   <Meter value={d.words} max={maxDay} kind="day" />
-                  <span class="meter-figure">{num(lang, d.words)}</span>
+                  <span class="meter-figure">
+                    {goalMet(d) && (
+                      <span class="goal-check" role="img" aria-label={tr(lang, ui.goalMetShort)}>
+                        ✓{' '}
+                      </span>
+                    )}
+                    {num(lang, d.words)}
+                  </span>
                 </div>
                 <p class="day-texts">
                   {d.texts.map((x, i) => (
@@ -235,6 +239,11 @@ export default function Progress({ textHref }: Props) {
               </li>
             ))}
           </ol>
+          {anyMet && (
+            <p class="hint">
+              <T m={ui.goalLegend} />
+            </p>
+          )}
           {!allDays && days.length > RECENT_DAYS && (
             <button type="button" class="link-btn" onClick={() => setAllDays(true)}>
               <T m={ui.showAllDays} a={[days.length]} />

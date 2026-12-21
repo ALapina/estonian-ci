@@ -2,8 +2,9 @@
  * Reader state in the browser as an event log (DESIGN.md 9.6).
  *
  * Every action is an event with a unique id: "text read", "text rated", "question answered", "speed
- * changed", "language changed". Read marks, reread counts, words read, ratings, answers and settings are
- * computed from the log, so an import merges two logs by event id and never overwrites anything.
+ * changed", "language changed", "daily goal changed". Read marks, reread counts, words read, ratings,
+ * answers and settings are computed from the log, so an import merges two logs by event id and never
+ * overwrites anything.
  *
  * The origin alapina.github.io is shared with the predecessor, so the localStorage key carries the
  * project name. Every read and write is wrapped in try/catch: without storage the site still works and
@@ -24,6 +25,17 @@ export type Rating = 'easy' | 'fine' | 'hard';
 export const RATINGS: Rating[] = ['easy', 'fine', 'hard'];
 export const SPEEDS = [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2];
 
+/**
+ * The daily goal in words (DESIGN.md 7.5). 100 words is any one text of the library; the presets are about
+ * 5, 15 and 30 minutes at 100 words a minute. 0 means no goal.
+ */
+export const DEFAULT_GOAL = 100;
+export const GOAL_PRESETS = [100, 500, 1500, 3000];
+export const GOAL_MIN = 10;
+export const GOAL_MAX = 20_000;
+/** What a goal event may hold: 0 (off) or a whole number of words up to a generous ceiling. */
+const isGoal = (x: unknown): x is number => typeof x === 'number' && Number.isInteger(x) && x >= 0 && x <= 100_000;
+
 interface EventBase {
   /** Unique id: device id, time and a counter, so merged logs drop duplicates. */
   id: string;
@@ -37,7 +49,8 @@ export type ReaderEvent =
   | (EventBase & { type: 'rate'; text: string; rating: Rating | null })
   | (EventBase & { type: 'answer'; text: string; question: number; option: number | null })
   | (EventBase & { type: 'speed'; speed: number })
-  | (EventBase & { type: 'lang'; lang: Lang });
+  | (EventBase & { type: 'lang'; lang: Lang })
+  | (EventBase & { type: 'goal'; words: number });
 
 /** An event as the callers create it, before it gets an id and a time. */
 export type NewEvent = ReaderEvent extends infer E ? (E extends ReaderEvent ? Omit<E, 'id' | 'at'> : never) : never;
@@ -76,6 +89,8 @@ function isEvent(x: unknown): x is ReaderEvent {
       return typeof e.speed === 'number' && SPEEDS.includes(e.speed);
     case 'lang':
       return isLang(e.lang);
+    case 'goal':
+      return isGoal(e.words);
     default:
       // An event type from a newer build: kept, ignored by this one.
       return true;
@@ -191,6 +206,10 @@ export interface Summary {
   /** The interface language the reader chose, or null for the default. */
   lang: Lang | null;
   wordsRead: number;
+  /** The daily goal in words now; 0 when the reader turned it off. */
+  goal: number;
+  /** Every change of the goal, oldest first, so a past day is judged by the goal of that day. */
+  goals: { at: string; words: number }[];
 }
 
 /** Local calendar day of an ISO time, so "once a day" follows the reader's clock. */
@@ -205,6 +224,7 @@ export function summarise(list: ReaderEvent[] = events()): Summary {
   let speed = 1;
   let lang: Lang | null = null;
   let wordsRead = 0;
+  const goals: Summary['goals'] = [];
   for (const e of [...effective(list)].sort((a, b) => a.at.localeCompare(b.at) || a.id.localeCompare(b.id))) {
     if (e.type === 'read') {
       // After a merge two devices may each have counted the same text on the same day: only the first counts.
@@ -219,14 +239,35 @@ export function summarise(list: ReaderEvent[] = events()): Summary {
     else if (e.type === 'answer') of(e.text).answers[e.question] = e.option;
     else if (e.type === 'speed') speed = e.speed;
     else if (e.type === 'lang') lang = e.lang;
+    else if (e.type === 'goal') goals.push({ at: e.at, words: e.words });
   }
-  return { texts, speed, lang, wordsRead };
+  return { texts, speed, lang, wordsRead, goal: goals.at(-1)?.words ?? DEFAULT_GOAL, goals };
 }
 
 /** DESIGN.md 7.1: "Read again" counts at most once a day per text. */
 export function readToday(p: TextProgress | undefined): boolean {
   const today = dayOf(new Date().toISOString());
   return !!p?.reads.some((r) => dayOf(r.at) === today);
+}
+
+/** The local day of now, YYYY-MM-DD. */
+export const today = (): string => dayOf(new Date().toISOString());
+
+/** Words read on a local day, by the rule of DESIGN.md 7.1: each text counts at most once that day. */
+export function wordsOn(summary: Summary, day: string): number {
+  let words = 0;
+  for (const p of Object.values(summary.texts)) for (const r of p.reads) if (dayOf(r.at) === day) words += r.words;
+  return words;
+}
+
+/** The daily goal that held on a local day: the last change made by the end of that day (DESIGN.md 7.5). */
+export function goalOn(summary: Summary, day: string): number {
+  let goal = DEFAULT_GOAL;
+  for (const g of summary.goals) {
+    if (dayOf(g.at) > day) break;
+    goal = g.words;
+  }
+  return goal;
 }
 
 // Export, import and the backup reminder (DESIGN.md 9.6) --------------------------------------------

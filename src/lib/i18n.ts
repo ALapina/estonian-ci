@@ -111,6 +111,43 @@ export const ui = {
   },
   backupLink: { en: 'Export it in Settings', ru: 'Экспорт в настройках', et: 'Ekspordi seadetes' },
 
+  // Daily goal (DESIGN.md 7.5)
+  dailyGoal: { en: 'Daily goal', ru: 'Цель дня', et: 'Päeva eesmärk' },
+  today: { en: 'Today', ru: 'Сегодня', et: 'Täna' },
+  goalOf: {
+    en: (n: number, goal: number) => `${num('en', n)} / ${num('en', goal)} ${one(goal, 'word', 'words')}`,
+    ru: (n: number, goal: number) => `${num('ru', n)} / ${num('ru', goal)} ${ru(goal, 'слово', 'слова', 'слов')}`,
+    et: (n: number, goal: number) => `${num('et', n)} / ${num('et', goal)} sõna`,
+  } satisfies MsgFn<[number, number]>,
+  goalMet: { en: 'Done for today', ru: 'Цель дня выполнена', et: 'Tänane eesmärk on täidetud' },
+  goalMetShort: { en: 'daily goal reached', ru: 'цель дня выполнена', et: 'päeva eesmärk täidetud' },
+  goalChange: { en: 'change', ru: 'изменить', et: 'muuda' },
+  goalClose: { en: 'Done', ru: 'Готово', et: 'Valmis' },
+  goalIsOff: { en: 'No daily goal.', ru: 'Цели дня нет.', et: 'Päeva eesmärki pole.' },
+  goalSet: { en: 'Set one', ru: 'Задать', et: 'Sea eesmärk' },
+  goalOneText: { en: 'one text', ru: 'один текст', et: 'üks tekst' },
+  goalMinutes: {
+    en: (m: number) => `≈ ${m} min`,
+    ru: (m: number) => `≈ ${m} мин`,
+    et: (m: number) => `≈ ${m} min`,
+  } satisfies MsgFn<[number]>,
+  goalOwn: { en: 'Your number', ru: 'Своё число', et: 'Oma arv' },
+  goalOff: { en: 'No goal', ru: 'Без цели', et: 'Eesmärgita' },
+  goalWords: { en: 'Words a day', ru: 'Слов в день', et: 'Sõnu päevas' },
+  goalSave: { en: 'Save', ru: 'Сохранить', et: 'Salvesta' },
+  goalSaved: { en: 'Saved.', ru: 'Сохранено.', et: 'Salvestatud.' },
+  goalRange: {
+    en: (min: string, max: string) => `A whole number from ${min} to ${max}.`,
+    ru: (min: string, max: string) => `Целое число от ${min} до ${max}.`,
+    et: (min: string, max: string) => `Täisarv ${min} kuni ${max}.`,
+  } satisfies MsgFn<[string, string]>,
+  goalNote: {
+    en: 'The bar fills with the words of the texts you mark as read today; a text read again counts once a day. It starts again at midnight. At A2, about 100 words take a minute of reading or listening.',
+    ru: 'Полоса заполняется словами текстов, которые вы сегодня отметили прочитанными; перечитанный текст засчитывается раз в день. В полночь она начинается заново. На уровне A2 около 100 слов — это примерно минута чтения или слушания.',
+    et: 'Riba täitub täna loetuks märgitud tekstide sõnadega; uuesti loetud tekst läheb arvesse kord päevas. Keskööl algab riba otsast. A2 tasemel kulub 100 sõna lugemiseks või kuulamiseks ligikaudu minut.',
+  },
+  goalLegend: { en: '✓ daily goal reached', ru: '✓ цель дня выполнена', et: '✓ päeva eesmärk täidetud' },
+
   // Series
   seriesKicker: {
     en: (n: number, m: number) => `Series · ${n} of ${m} episodes`,

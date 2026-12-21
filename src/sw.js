@@ -78,8 +78,16 @@ async function page(request) {
     }
     return response;
   } catch {
-    // A page saved for offline comes first: it names the audio version that was saved with it.
-    const hit = (await fromOffline(request)) || (await caches.match(request, { ignoreSearch: true })) || (await caches.match(BASE));
+    // A page saved for offline comes first: it names the audio version that was saved with it. A page of the
+    // app shell comes next from this version's shell, never from the pages cache: a copy read before an update
+    // names scripts that the update removed, and its islands would not start.
+    const shell = await caches.open(SHELL);
+    const hit =
+      (await fromOffline(request)) ||
+      (await shell.match(request, { ignoreSearch: true, ignoreVary: true })) ||
+      (await caches.match(request, { ignoreSearch: true })) ||
+      (await shell.match(BASE)) ||
+      (await caches.match(BASE));
     return hit || new Response('Offline, and this page is not saved.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
   }
 }
@@ -91,7 +99,9 @@ async function audio(request) {
 }
 
 async function asset(request) {
-  const hit = await caches.match(request);
+  // Assets are named by their content hash, so Vary may be ignored: a server that sends "Vary: Origin"
+  // (the local preview does) would otherwise miss the cache for module scripts, which carry an Origin.
+  const hit = await caches.match(request, { ignoreVary: true });
   if (hit) return hit;
   const response = await fetch(request);
   if (response.ok && new URL(request.url).pathname.startsWith(`${BASE}_astro/`)) {

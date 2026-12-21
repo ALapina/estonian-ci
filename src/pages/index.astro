@@ -1,5 +1,6 @@
 ---
 import BackupReminder from '../components/BackupReminder';
+import DailyGoal from '../components/DailyGoal';
 import Library from '../components/Library';
 import T from '../components/T';
 import Base from '../layouts/Base.astro';
@@ -14,6 +15,7 @@ const cards = allTexts().map((t) => card(t, url(`t/${t.id}/`)));
   <h1><T m={ui.library} /></h1>
   <p class="lead"><T m={ui.libraryLead} /></p>
   <BackupReminder client:idle href={url('settings/#backup')} />
+  {cards.length > 0 && <DailyGoal client:load place="library" />}
   {cards.length === 0 && <p><T m={ui.comingSoon} /></p>}
   {cards.length > 0 && <Library client:load cards={cards} topicLabels={topicLabels} progressHref={url('progress/')} />}
 </Base>

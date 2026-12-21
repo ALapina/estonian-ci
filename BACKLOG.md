@@ -21,6 +21,11 @@ Where: a block on the About page, or a separate FAQ or blog-like page. Decide wh
 ### Audio time and words into hours (author; optional)
 Count listening time from the player separately, and show an estimate of hours of input from words read, using the reader's own reading speed. Decide how hours and words sit together on the Progress page.
 
+Done in part on 21.12 for the daily goal (DESIGN 7.5): our audio runs at 136 words a minute at 1× on Aste 1, and the goal's minute hints use about 100 words a minute for an A2 reader. Still open: listening time, the reader's own speed, hours of input, and the hints at higher Aste, where longer words lower the figure.
+
+### Streak and calendar of goal days (author; optional)
+A count of days in a row that reached the daily goal, and a calendar of goal days, as on Dreaming Spanish (DESIGN 7.5). Keep it gentle: a missed day must not feel like a loss. Duolingo found that high goals broke streaks and unlinked the streak from the goal; one missed day does not slow the forming of a habit (Lally et al. 2010). Ideas: count days with any reading rather than goal days, allow a rest day, show the week rather than a long chain.
+
 ### Outside input (author; optional)
 Manual entry of input outside the project (series, ERR, courses), as on Dreaming Spanish. Decide the unit first: minutes or words.
 

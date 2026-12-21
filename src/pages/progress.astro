@@ -1,6 +1,7 @@
 ---
-// Progress (DESIGN.md 7, 9.4): Tase and words read, the CEFR bars, history by day. The lemma counts of the
+// Progress (DESIGN.md 7, 9.4): the daily goal, Tase and words read, the CEFR bars, history by day. The lemma counts of the
 // texts travel in the page as JSON, so the page works offline from the service worker's cache.
+import DailyGoal from '../components/DailyGoal';
 import Progress from '../components/Progress';
 import T from '../components/T';
 import Base from '../layouts/Base.astro';
@@ -16,5 +17,6 @@ const json = JSON.stringify(progressData()).replace(/</g, '\\u003c');
   <h1><T m={ui.progress} /></h1>
   <p class="lead"><T m={ui.progressLead} /></p>
   <script is:inline type="application/json" id="progress-data" set:html={json} />
+  <DailyGoal client:load place="progress" />
   <Progress client:load textHref={url('t/')} />
 </Base>

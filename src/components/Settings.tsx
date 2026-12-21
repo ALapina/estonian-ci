@@ -1,11 +1,12 @@
-// Settings (DESIGN.md 9.4, 9.5, 9.6): the interface language, the audio speed, and export and import of the
-// reader's event log. Export saves a file (the share sheet on phones: AirDrop, Telegram, Files; a download
+// Settings (DESIGN.md 7.5, 9.4, 9.5, 9.6): the interface language, the audio speed, the daily goal, and export
+// and import of the reader's event log. Export saves a file (the share sheet on phones: AirDrop, Telegram, Files; a download
 // elsewhere) or copies the log as text; import takes a file or pasted text and merges it by event id, so
 // nothing is overwritten and a phone and a computer can be synced in either direction.
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { applyLang, currentLang, LANG_NAMES, LANGS, LOCALES, num, ui, type Lang } from '../lib/i18n';
 import {
   dayOf,
+  DEFAULT_GOAL,
   exportText,
   importText,
   lastExport,
@@ -17,6 +18,7 @@ import {
   summarise,
   type ImportResult,
 } from '../lib/state';
+import { GoalPicker } from './DailyGoal';
 import { speedLabel } from './Player';
 import T, { useLang } from './T';
 
@@ -42,6 +44,7 @@ export default function Settings() {
   const [ready, setReady] = useState(false);
   const [chosen, setChosen] = useState<Lang>('en');
   const [speed, setSpeed] = useState(1);
+  const [goal, setGoal] = useState(DEFAULT_GOAL);
   const [exported, setExported] = useState<string | null>(null);
   const [canShare, setCanShare] = useState(false);
   const [storageOk, setStorageOk] = useState(true);
@@ -52,7 +55,9 @@ export default function Settings() {
 
   useEffect(() => {
     const load = () => {
-      setSpeed(summarise().speed);
+      const s = summarise();
+      setSpeed(s.speed);
+      setGoal(s.goal);
       setExported(lastExport());
     };
     load();
@@ -171,6 +176,16 @@ export default function Settings() {
             <option value={String(s)}>{speedLabel(lang, s)}</option>
           ))}
         </select>
+      </section>
+
+      <section id="goal" aria-labelledby="goal-h">
+        <h2 id="goal-h">
+          <T m={ui.dailyGoal} />
+        </h2>
+        <GoalPicker name="goal" labelledBy="goal-h" goal={goal} />
+        <p class="hint">
+          <T m={ui.goalNote} />
+        </p>
       </section>
 
       <section id="backup" aria-labelledby="backup-h">
