@@ -343,7 +343,8 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 5. AI review (section 6.2); fix and recheck.
 6. Audio.
 7. Update the lexicon and the series memory; build; report to the author in Russian.
-8. When the author asks: the review export, and commit and push.
+8. Write the batch's lessons into the files, because the next batch starts in a new session.
+9. When the author asks: the review export, and commit and push.
 
 ## 13. Open questions
 
@@ -445,3 +446,4 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 21.12 | agent | Minute hints measured on our audio (136 words a minute at 1× on Aste 1) and estimated for an A2 reader (60-100 words a minute); details and sources in 7.5 |
 | 21.12 | agent | Service worker: offline, a page of the app shell (Library, Progress, Settings, About, Voices, series) opens from this version's shell before the pages cache, because a copy read before an update names scripts the update removed and its islands would not start. Hashed assets are matched ignoring Vary, so a server that sends `Vary: Origin` (the local preview) still serves module scripts offline |
 | 22.12 | author | A learner character's mix-up is allowed only under the conditions of section 3.4: two real words, a mistake the reader could make, a correct word met before, heard wrong once and right at least three times, corrected at once, and brought back later. Research on other people's errors found no gain for memory. *soovib* / *soovitab* in 0002 was rewritten without the wrong word, because *soovitama* was new there; *kokk* / *kook* in 0009 stays |
+| 22.12 | author | Every batch gets a new session, and ends by writing its lessons into the files: a long session would be compacted by its second batch and lose details, while the files carry the rules, the plan and the series memory |

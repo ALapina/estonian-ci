@@ -10,7 +10,8 @@ A batch is 5-10 texts with audio (DESIGN.md 12). The author starts it with "next
 6. Audio. `pnpm tts <ids>` in the background: the API answers in about 20 seconds per segment, so a text takes several minutes. Done when every text has `story.mp3` and `timings.json` in `public/audio/<id>/`.
 7. Vocabulary, series memory, build. `pnpm sync` sets `audio` and rebuilds `content/vocab/lexicon.json`. Update `series/<id>.md`: what each new episode told, new facts, the words it introduced. `pnpm build`, then open a few pages with `pnpm preview`, on a phone-size viewport too. Done when the build passes and the pages show story, words and questions.
 8. Report to the author in Russian: the texts with titles, Aste and new words, the minutes of audio, anything stuck.
-9. Only when the author asks: the review export (DESIGN.md 6.4), and commit and push. The commit includes the batch's `public/audio/<id>/` folders.
+9. Lessons. The next batch starts in a new session that knows only the files, so write down what this batch taught: a rule about writing goes into docs/writing-texts.md, a change to the process into this file, a fact about a character or a series into `series/<id>.md`, a decision of the author into DESIGN.md with a log row. Take the lessons from the author's corrections and from errors that the checks or the AI review found more than once. Sharpen an existing rule rather than add a second one. Done when no correction of the author lives only in the chat.
+10. Only when the author asks: the review export (DESIGN.md 6.4), and commit and push. The commit includes the batch's `public/audio/<id>/` folders.
 
 ## Human review
 
