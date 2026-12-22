@@ -626,7 +626,7 @@
     },
     {
       "speaker": "vika",
-      "text": "„Mul on idee! Minu sõber teab Roomas üht väikest hotelli. Ta soovib seda hotelli väga.“",
+      "text": "„Mul on idee! Minu sõber teab Roomas üht väikest hotelli. Ta ütleb: see on väga hea hotell.“",
       "para": 4,
       "tokens": [
         {
@@ -703,24 +703,39 @@
           "p": "P"
         },
         {
-          "f": "soovib",
-          "l": "soovima",
+          "f": "ütleb",
+          "l": "ütlema",
           "p": "V"
         },
         {
-          "f": "seda",
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "hotelli",
-          "l": "hotell",
-          "p": "S"
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "väga",
           "l": "väga",
           "p": "D"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "hotell",
+          "l": "hotell",
+          "p": "S"
         },
         {
           "f": ".",
@@ -736,61 +751,11 @@
     },
     {
       "speaker": "liis",
-      "text": "„Soovib? Ei, Vika. Soovima tähendab tahtma. Sinu sõber soovitab hotelli.“",
+      "text": "„Sinu sõber soovitab seda hotelli.“",
       "para": 5,
       "tokens": [
         {
           "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Soovib",
-          "l": "soovima",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ei",
-          "l": "ei",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Vika",
-          "l": "Vika",
-          "p": "H"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Soovima",
-          "l": "soovima",
-          "p": "V"
-        },
-        {
-          "f": "tähendab",
-          "l": "tähendama",
-          "p": "V"
-        },
-        {
-          "f": "tahtma",
-          "l": "tahtma",
-          "p": "V"
-        },
-        {
-          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -808,6 +773,11 @@
           "f": "soovitab",
           "l": "soovitama",
           "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
         },
         {
           "f": "hotelli",
@@ -828,7 +798,7 @@
     },
     {
       "speaker": "vika",
-      "text": "„Jah, jah, soovitab! Hotell on keskuses, aga ei ole kallis.“",
+      "text": "„Jah, soovitab! Hotell on keskuses, aga ei ole kallis.“",
       "para": 6,
       "tokens": [
         {
@@ -838,16 +808,6 @@
         },
         {
           "f": "Jah",
-          "l": "jah",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "jah",
           "l": "jah",
           "p": "D"
         },
@@ -1336,13 +1296,13 @@
         "vale"
       ],
       "answer": 0,
-      "explanation": "Vika sõber teab Roomas väikest hotelli ja soovitab seda."
+      "explanation": "Vika sõber teab Roomas üht väikest hotelli ja soovitab seda."
     }
   ],
   "sources": [],
   "audio": {
     "story": "audio/0002/story.mp3",
     "timings": "audio/0002/timings.json",
-    "version": "a2e1daa86d"
+    "version": "3b34b558dd"
   }
 }

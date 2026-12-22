@@ -1,7 +1,7 @@
 {
   "story": {
     "file": "story.mp3",
-    "duration": 70.021,
+    "duration": 66.276,
     "segments": [
       {
         "segment": 0,
@@ -66,62 +66,62 @@
       {
         "segment": 12,
         "start": 32.79,
-        "end": 38.73
+        "end": 39.148
       },
       {
         "segment": 13,
-        "start": 39.43,
-        "end": 44.847
+        "start": 39.848,
+        "end": 41.555
       },
       {
         "segment": 14,
-        "start": 45.547,
-        "end": 50.247
+        "start": 42.255,
+        "end": 46.502
       },
       {
         "segment": 15,
-        "start": 50.947,
-        "end": 52.955
+        "start": 47.202,
+        "end": 49.211
       },
       {
         "segment": 16,
-        "start": 53.255,
-        "end": 55.426
+        "start": 49.511,
+        "end": 51.682
       },
       {
         "segment": 17,
-        "start": 55.726,
-        "end": 57.154
+        "start": 51.982,
+        "end": 53.41
       },
       {
         "segment": 18,
-        "start": 57.454,
-        "end": 58.36
+        "start": 53.71,
+        "end": 54.615
       },
       {
         "segment": 19,
-        "start": 59.06,
-        "end": 60.047
+        "start": 55.315,
+        "end": 56.302
       },
       {
         "segment": 20,
-        "start": 60.747,
-        "end": 61.548
+        "start": 57.002,
+        "end": 57.803
       },
       {
         "segment": 21,
-        "start": 62.248,
-        "end": 65.092
+        "start": 58.503,
+        "end": 61.348
       },
       {
         "segment": 22,
-        "start": 65.392,
-        "end": 66.472
+        "start": 61.648,
+        "end": 62.728
       },
       {
         "segment": 23,
-        "start": 67.172,
-        "end": 69.771
+        "start": 63.428,
+        "end": 66.026
       }
     ]
   }

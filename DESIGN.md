@@ -60,7 +60,18 @@ Series have a new cast; the Ivanov family of the predecessor may appear in cameo
 | Tanel | Liis's husband, 34, works in the port |
 | Vika | Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian. Her rare mix-ups, always corrected on the page, let a text explain what a Russian-speaking reader finds hard |
 
-A reader never meets an uncorrected error (author, 21.12). Readers learn from every line and may memorise a wrong form, so Vika, and any other character who is learning Estonian, speaks correct standard Estonian. She sounds like a learner through simple words, short sentences, hesitation or asking for a word, never through wrong grammar. A mix-up stays only when the scene depends on it, such as a joke, and then another character corrects it clearly in the same scene, so the correct form also appears on the page (*soovib* → *soovitab* in episode 2, *kokk* → *kook* in episode 6). Questions, explanations and the glossary quote the correct form, or name the wrong one as wrong.
+A reader never meets an uncorrected error (author, 21.12). Readers learn from every line and may memorise a wrong form, so Vika, and any other character who is learning Estonian, speaks correct standard Estonian. She sounds like a learner through simple words, short sentences, hesitation or asking for a word, never through wrong grammar. Questions, explanations and the glossary quote the correct form, or name the wrong one as wrong.
+
+A mix-up is a rare exception. It is allowed only when the scene depends on it and all of these hold (author, 22.12; *kokk* → *kook* in episode 6 is the model):
+
+- it confuses two real words, never grammar;
+- a Russian-speaking reader could make the same mistake;
+- the correct word is already known: it appeared correctly in an earlier text and is not a new word of this one;
+- the wrong use is heard once; the correct form appears at least three times in the text and comes last in the scene;
+- another character corrects it at once and clearly, with a hint such as *pika o-ga*;
+- the correct word returns in a later episode, without the mistake.
+
+The reason: a mistake helps memory when the learner makes it, not when someone else does (Metcalfe & Xu 2018), and the risk of keeping the wrong form is small only when the correct one follows (Butler & Roediger 2008). No study tests a reader of such a scene, so the conditions are cautious.
 
 About ten episodes: the decision to go, tickets and hotel, packing and January weather, the airport, the flight from Tallinn, food, the Colosseum and the Vatican, getting lost, coming home and telling the neighbours. The series is not tied to the date of the author's own trip.
 
@@ -149,7 +160,7 @@ Dropped from the predecessor: law references, law editions, the exam word list, 
 A fresh agent that did not write the texts reviews each writer's run and lists:
 - facts not supported by the text's sources (section 6.3);
 - Estonian errors and unnatural phrasing, especially calques from English or Russian;
-- an error in the line of a character who is learning Estonian (Vika): every such line is correct, unless the scene depends on a mix-up that another character corrects clearly on the page (section 3.4); the same holds for questions, explanations and glossary forms that quote her;
+- an error in the line of a character who is learning Estonian (Vika): every such line is correct, unless it is a mix-up that meets every condition of section 3.4; the same holds for questions, explanations and glossary forms that quote her;
 - grammar or sentence length above the text's Aste, which the check does not see;
 - wrong Russian or English translations;
 - questions with more than one defensible answer, and questions that quote the text instead of paraphrasing it;
@@ -433,3 +444,4 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 21.12 | agent | The bar keeps its place, hidden, until the log is read, so the library does not jump; it moves to the new day by a timer at local midnight and whenever the page comes back to the front. The meter of the Progress page is shared with it |
 | 21.12 | agent | Minute hints measured on our audio (136 words a minute at 1× on Aste 1) and estimated for an A2 reader (60-100 words a minute); details and sources in 7.5 |
 | 21.12 | agent | Service worker: offline, a page of the app shell (Library, Progress, Settings, About, Voices, series) opens from this version's shell before the pages cache, because a copy read before an update names scripts the update removed and its islands would not start. Hashed assets are matched ignoring Vary, so a server that sends `Vary: Origin` (the local preview) still serves module scripts offline |
+| 22.12 | author | A learner character's mix-up is allowed only under the conditions of section 3.4: two real words, a mistake the reader could make, a correct word met before, heard wrong once and right at least three times, corrected at once, and brought back later. Research on other people's errors found no gain for memory. *soovib* / *soovitab* in 0002 was rewritten without the wrong word, because *soovitama* was new there; *kokk* / *kook* in 0009 stays |
