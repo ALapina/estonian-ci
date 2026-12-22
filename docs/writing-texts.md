@@ -6,7 +6,7 @@ You write one text from one entry of `content/plan.json`. The text must be reada
 
 - The plan entry: `id`, `aste`, `format`, `topics`, `series`, `newWords`, `borrowed`, `colloquial`, `repeat`, `characters`, `idea`. The file is `content/texts/<id>.json`, shaped as `TextEntry` in `src/lib/types.ts`.
 - A series episode: read `series/<id>.md` first, and the episodes before yours in `content/texts/`.
-- An explainer: read two to four reliable sources before writing (Estonian Wikipedia, ERR, EKI, museum sites, Visit Estonia). Every factual statement must be supported by one of them. That covers the small words too: *tihti*, *vähemalt*, *kõik* or a clock time needs a source as much as a date does.
+- An explainer: read two to four reliable sources before writing (Estonian Wikipedia, ERR, EKI, museum sites, Visit Estonia). Every factual statement must be supported by one of them. That covers the small words too: *tihti*, *vähemalt*, *kõik* or a clock time needs a source as much as a date does. Mind the date of the source: an article that announces a rule does not prove that the rule came into force, and what a town or an organiser does this year needs this year's page (0019: a planned ban on lead, and the Tallinn fireworks that came back in 2026). If no such source is found, drop the statement.
 - `content/characters.json`: recurring characters and their voices.
 
 ## Known words

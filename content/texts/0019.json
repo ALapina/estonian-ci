@@ -124,13 +124,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kõik jagavad häid soove.",
+      "text": "Inimesed jagavad häid soove.",
       "para": 0,
       "tokens": [
         {
-          "f": "Kõik",
-          "l": "kõik",
-          "p": "P"
+          "f": "Inimesed",
+          "l": "inimene",
+          "p": "S"
         },
         {
           "f": "jagavad",
@@ -245,31 +245,70 @@
     },
     {
       "speaker": "narrator",
-      "text": "Siis algab uus aasta.",
       "para": 1,
+      "text": "Alates kella kaheteistkümnest ütlevad inimesed: „Head uut aastat!“",
       "tokens": [
         {
-          "f": "Siis",
-          "l": "siis",
-          "p": "D"
+          "f": "Alates",
+          "l": "alates",
+          "p": "K"
         },
         {
-          "f": "algab",
-          "l": "algama",
+          "f": "kella",
+          "l": "kell",
+          "p": "S"
+        },
+        {
+          "f": "kaheteistkümnest",
+          "l": "kaksteist",
+          "p": "N",
+          "parts": [
+            "kaks",
+            "teist"
+          ]
+        },
+        {
+          "f": "ütlevad",
+          "l": "ütlema",
           "p": "V"
         },
         {
-          "f": "uus",
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Head",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "uut",
           "l": "uus",
           "p": "A"
         },
         {
-          "f": "aasta",
+          "f": "aastat",
           "l": "aasta",
           "p": "S"
         },
         {
-          "f": ".",
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
           "l": null,
           "p": "Z"
         }
@@ -361,68 +400,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tallinn, Tartu ja Pärnu ilutulestikku enam ei tee.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Tallinn",
-          "l": "Tallinn",
-          "p": "H"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Tartu",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "Pärnu",
-          "l": "Pärnu",
-          "p": "H"
-        },
-        {
-          "f": "ilutulestikku",
-          "l": "ilutulestik",
-          "p": "S",
-          "parts": [
-            "ilu",
-            "tulestik"
-          ]
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "tee",
-          "l": "tegema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ilutulestiku hääl on väga tugev ja see on inimestele ja loomadele halb.",
+      "text": "Ilutulestiku tugev hääl on inimestele ja loomadele halb.",
       "para": 1,
       "tokens": [
         {
@@ -435,34 +413,14 @@
           ]
         },
         {
-          "f": "hääl",
-          "l": "hääl",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
           "f": "tugev",
           "l": "tugev",
           "p": "A"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
+          "f": "hääl",
+          "l": "hääl",
+          "p": "S"
         },
         {
           "f": "on",
@@ -498,13 +456,74 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tallinnas on siis kontsert.",
       "para": 1,
+      "text": "Tartu ja Pärnu enam ilutulestikku ei tee.",
       "tokens": [
         {
-          "f": "Tallinnas",
-          "l": "Tallinn",
+          "f": "Tartu",
+          "l": "Tartu",
           "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Pärnu",
+          "l": "Pärnu",
+          "p": "H"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "ilutulestikku",
+          "l": "ilutulestik",
+          "p": "S",
+          "parts": [
+            "ilu",
+            "tulestik"
+          ]
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tee",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "para": 1,
+      "text": "2026. aasta lõpus on suur ilutulestik ka Tallinnas, aga selle hääl ei ole tugev.",
+      "tokens": [
+        {
+          "f": "2026.",
+          "l": "2026.",
+          "p": "O"
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
         },
         {
           "f": "on",
@@ -512,14 +531,63 @@
           "p": "V"
         },
         {
-          "f": "siis",
-          "l": "siis",
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "ilutulestik",
+          "l": "ilutulestik",
+          "p": "S",
+          "parts": [
+            "ilu",
+            "tulestik"
+          ]
+        },
+        {
+          "f": "ka",
+          "l": "ka",
           "p": "D"
         },
         {
-          "f": "kontsert",
-          "l": "kontsert",
+          "f": "Tallinnas",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "hääl",
+          "l": "hääl",
           "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tugev",
+          "l": "tugev",
+          "p": "A"
         },
         {
           "f": ".",
@@ -836,21 +904,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Varem oli vähemalt osa poe tinast tervisele halb.",
       "para": 2,
+      "text": "Vähemalt osa tinast on tervisele halb.",
       "tokens": [
         {
-          "f": "Varem",
-          "l": "varem",
-          "p": "D"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "vähemalt",
+          "f": "Vähemalt",
           "l": "vähemalt",
           "p": "D"
         },
@@ -860,14 +918,14 @@
           "p": "S"
         },
         {
-          "f": "poe",
-          "l": "pood",
-          "p": "S"
-        },
-        {
           "f": "tinast",
           "l": "tina",
           "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "tervisele",
@@ -888,80 +946,37 @@
     },
     {
       "speaker": "narrator",
-      "text": "Alates 2018. aastast ei tohi poed seda enam müüa.",
       "para": 2,
+      "text": "Sellepärast kasutavad inimesed nüüd tihti vaha.",
       "tokens": [
         {
-          "f": "Alates",
-          "l": "alates",
-          "p": "K"
+          "f": "Sellepärast",
+          "l": "sellepärast",
+          "p": "D",
+          "parts": [
+            "see",
+            "pärast"
+          ]
         },
         {
-          "f": "2018.",
-          "l": "2018.",
-          "p": "O"
+          "f": "kasutavad",
+          "l": "kasutama",
+          "p": "V"
         },
         {
-          "f": "aastast",
-          "l": "aasta",
+          "f": "inimesed",
+          "l": "inimene",
           "p": "S"
         },
         {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "tohi",
-          "l": "tohtima",
-          "p": "V"
-        },
-        {
-          "f": "poed",
-          "l": "pood",
-          "p": "S"
-        },
-        {
-          "f": "seda",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
-          "f": "müüa",
-          "l": "müüma",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Nüüd võtavad paljud vaha.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Nüüd",
+          "f": "nüüd",
           "l": "nüüd",
           "p": "D"
         },
         {
-          "f": "võtavad",
-          "l": "võtma",
-          "p": "V"
-        },
-        {
-          "f": "paljud",
-          "l": "palju",
-          "p": "P"
+          "f": "tihti",
+          "l": "tihti",
+          "p": "D"
         },
         {
           "f": "vaha",
@@ -1488,14 +1503,14 @@
   "questions": [
     {
       "type": "choice",
-      "text": "Miks Tallinna linn ilutulestikku ei tee?",
+      "text": "Miks on ilutulestik koertele ja kassidele halb?",
       "options": [
-        "See on loomadele ja inimestele halb.",
-        "See on liiga kallis.",
-        "Tallinnas ei ole head kohta."
+        "See teeb liiga tugevat häält.",
+        "Sel ööl on väljas väga külm.",
+        "Loomad ei saa siis süüa."
       ],
       "answer": 0,
-      "explanation": "Ilutulestikul on väga tugev hääl. See ei ole inimestele ja loomadele hea."
+      "explanation": "Ilutulestiku tugev hääl on halb nii loomadele kui ka inimestele."
     },
     {
       "type": "choice",
@@ -1506,7 +1521,7 @@
         "Ta ostab uue maja."
       ],
       "answer": 0,
-      "explanation": "Laev räägib merest. Palju raha saab see, kes näeb vees raha."
+      "explanation": "Laev tähendab merd. Palju raha saab see, kes näeb vees raha."
     },
     {
       "type": "truefalse",
@@ -1536,6 +1551,16 @@
       "site": "ERR"
     },
     {
+      "title": "Tallinna aastavahetus 2026",
+      "url": "https://huvi.tallinn.ee/sundmus/tallinna-aastavahetus-2026?occurrence=314387",
+      "site": "Tallinna üritused ja huvitegevused"
+    },
+    {
+      "title": "Aastavahetuse pidu 2026/27: Tartu, Pärnu, Narva ja spaad",
+      "url": "https://eestimuuseumid.ee/aastavahetus-valjaspool-tallinna-2026/",
+      "site": "Eesti muuseumid"
+    },
+    {
       "title": "Mürgise pliiga õnnerauda ei tohi enam kevadest poodides müüa",
       "url": "https://www.err.ee/646814/murgise-pliiga-onnerauda-ei-tohi-enam-kevadest-poodides-muua",
       "site": "ERR"
@@ -1554,6 +1579,6 @@
   "audio": {
     "story": "audio/0019/story.mp3",
     "timings": "audio/0019/timings.json",
-    "version": "c28b763058"
+    "version": "70cce614d9"
   }
 }
