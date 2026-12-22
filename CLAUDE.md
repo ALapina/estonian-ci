@@ -24,6 +24,7 @@ A public library of short graded Estonian texts with audio for comprehensible in
 
 - Writing or revising a text: read docs/writing-texts.md first.
 - The author asks for the next batch: follow docs/batch.md. Propose the batch's composition to the author before writing.
+- The scheduled task writes texts: follow "Daily run" in docs/batch.md.
 - Changing the curve, the checks, the audio or the site: read the matching DESIGN.md section first (4 difficulty, 6 quality, 8 audio, 9 platform).
 - A decision changes: edit DESIGN.md and add a row to its decision log (section 14). Engineering choices are the agent's; content and product decisions are the author's: ask her.
 
@@ -35,6 +36,6 @@ A public library of short graded Estonian texts with audio for comprehensible in
 
 ## Git
 
-- Commit and push only when the author asks. GitHub Pages deploys `main` through `.github/workflows/deploy.yml`.
+- Commit and push only when the author asks. One exception: a daily run (docs/batch.md) commits its finished texts to the local `main`; it never pushes. Only the author pushes texts. GitHub Pages deploys `main` through `.github/workflows/deploy.yml`.
 - Commits use the repo-local identity `Anna Lapina <alapina@outlook.com>`. The machine's global git email is a work address and stays out of this repository; after a fresh clone, set `git config user.name` and `user.email` before the first commit.
 - Text audio in `public/audio/<id>/` is committed together with its batch. Regenerate an MP3 only when its text changed: every version stays in git history (DESIGN.md 8).

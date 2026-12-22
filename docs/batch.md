@@ -13,6 +13,18 @@ A batch is 5-10 texts with audio (DESIGN.md 12). The author starts it with "next
 9. Lessons. The next batch starts in a new session that knows only the files, so write down what this batch taught: a rule about writing goes into docs/writing-texts.md, a change to the process into this file, a fact about a character or a series into `series/<id>.md`, a decision of the author into DESIGN.md with a log row. Take the lessons from the author's corrections and from errors that the checks or the AI review found more than once. Sharpen an existing rule rather than add a second one. Done when no correction of the author lives only in the chat.
 10. Only when the author asks: the review export (DESIGN.md 6.4), and commit and push. The commit includes the batch's `public/audio/<id>/` folders.
 
+## Daily run
+
+A scheduled task (`daily-texts`, on the author's Mac) writes 3 texts a day in a new session. The author approves the texts of a week in advance, so a run does not wait for her. It follows the steps above with these changes.
+
+1. State first. Read `git status` and `git log origin/main..main`. If 6 or more texts are committed but not pushed (`git diff --name-only --diff-filter=A origin/main main -- content/texts`), write nothing: list them for the author, remind her to read, listen and push, and stop. If the branch is not `main`, or files of the texts are being changed by somebody else, stop and say so. Texts left uncommitted by a run that was cut off are finished first and count towards the 3.
+2. What to write. The next 3 entries of `content/plan.json` that have no file in `content/texts/`, in id order: later entries count the words of earlier ones as known. Never write a text that is not in the plan. If a source does not support the idea of an explainer, write what the sources do support or skip the text and say so; never fill the gap.
+3. How. Write the 3 texts yourself one after another, without parallel writers: they use up the 5-hour limit. Do not read whole `content/vocab/base.json`, `frequency.json` or `aste.json`, or the `tokens` of finished texts; use `pnpm words` and `pnpm check`. Then steps 4-7, with one fresh reviewer for the 3 texts.
+4. Commit. When all checks pass, commit the finished texts with their audio, vocabulary and series memory to the local `main`, only the files of this run. Never push, by any route, and never create a branch or a pull request: a push publishes, and only the author does it after she has read and heard the texts.
+5. Lessons (step 9) go into the same commit. A rule that changes content or product decisions is proposed to the author, not written.
+6. Report in Russian: per text the title, Aste, new words and minutes of audio; what the review found; what she should listen to with care; how many texts wait for her push. Corrections she asks for in the same session are made, checked and committed there.
+7. The next week. On Saturday, or when fewer than 3 planned texts are left, also propose about 21 texts for the next week: the feedback and free words of steps 1 and 2, one story, one dialogue and one explainer a day. Write them into the plan only after her yes, in the same session. When the plan is empty and nothing is approved, a run only proposes.
+
 ## Human review
 
 When the author brings a reviewed document back into `reviews/` (gitignored, because tracked changes carry the reviewer's name): apply the changes, rerun step 4, regenerate the audio of the changed texts only, then `pnpm sync --reviewed <date> <ids>` for the texts whose heading carries "✓". The badge stays only while the text is unchanged: any later change to its title, story or questions drops it until the next review.

@@ -335,7 +335,7 @@ Phase 2, decided so far:
 
 ## 12. How a batch is made
 
-A batch is 5-10 texts, one or two batches a week, started by the author with "next batch" and short feedback. Outline, detailed later in `docs/batch.md` as in the predecessor:
+Texts come in two ways. A scheduled task on the author's Mac writes 3 texts a day, about 20 a week, from a plan she approves a week ahead; it commits to the local `main`, and she reads, listens and pushes, which publishes. The rules of such a run are in `docs/batch.md`, "Daily run". The author can also start a batch of 5-10 texts by hand with "next batch" and short feedback. Outline, detailed later in `docs/batch.md` as in the predecessor:
 1. Feedback: adjust new words within the curve; add the author's difficult words to the next texts.
 2. Plan the texts: Aste, format, topics, series, new words.
 3. Writers in parallel; a series episode reads `series/<id>.md` first; an explainer reads its sources first.
@@ -447,3 +447,6 @@ A batch is 5-10 texts, one or two batches a week, started by the author with "ne
 | 21.12 | agent | Service worker: offline, a page of the app shell (Library, Progress, Settings, About, Voices, series) opens from this version's shell before the pages cache, because a copy read before an update names scripts the update removed and its islands would not start. Hashed assets are matched ignoring Vary, so a server that sends `Vary: Origin` (the local preview) still serves module scripts offline |
 | 22.12 | author | A learner character's mix-up is allowed only under the conditions of section 3.4: two real words, a mistake the reader could make, a correct word met before, heard wrong once and right at least three times, corrected at once, and brought back later. Research on other people's errors found no gain for memory. *soovib* / *soovitab* in 0002 was rewritten without the wrong word, because *soovitama* was new there; *kokk* / *kook* in 0009 stays |
 | 22.12 | author | Every batch gets a new session, and ends by writing its lessons into the files: a long session would be compacted by its second batch and lose details, while the files carry the rules, the plan and the series memory |
+| 22.12 | author | About 20 texts a week: a scheduled task writes 3 a day. The topics of a week are approved in advance; a run may commit to the local `main`, and only the author pushes |
+| 22.12 | author | The first week is approved (0017-0037): the end of the Rome series, the last texts of Aste 1, the first of Aste 2, and a second series, Vana kiri, in four episodes with Kadri, Helgi, Martin and Toomas |
+| 22.12 | agent | A daily run writes its texts one after another in a new session on Opus 5.6 at high effort, without a worktree, because the next run needs the words and episodes of the last one. It stops while 6 or more texts wait for a push, so unread texts do not pile up |
