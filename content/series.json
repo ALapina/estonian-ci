@@ -9,5 +9,16 @@
     },
     "characters": ["liis", "tanel", "vika"],
     "planned": 10
+  },
+  {
+    "id": "vana-kiri",
+    "title": "Vana kiri",
+    "summary": {
+      "en": "Kadri and her neighbour Helgi find an old letter with no name in the cellar of their house in Tallinn. Who was it written to?",
+      "ru": "Кадри и её соседка Хельги находят в подвале своего дома в Таллинне старое письмо без имени. Кому оно было написано?",
+      "et": "Kadri ja tema naaber Helgi leiavad oma Tallinna maja keldrist vana kirja, millel ei ole nime. Kellele see kiri on?"
+    },
+    "characters": ["kadri", "helgi", "martin", "toomas"],
+    "planned": 4
   }
 ]

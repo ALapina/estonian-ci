@@ -4,5 +4,7 @@
   "tanel": { "name": "Tanel", "voice": "kalev", "note": "Rome series: Liis's husband, 34, works in the port" },
   "vika": { "name": "Vika", "voice": "vesta", "note": "Rome series: Liis's friend, a Russian-speaking Tallinn woman who is learning Estonian; her lines are always correct Estonian, and a rare mix-up is corrected on the page by Liis or Tanel" },
   "kadri": { "name": "Kadri", "voice": "kylli", "note": "Stories: a young woman in a block of flats in Tallinn, Helgi's neighbour and Martin's sister" },
-  "helgi": { "name": "Helgi", "voice": "mari", "note": "Stories: Kadri's old neighbour, with a grey cat Mirri and a daughter in Tartu; her knees ache in winter" }
+  "helgi": { "name": "Helgi", "voice": "mari", "note": "Stories: Kadri's old neighbour, with a grey cat Mirri and a daughter in Tartu; her knees ache in winter" },
+  "martin": { "name": "Martin", "voice": "indrek", "note": "Stories and dialogues: Kadri's brother" },
+  "toomas": { "name": "Toomas", "voice": "tambet", "note": "Stories and dialogues: a neighbour of Kadri and Helgi, from the third floor" }
 }

@@ -535,6 +535,695 @@
         "toomas"
       ],
       "idea": "Small talk on the stairs: Helgi (Kadri's old neighbour from 0014, back home) meets Toomas from the third floor in the morning. Snow all night, minus ten, the bus was late; the forecast says it goes on; Toomas is in a hurry to work; Helgi says her knees feel the weather; they wish each other a good day."
+    },
+    {
+      "id": "0017",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "italy",
+        "travel",
+        "food"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 9
+      },
+      "newWords": [
+        "poole",
+        "püüdma",
+        "abil",
+        "lahendus",
+        "avama"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "kook",
+        "soovitama",
+        "jõudma",
+        "lõpuks",
+        "täis"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
+      "idea": "Day four in Rome. Instead of a museum the three walk through small old streets and get lost; the phone is empty and the paper map does not help Tanel. They try to go towards the hotel and come to the same square twice. A small café is just opening; they finally eat the cake Vika has wanted since the first evening, and she says kook correctly several times (no mix-up here, nobody repeats kokk). The café owner shows the way: the hotel is in the next street."
+    },
+    {
+      "id": "0018",
+      "aste": 1,
+      "format": "dialogue",
+      "topics": [
+        "work",
+        "everyday"
+      ],
+      "newWords": [
+        "ettevõte",
+        "töötaja",
+        "meeskond",
+        "projekt",
+        "tegelema"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "äge",
+        "super"
+      ],
+      "repeat": [
+        "päris",
+        "täis",
+        "hiljem",
+        "tunne"
+      ],
+      "characters": [
+        "kadri",
+        "martin"
+      ],
+      "idea": "Martin has had his first day at a new job and tells his sister Kadri about it on the phone: a small company, twelve workers, his team, the first project, what they do, a calendar full of meetings, coffee with new colleagues. Kadri asks questions and is glad for him. No real company is named."
+    },
+    {
+      "id": "0019",
+      "aste": 1,
+      "format": "explainer",
+      "topics": [
+        "traditions"
+      ],
+      "newWords": [
+        "president",
+        "tulevik",
+        "alates",
+        "eesmärk"
+      ],
+      "borrowed": [
+        "ilutulestik"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "näiteks",
+        "samuti",
+        "jagama",
+        "vähemalt"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "New Year's Eve and New Year's Day in Estonia: what people do on 31 December, the president's speech, midnight, fireworks, fortune telling with molten metal (õnnevalamine) and what it is made of now, old customs about food, wishes and goals for the new year. The office may be named, no person. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0020",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "travel",
+        "family"
+      ],
+      "series": {
+        "id": "rooma",
+        "episode": 10
+      },
+      "newWords": [
+        "kohtumine",
+        "tänu",
+        "lisama",
+        "õigus"
+      ],
+      "borrowed": [
+        "mälestus"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "täis",
+        "jõudma",
+        "õnn",
+        "päris",
+        "kartma"
+      ],
+      "characters": [
+        "narrator",
+        "liis",
+        "tanel",
+        "vika"
+      ],
+      "idea": "The end of the trip. Tanel is not afraid on the flight home, the suitcases are full, Tallinn is white and cold. The next evening Liis and Tanel invite their Kalamaja neighbour, an elderly man (a side character in cast), and Vika comes too: photos, Liis's drawings, ten postcards, Italian coffee. Each names a best memory. The neighbour asks where they go next; an open, warm ending. Last episode of the series."
+    },
+    {
+      "id": "0021",
+      "aste": 1,
+      "format": "dialogue",
+      "topics": [
+        "sport",
+        "health"
+      ],
+      "newWords": [
+        "klubi",
+        "osalema",
+        "tase",
+        "programm",
+        "tasu"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "hei",
+        "ahaa"
+      ],
+      "repeat": [
+        "soovitama",
+        "proovima",
+        "jõudma",
+        "täpselt"
+      ],
+      "characters": [
+        "kadri",
+        "treener"
+      ],
+      "idea": "Kadri phones or visits a small sports club to join a beginners' training group. The trainer (side character in cast) asks about her level, explains the programme, the days and times, the monthly fee and that the first time is free; Kadri asks what to bring and decides to try on Tuesday."
+    },
+    {
+      "id": "0022",
+      "aste": 1,
+      "format": "explainer",
+      "topics": [
+        "sauna",
+        "traditions"
+      ],
+      "newWords": [
+        "keha",
+        "nahk",
+        "tegevus",
+        "tõstma"
+      ],
+      "borrowed": [
+        "leil",
+        "viht"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "täis",
+        "eriti",
+        "kunagi",
+        "lõpuks"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "The Estonian sauna: how it works (the hot stones, leil, viht), what people do there and in what order, cooling off, Saturday as sauna day, what sauna was used for in old times, the smoke sauna of Võromaa on UNESCO's list. No health claim without a source. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0023",
+      "aste": 1,
+      "format": "story",
+      "topics": [
+        "technology",
+        "family"
+      ],
+      "newWords": [
+        "video",
+        "ajama",
+        "olukord",
+        "andmed",
+        "täitma"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "naaber",
+        "päris",
+        "saatma",
+        "uuesti",
+        "õnn"
+      ],
+      "characters": [
+        "narrator",
+        "kadri",
+        "helgi"
+      ],
+      "idea": "Helgi's daughter in Tartu wants to talk by video, and Helgi has a new phone. Kadri comes to help: they fill in the data, the first call shows only the ceiling, then only Helgi's ear; the situation is funny. In the end mother and daughter chat for an hour (juttu ajama), and Mirri the cat sits in front of the camera."
+    },
+    {
+      "id": "0024",
+      "aste": 1,
+      "format": "dialogue",
+      "topics": [
+        "shopping",
+        "fashion"
+      ],
+      "newWords": [
+        "suurus",
+        "vahetama",
+        "materjal",
+        "protsent",
+        "praegune"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "nojah",
+        "jama"
+      ],
+      "repeat": [
+        "täpselt",
+        "valik",
+        "kandma",
+        "päris"
+      ],
+      "characters": [
+        "martin",
+        "müüja"
+      ],
+      "idea": "Martin brings a sweater back to a shop: the size is wrong. The shop assistant (side character in cast, a woman) asks for the receipt; the right size is only in another colour; they talk about the material, the present price is twenty per cent lower; Martin exchanges it and gets a little money back."
+    },
+    {
+      "id": "0025",
+      "aste": 1,
+      "format": "explainer",
+      "topics": [
+        "sport",
+        "nature"
+      ],
+      "newWords": [
+        "võistlus",
+        "hooaeg",
+        "võit",
+        "piirkond"
+      ],
+      "borrowed": [
+        "maraton"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "osalema",
+        "võitma",
+        "jõudma",
+        "alates",
+        "kiire"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "The Tartu Ski Marathon: when it began, where it starts and ends, how long it is, how many people take part, why snow is a question in some years, what it means for the region. Not about living people; numbers only from the sources. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0026",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "home",
+        "everyday"
+      ],
+      "series": {
+        "id": "vana-kiri",
+        "episode": 1
+      },
+      "newWords": [
+        "märkama",
+        "tühi",
+        "põnev",
+        "peaaegu",
+        "tuttav"
+      ],
+      "borrowed": [
+        "kelder",
+        "ümbrik"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "naaber",
+        "mingi",
+        "hoidma",
+        "juhtuma"
+      ],
+      "characters": [
+        "narrator",
+        "kadri",
+        "helgi"
+      ],
+      "idea": "Helgi and Kadri clear Helgi's cellar room. Behind an old shelf Kadri notices an envelope: no name, no address, no stamp. They read only the first line, 'Kallis L.!', and the end, 'Sinu A.', with the year 1978; the rest is private. The handwriting is not familiar. They decide to find L. Past tense."
+    },
+    {
+      "id": "0027",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "health"
+      ],
+      "newWords": [
+        "haigus",
+        "kestma",
+        "tavaliselt",
+        "mure",
+        "segama",
+        "kahjuks"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "ai"
+      ],
+      "repeat": [
+        "tunne",
+        "jätkama",
+        "paremini",
+        "põhjus"
+      ],
+      "characters": [
+        "helgi",
+        "arst"
+      ],
+      "idea": "Helgi at the family doctor (side character in cast) because of her knees: how long the pain has lasted, when it is worse, whether it disturbs her sleep. The doctor calms her, advises a short walk every day and a control visit in a month. No diagnosis, no medicine names, no doses."
+    },
+    {
+      "id": "0028",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "towns",
+        "history"
+      ],
+      "newWords": [
+        "elanik",
+        "sajand",
+        "ajalugu",
+        "nimetama",
+        "haridus",
+        "tähtis",
+        "sageli"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "umbes",
+        "hoone",
+        "kuuluma",
+        "eriti",
+        "alates"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Tartu: where it is, how many people live there, how old it is, the river Emajõgi, the university and when it was founded, why it is called the town of good thoughts (heade mõtete linn), what to see. No current politics. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0029",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "home",
+        "everyday"
+      ],
+      "series": {
+        "id": "vana-kiri",
+        "episode": 2
+      },
+      "newWords": [
+        "omanik",
+        "teade",
+        "nimekiri",
+        "pöörduma",
+        "huvitama",
+        "igaüks"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "märkama",
+        "ümbrik",
+        "otsustama",
+        "lootma"
+      ],
+      "characters": [
+        "narrator",
+        "kadri",
+        "martin",
+        "helgi"
+      ],
+      "idea": "The search. Kadri asks Martin for help. They write a notice for the stairs: an old letter is looking for its owner. Everybody in the house is interested, and three people whose names begin with L come, but the letter is not theirs. Helgi finds an old list of the residents in a drawer, but half of it cannot be read. In the evening Toomas from the third floor rings the bell. Past tense."
+    },
+    {
+      "id": "0030",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "technology",
+        "money"
+      ],
+      "newWords": [
+        "parandama",
+        "arve",
+        "kontrollima",
+        "kukkuma",
+        "tellima",
+        "kaamera"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "issand"
+      ],
+      "repeat": [
+        "probleem",
+        "kohta",
+        "kahjuks",
+        "täpselt"
+      ],
+      "characters": [
+        "kadri",
+        "meister"
+      ],
+      "idea": "Kadri's phone fell on the stairs; the screen is broken and the camera does not work. At a repair shop the repairman (side character in cast) checks it, must order a part, says how long it takes and what it costs; Kadri asks if a new phone is cheaper, decides to repair it, and the bill comes when it is ready."
+    },
+    {
+      "id": "0031",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "nature"
+      ],
+      "newWords": [
+        "oht",
+        "kaitsma",
+        "hulk",
+        "langema",
+        "pidevalt",
+        "seas"
+      ],
+      "borrowed": [
+        "hunt",
+        "ilves"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "tähtis",
+        "kaduma",
+        "umbes",
+        "eriti",
+        "elanik"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Wild animals of Estonia: bear, wolf, lynx and one or two more; where they live, roughly how many there are and how the numbers have changed, how they are protected, what to do if you meet one. Numbers only from the sources, with their year; no opinion on hunting. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0032",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "home",
+        "history"
+      ],
+      "series": {
+        "id": "vana-kiri",
+        "episode": 3
+      },
+      "newWords": [
+        "mäletama",
+        "kirjeldama",
+        "pisut",
+        "isiklik",
+        "sarnane",
+        "seni"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "nimekiri",
+        "omanik",
+        "kunagi",
+        "tuttav",
+        "varem"
+      ],
+      "characters": [
+        "narrator",
+        "kadri",
+        "helgi",
+        "toomas"
+      ],
+      "idea": "Toomas has lived in the house since he was a child. He remembers Leida, a music teacher from the second floor: he describes her piano, her red hat, the sweets she gave the children, and her husband Arvo. L. and A.! She moved to Pärnu years ago after Arvo's death. Toomas has an old postcard from her, and the handwriting of the address is not similar: the letter is Arvo's. Kadri phones the number on the card. Past tense."
+    },
+    {
+      "id": "0033",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "food"
+      ],
+      "newWords": [
+        "värske",
+        "valmistama",
+        "eraldi",
+        "summa",
+        "kahju",
+        "suurepärane"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "mõnus"
+      ],
+      "repeat": [
+        "soovitama",
+        "arve",
+        "maitsev",
+        "menüü"
+      ],
+      "characters": [
+        "kadri",
+        "martin",
+        "teenindaja"
+      ],
+      "idea": "Kadri and Martin at a restaurant for Martin's birthday. The waiter (side character in cast) recommends fresh fish, one dish has run out, they order and praise the food. The bill has a mistake: one cake too many. The waiter apologises and corrects it; they pay separately or Kadri treats him."
+    },
+    {
+      "id": "0034",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "legends",
+        "books"
+      ],
+      "newWords": [
+        "jõud",
+        "eriline",
+        "paik",
+        "kaunis",
+        "rida",
+        "mõjutama"
+      ],
+      "borrowed": [
+        "eepos"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "legend",
+        "sajand",
+        "hiiglane",
+        "nimetama",
+        "ajalugu"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Kalevipoeg: who the hero is, a few things he does in the epic, places in nature explained by his stories, how Friedrich Reinhold Kreutzwald put the epic together from folk tales and his own verses and when it came out, what it means for Estonian culture. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0035",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "home",
+        "family"
+      ],
+      "series": {
+        "id": "vana-kiri",
+        "episode": 4
+      },
+      "newWords": [
+        "süda",
+        "rõõm",
+        "omavahel",
+        "tutvuma",
+        "samm",
+        "otse"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "mäletama",
+        "ümbrik",
+        "kiri",
+        "isiklik",
+        "lõpuks"
+      ],
+      "characters": [
+        "narrator",
+        "kadri",
+        "helgi",
+        "leida"
+      ],
+      "idea": "Leida, 74, comes from Pärnu. She reads the letter alone at the window and is quiet, then laughs: Arvo wrote it before they were married, he wanted to ask her to marry him but was afraid to give it to her. She never knew. A week after the date in the letter she asked him herself. Leida and Helgi become friends; the letter goes home with her. Past tense, last episode."
+    },
+    {
+      "id": "0036",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "language"
+      ],
+      "newWords": [
+        "oskus",
+        "arvamus",
+        "ülesanne",
+        "edu",
+        "kasu",
+        "normaalne"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "vahva"
+      ],
+      "repeat": [
+        "proovima",
+        "mure",
+        "paremini",
+        "tavaliselt"
+      ],
+      "characters": [
+        "marta",
+        "ravi"
+      ],
+      "idea": "A language café in a library. Two people who are learning Estonian (side characters in cast) talk about what helps them: easy texts every day, listening on the bus, talking with the neighbour, not being afraid. Both speak simple and fully correct Estonian; no mix-ups. They agree to meet again next week."
+    },
+    {
+      "id": "0037",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "people",
+        "sport"
+      ],
+      "newWords": [
+        "mängija",
+        "periood",
+        "pank",
+        "tänane",
+        "peamine",
+        "hulgas"
+      ],
+      "borrowed": [
+        "male"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "võitma",
+        "mäng",
+        "sajand",
+        "tuttav",
+        "võistlus"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Paul Keres, the chess player (1916-1975): childhood and first tournaments, his best results, how near he came to the world title, why Estonians remember him, his portrait on the five-kroon banknote. Facts only; the war and occupation years in neutral words and only as the sources tell them. Two to four sources read before writing and listed in sources."
     }
   ]
 }
