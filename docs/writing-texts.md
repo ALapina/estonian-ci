@@ -6,14 +6,14 @@ You write one text from one entry of `content/plan.json`. The text must be reada
 
 - The plan entry: `id`, `aste`, `format`, `topics`, `series`, `newWords`, `borrowed`, `colloquial`, `repeat`, `characters`, `idea`. The file is `content/texts/<id>.json`, shaped as `TextEntry` in `src/lib/types.ts`.
 - A series episode: read `series/<id>.md` first, and the episodes before yours in `content/texts/`.
-- An explainer: read two to four reliable sources before writing (Estonian Wikipedia, ERR, EKI, museum sites, Visit Estonia). Every factual statement must be supported by one of them.
+- An explainer: read two to four reliable sources before writing (Estonian Wikipedia, ERR, EKI, museum sites, Visit Estonia). Every factual statement must be supported by one of them. That covers the small words too: *tihti*, *vähemalt*, *kõik* or a clock time needs a source as much as a date does.
 - `content/characters.json`: recurring characters and their voices.
 
 ## Known words
 
 A text of Aste k counts as known: every etLex A1 lemma; the lemmas of Aste 1 to k-1 (`content/vocab/aste.json`); the new words of earlier texts (lower id, Aste up to k), including the planned words of earlier entries in `content/plan.json`; borrowed and colloquial words introduced by any earlier text; and the names of characters. Compounds of known words count as known (`laua` + `lamp`). `pnpm words --find <lemma>` shows the level and Aste of any word; `pnpm check <id>` lists every unknown word with its Aste, so run it early and often.
 
-Vabamorf sometimes picks the wrong reading, and the check then reports a known word as unknown. Rephrase rather than gloss. Seen so far: *üle jää* read as the verb *jääma*; *arvutist* read as *arvutis*; the partitive *jõule* read as *jõud* (write *jõulusid*); *tasud* (you pay) read as the noun *tasu*; a sentence-initial *Päkapikke* read as a name; *kõrgel* is its own adverb lemma (B1), not a form of *kõrge*; *Helgil*/*Helgile* read as the noun *helk*; the name *Miisu* read as the noun *miisu*; *Tere hommikust* gives *hommikune*; *telefonist* read as "telephonist"; the imperatives *Proovi* and *Lisa* read as the nouns *proov* and *lisa*; a sentence-initial *Kapi* read as a name; *hiljaks* and *pooleks* are lemmas outside etLex. *Lael* (on the ceiling) read as *laad*; a capitalised common noun or adjective at the start of a sentence or line (*Kook…*, *Maitsev?*, *Vene keeles*) may be read as a name. *pitsat* (partitive of *pitsa*) reads as *pitsat* "seal"; *kaarte* (partitive plural of *kaart*) reads as *kaar*; *maas* reads as its own B1 lemma; *lühem* is not linked to *lühike*; *kohta* reads as the postposition. Comparatives and superlatives count as their positive (*soojem* is known when *soe* is), and *näiteks* is its own lemma.
+Vabamorf sometimes picks the wrong reading, and the check then reports a known word as unknown. Rephrase rather than gloss. Seen so far: *üle jää* read as the verb *jääma*; *arvutist* read as *arvutis*; the partitive *jõule* read as *jõud* (write *jõulusid*); *tasud* (you pay) read as the noun *tasu*; a sentence-initial *Päkapikke* read as a name; *kõrgel* is its own adverb lemma (B1), not a form of *kõrge*; *Helgil*/*Helgile* read as the noun *helk*; the name *Miisu* read as the noun *miisu*; *Tere hommikust* gives *hommikune*; *telefonist* read as "telephonist"; the imperatives *Proovi* and *Lisa* read as the nouns *proov* and *lisa*; a sentence-initial *Kapi* read as a name; *hiljaks* and *pooleks* are lemmas outside etLex. *Lael* (on the ceiling) read as *laad*; a capitalised common noun or adjective at the start of a sentence or line (*Kook…*, *Maitsev?*, *Vene keeles*) may be read as a name. *pitsat* (partitive of *pitsa*) reads as *pitsat* "seal"; *kaarte* (partitive plural of *kaart*) reads as *kaar*; *maas* reads as its own B1 lemma; *lühem* is not linked to *lühike*; *kohta* reads as the postposition. Comparatives and superlatives count as their positive (*soojem* is known when *soe* is), and *näiteks* is its own lemma. *öösel* is its own lemma (Aste 3) and *vana-aasta* is unknown (write *aasta viimane õhtu*); the forms *toon* and *too* of *tooma* and *kõigest* are not linked to their verbs and pronoun.
 
 ## The story
 
@@ -22,7 +22,7 @@ Vabamorf sometimes picks the wrong reading, and the check then reports a known w
 - Words to repeat. Every lemma in `repeat` appears at least once.
 - Unplanned unknown words: at most 2% of the story's tokens (3 in a 150-word text). Proper names and numbers do not count. Each one gets a glossary line with kind `extra`. Prefer a known word whenever one exists.
 - Colloquial words only from `content/vocab/konekeel.json`, at most 3 new ones per text, glossed with kind `colloquial`. An interjection that is not on the list is not allowed: add it to the list first (with Russian and English) or drop it.
-- Estonian quality. Write natural Estonian, not a translation: no calques from English or Russian. Short sentences at low Aste. Use Estonian quotes „…“.
+- Estonian quality. Write natural Estonian, not a translation: no calques from English or Russian. Short sentences at low Aste. Use Estonian quotes „…“. Watch for a form with two meanings that both fit the scene: *küsib teed* in a café is "asks for tea", not "asks the way" (write *küsib, kus hotell on*). *Sinnapoole* is one word.
 - Segments. One segment is one sentence of narration (speaker `narrator`) or one line of a character (speaker = the character id). In a story, a spoken line is its own segment and the attribution is a narrator segment: `„Tere!“` (liis) + `ütleb Liis.` (narrator). In a dialogue there is no narrator: every paragraph is one speaker's turn, and the page shows the speaker's name before it. `para` numbers paragraphs from 0; a new speaker starts a new paragraph.
 - Voices. Recurring characters keep their voices from `content/characters.json`. A side character goes in `cast` with a name and a voice that no other speaker of the text uses. Voices: men albert, indrek, meelis, tambet (peeter is the narrator, kalev is Tanel); women kylli, mari (liivika is Liis, vesta is Vika).
 - A series stays consistent with `series/<id>.md` and earlier episodes.
@@ -46,7 +46,7 @@ Questions paraphrase the text rather than quote it: the answer must not be finda
 
 ## Allikad
 
-`sources`: required for explainers; optional for stories with real details (the Colosseum, a custom). Each entry has the `title` as the source titles itself, the `url` (https) and the `site` ("Vikipeedia", "ERR"). Only sources you actually read and that support the text.
+`sources`: required for explainers; optional for stories with real details (the Colosseum, a custom). Each entry has the `title` as the source titles itself, the `url` (https) and the `site` ("Vikipeedia", "ERR"). Only sources you actually read and that support the text. A text without sources still has `"sources": []`: the check passes without the field, but the build fails.
 
 ## Other fields
 

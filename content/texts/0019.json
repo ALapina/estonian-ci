@@ -1,0 +1,1559 @@
+{
+  "id": "0019",
+  "title": "Head uut aastat!",
+  "format": "explainer",
+  "aste": 1,
+  "topics": [
+    "traditions"
+  ],
+  "published": "2026-12-22",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "31. detsember on aasta viimane päev.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "31.",
+          "l": "31.",
+          "p": "O"
+        },
+        {
+          "f": "detsember",
+          "l": "detsember",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "viimane",
+          "l": "viimane",
+          "p": "A"
+        },
+        {
+          "f": "päev",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Õhtul on pered ja sõbrad koos, söövad hästi ja peavad pidu.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "pered",
+          "l": "pere",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "sõbrad",
+          "l": "sõber",
+          "p": "S"
+        },
+        {
+          "f": "koos",
+          "l": "koos",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "söövad",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": "hästi",
+          "l": "hästi",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "peavad",
+          "l": "pidama",
+          "p": "V"
+        },
+        {
+          "f": "pidu",
+          "l": "pidu",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõik jagavad häid soove.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "jagavad",
+          "l": "jagama",
+          "p": "V"
+        },
+        {
+          "f": "häid",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "soove",
+          "l": "soov",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Enne uut aastat räägib televiisoris Eesti president.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Enne",
+          "l": "enne",
+          "p": "K"
+        },
+        {
+          "f": "uut",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "aastat",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "räägib",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "televiisoris",
+          "l": "televiisor",
+          "p": "S"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "president",
+          "l": "president",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "President soovib kõigile head uut aastat.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "President",
+          "l": "president",
+          "p": "S"
+        },
+        {
+          "f": "soovib",
+          "l": "soovima",
+          "p": "V"
+        },
+        {
+          "f": "kõigile",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "head",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "uut",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "aastat",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis algab uus aasta.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "algab",
+          "l": "algama",
+          "p": "V"
+        },
+        {
+          "f": "uus",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Mõnes linnas, näiteks Narvas, on ilutulestik: taevas on tulesid täis.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Mõnes",
+          "l": "mõni",
+          "p": "P"
+        },
+        {
+          "f": "linnas",
+          "l": "linn",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "näiteks",
+          "l": "näiteks",
+          "p": "D",
+          "alt": [
+            "näide"
+          ]
+        },
+        {
+          "f": "Narvas",
+          "l": "Narva",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ilutulestik",
+          "l": "ilutulestik",
+          "p": "S",
+          "parts": [
+            "ilu",
+            "tulestik"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "taevas",
+          "l": "taevas",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tulesid",
+          "l": "tuli",
+          "p": "S"
+        },
+        {
+          "f": "täis",
+          "l": "täis",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tallinn, Tartu ja Pärnu ilutulestikku enam ei tee.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Tallinn",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tartu",
+          "l": "Tartu",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Pärnu",
+          "l": "Pärnu",
+          "p": "H"
+        },
+        {
+          "f": "ilutulestikku",
+          "l": "ilutulestik",
+          "p": "S",
+          "parts": [
+            "ilu",
+            "tulestik"
+          ]
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tee",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ilutulestiku hääl on väga tugev ja see on inimestele ja loomadele halb.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Ilutulestiku",
+          "l": "ilutulestik",
+          "p": "S",
+          "parts": [
+            "ilu",
+            "tulestik"
+          ]
+        },
+        {
+          "f": "hääl",
+          "l": "hääl",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "tugev",
+          "l": "tugev",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "inimestele",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "loomadele",
+          "l": "loom",
+          "p": "S"
+        },
+        {
+          "f": "halb",
+          "l": "halb",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tallinnas on siis kontsert.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Tallinnas",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "kontsert",
+          "l": "kontsert",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aasta viimasel õhtul tahavad paljud teada, mis juhtub tulevikus.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "viimasel",
+          "l": "viimane",
+          "p": "A"
+        },
+        {
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "tahavad",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "paljud",
+          "l": "palju",
+          "p": "P"
+        },
+        {
+          "f": "teada",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "juhtub",
+          "l": "juhtuma",
+          "p": "V"
+        },
+        {
+          "f": "tulevikus",
+          "l": "tulevik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis aitab neid õnnevalamine.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "aitab",
+          "l": "aitama",
+          "p": "V"
+        },
+        {
+          "f": "neid",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "õnnevalamine",
+          "l": "õnnevalamine",
+          "p": "S",
+          "parts": [
+            "õnn",
+            "valamine"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Inimesed hoiavad tina tulel ja panevad siis külma vette.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "hoiavad",
+          "l": "hoidma",
+          "p": "V"
+        },
+        {
+          "f": "tina",
+          "l": "tina",
+          "p": "S"
+        },
+        {
+          "f": "tulel",
+          "l": "tuli",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "panevad",
+          "l": "panema",
+          "p": "V"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "külma",
+          "l": "külm",
+          "p": "A"
+        },
+        {
+          "f": "vette",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vees saab sellest mingi pilt.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Vees",
+          "l": "Vees",
+          "p": "H"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "sellest",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "mingi",
+          "l": "mingi",
+          "p": "P"
+        },
+        {
+          "f": "pilt",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kes näeb laeva, see läheb uuel aastal merele.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "näeb",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "laeva",
+          "l": "laev",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "uuel",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "merele",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kes näeb raha, see saab tulevikus palju raha.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "näeb",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "raha",
+          "l": "raha",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "tulevikus",
+          "l": "tulevik",
+          "p": "S"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "raha",
+          "l": "raha",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Varem oli vähemalt osa poe tinast tervisele halb.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Varem",
+          "l": "varem",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vähemalt",
+          "l": "vähemalt",
+          "p": "D"
+        },
+        {
+          "f": "osa",
+          "l": "osa",
+          "p": "S"
+        },
+        {
+          "f": "poe",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "tinast",
+          "l": "tina",
+          "p": "S"
+        },
+        {
+          "f": "tervisele",
+          "l": "tervis",
+          "p": "S"
+        },
+        {
+          "f": "halb",
+          "l": "halb",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Alates 2018. aastast ei tohi poed seda enam müüa.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Alates",
+          "l": "alates",
+          "p": "K"
+        },
+        {
+          "f": "2018.",
+          "l": "2018.",
+          "p": "O"
+        },
+        {
+          "f": "aastast",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tohi",
+          "l": "tohtima",
+          "p": "V"
+        },
+        {
+          "f": "poed",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "müüa",
+          "l": "müüma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd võtavad paljud vaha.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "võtavad",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "paljud",
+          "l": "palju",
+          "p": "P"
+        },
+        {
+          "f": "vaha",
+          "l": "vaha",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vanad lood räägivad samuti tulevikust.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Vanad",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "lood",
+          "l": "lugu",
+          "p": "S",
+          "alt": [
+            "lood",
+            "loog"
+          ]
+        },
+        {
+          "f": "räägivad",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "samuti",
+          "l": "samuti",
+          "p": "D"
+        },
+        {
+          "f": "tulevikust",
+          "l": "tulevik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kui toit on terve öö laual, siis on peres ka uuel aastal süüa.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "toit",
+          "l": "toit",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "terve",
+          "l": "terve",
+          "p": "A"
+        },
+        {
+          "f": "öö",
+          "l": "öö",
+          "p": "S"
+        },
+        {
+          "f": "laual",
+          "l": "laud",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "J"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "peres",
+          "l": "pere",
+          "p": "S"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "uuel",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "süüa",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Mõnes loos sööb peremees sel ööl seitse korda!",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Mõnes",
+          "l": "mõni",
+          "p": "P"
+        },
+        {
+          "f": "loos",
+          "l": "lugu",
+          "p": "S",
+          "alt": [
+            "lood",
+            "loog"
+          ]
+        },
+        {
+          "f": "sööb",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": "peremees",
+          "l": "peremees",
+          "p": "S",
+          "parts": [
+            "pere",
+            "mees"
+          ]
+        },
+        {
+          "f": "sel",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ööl",
+          "l": "öö",
+          "p": "S"
+        },
+        {
+          "f": "seitse",
+          "l": "seitse",
+          "p": "N"
+        },
+        {
+          "f": "korda",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ja kes sel ööl magab, see tahab terve aasta magada.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "sel",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ööl",
+          "l": "öö",
+          "p": "S"
+        },
+        {
+          "f": "magab",
+          "l": "magama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "tahab",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "terve",
+          "l": "terve",
+          "p": "A"
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "magada",
+          "l": "magama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "1. jaanuar on vaba päev.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "1.",
+          "l": "1.",
+          "p": "O"
+        },
+        {
+          "f": "jaanuar",
+          "l": "jaanuar",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaba",
+          "l": "vaba",
+          "p": "A"
+        },
+        {
+          "f": "päev",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Alates sellest päevast on paljudel inimestel uus eesmärk.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Alates",
+          "l": "alates",
+          "p": "K"
+        },
+        {
+          "f": "sellest",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "päevast",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "paljudel",
+          "l": "palju",
+          "p": "P"
+        },
+        {
+          "f": "inimestel",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "uus",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "eesmärk",
+          "l": "eesmärk",
+          "p": "S",
+          "parts": [
+            "ees",
+            "märk"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Paljude eestlaste eesmärk on rohkem liikuda.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Paljude",
+          "l": "palju",
+          "p": "P"
+        },
+        {
+          "f": "eestlaste",
+          "l": "eestlane",
+          "p": "S"
+        },
+        {
+          "f": "eesmärk",
+          "l": "eesmärk",
+          "p": "S",
+          "parts": [
+            "ees",
+            "märk"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "rohkem",
+          "l": "rohkem",
+          "p": "D"
+        },
+        {
+          "f": "liikuda",
+          "l": "liikuma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Mõned tahavad paremini süüa, teised rohkem perega koos olla.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Mõned",
+          "l": "mõni",
+          "p": "P"
+        },
+        {
+          "f": "tahavad",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "paremini",
+          "l": "paremini",
+          "p": "D"
+        },
+        {
+          "f": "süüa",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "teised",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "rohkem",
+          "l": "rohkem",
+          "p": "D"
+        },
+        {
+          "f": "perega",
+          "l": "pere",
+          "p": "S"
+        },
+        {
+          "f": "koos",
+          "l": "koos",
+          "p": "D"
+        },
+        {
+          "f": "olla",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "president",
+      "lemma": "president",
+      "ru": "президент",
+      "en": "president",
+      "kind": "new"
+    },
+    {
+      "form": "ilutulestik",
+      "lemma": "ilutulestik",
+      "ru": "фейерверк, салют",
+      "en": "fireworks",
+      "kind": "borrowed"
+    },
+    {
+      "form": "tulevikus",
+      "lemma": "tulevik",
+      "ru": "будущее",
+      "en": "future",
+      "kind": "new"
+    },
+    {
+      "form": "õnnevalamine",
+      "lemma": "õnnevalamine",
+      "ru": "гадание на олове",
+      "en": "fortune telling with molten tin",
+      "kind": "extra"
+    },
+    {
+      "form": "tina",
+      "lemma": "tina",
+      "ru": "олово",
+      "en": "tin",
+      "kind": "extra"
+    },
+    {
+      "form": "Alates",
+      "lemma": "alates",
+      "ru": "начиная с",
+      "en": "since, starting from",
+      "kind": "new"
+    },
+    {
+      "form": "vaha",
+      "lemma": "vaha",
+      "ru": "воск",
+      "en": "wax",
+      "kind": "extra"
+    },
+    {
+      "form": "eesmärk",
+      "lemma": "eesmärk",
+      "ru": "цель",
+      "en": "goal",
+      "kind": "new"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Miks Tallinna linn ilutulestikku ei tee?",
+      "options": [
+        "See on loomadele ja inimestele halb.",
+        "See on liiga kallis.",
+        "Tallinnas ei ole head kohta."
+      ],
+      "answer": 0,
+      "explanation": "Ilutulestikul on väga tugev hääl. See ei ole inimestele ja loomadele hea."
+    },
+    {
+      "type": "choice",
+      "text": "Aasta viimasel õhtul näeb mees vees tinast laeva. Mida see tähendab?",
+      "options": [
+        "Ta sõidab merele.",
+        "Ta saab palju raha.",
+        "Ta ostab uue maja."
+      ],
+      "answer": 0,
+      "explanation": "Laev räägib merest. Palju raha saab see, kes näeb vees raha."
+    },
+    {
+      "type": "truefalse",
+      "text": "Vanade lugude järgi on aasta viimasel ööl hea magada.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Vanad lood ütlevad: kes sel ööl magab, see tahab ka uuel aastal kogu aeg magada."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vana- ja uusaasta (31. XII–1. I)",
+      "url": "https://www.folklore.ee/erk/exhibits/show/uusaasta",
+      "site": "Eesti rahvakalender"
+    },
+    {
+      "title": "Näärid - 1. jaanuar",
+      "url": "https://rahvakalender.ee/naarid/",
+      "site": "Eesti rahvakalender"
+    },
+    {
+      "title": "Suurematest linnadest korraldab aastavahetuse ilutulestiku vaid Narva",
+      "url": "https://www.err.ee/1609560259/suurematest-linnadest-korraldab-aastavahetuse-ilutulestiku-vaid-narva",
+      "site": "ERR"
+    },
+    {
+      "title": "Mürgise pliiga õnnerauda ei tohi enam kevadest poodides müüa",
+      "url": "https://www.err.ee/646814/murgise-pliiga-onnerauda-ei-tohi-enam-kevadest-poodides-muua",
+      "site": "ERR"
+    },
+    {
+      "title": "Be more positive and live in the moment: Estonians' New Year's resolutions",
+      "url": "https://news.err.ee/1609207919/be-more-positive-and-live-in-the-moment-estonians-new-year-s-resolutions",
+      "site": "ERR News"
+    },
+    {
+      "title": "Uusaasta 2026",
+      "url": "https://riigipuhad.eu/?aasta=2026&leht=uusaasta",
+      "site": "Riigipühad"
+    }
+  ],
+  "audio": {
+    "story": "audio/0019/story.mp3",
+    "timings": "audio/0019/timings.json",
+    "version": "c28b763058"
+  }
+}

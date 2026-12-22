@@ -1,4 +1,28 @@
 {
+  "abil": {
+    "ru": "с помощью",
+    "en": "with the help of",
+    "kind": "new",
+    "introducedIn": "0017"
+  },
+  "alates": {
+    "ru": "начиная с",
+    "en": "since, starting from",
+    "kind": "new",
+    "introducedIn": "0019"
+  },
+  "avama": {
+    "ru": "открывать",
+    "en": "to open",
+    "kind": "new",
+    "introducedIn": "0017"
+  },
+  "eesmärk": {
+    "ru": "цель",
+    "en": "goal",
+    "kind": "new",
+    "introducedIn": "0019"
+  },
   "ehk": {
     "ru": "может быть",
     "en": "perhaps, maybe",
@@ -16,6 +40,12 @@
     "en": "especially",
     "kind": "new",
     "introducedIn": "0006"
+  },
+  "ettevõte": {
+    "ru": "предприятие, компания",
+    "en": "company",
+    "kind": "new",
+    "introducedIn": "0018"
   },
   "gladiaator": {
     "ru": "гладиатор",
@@ -58,6 +88,12 @@
     "en": "anyway, after all",
     "kind": "new",
     "introducedIn": "0015"
+  },
+  "ilutulestik": {
+    "ru": "фейерверк, салют",
+    "en": "fireworks",
+    "kind": "borrowed",
+    "introducedIn": "0019"
   },
   "jagama": {
     "ru": "делить",
@@ -203,6 +239,12 @@
     "kind": "extra",
     "introducedIn": "0009"
   },
+  "koosolek": {
+    "ru": "собрание, совещание",
+    "en": "meeting",
+    "kind": "extra",
+    "introducedIn": "0018"
+  },
   "kraad": {
     "ru": "градус",
     "en": "degree",
@@ -251,6 +293,12 @@
     "kind": "colloquial",
     "introducedIn": "0008"
   },
+  "lahendus": {
+    "ru": "решение",
+    "en": "solution",
+    "kind": "new",
+    "introducedIn": "0017"
+  },
   "legend": {
     "ru": "легенда",
     "en": "legend",
@@ -298,6 +346,12 @@
     "en": "tasty, delicious",
     "kind": "borrowed",
     "introducedIn": "0009"
+  },
+  "meeskond": {
+    "ru": "команда",
+    "en": "team",
+    "kind": "new",
+    "introducedIn": "0018"
   },
   "menüü": {
     "ru": "меню",
@@ -431,17 +485,35 @@
     "kind": "extra",
     "introducedIn": "0009"
   },
+  "poole": {
+    "ru": "в сторону, к",
+    "en": "towards",
+    "kind": "new",
+    "introducedIn": "0017"
+  },
   "praam": {
     "ru": "паром",
     "en": "ferry",
     "kind": "borrowed",
     "introducedIn": "0007"
   },
+  "president": {
+    "ru": "президент",
+    "en": "president",
+    "kind": "new",
+    "introducedIn": "0019"
+  },
   "probleem": {
     "ru": "проблема",
     "en": "problem",
     "kind": "new",
     "introducedIn": "0013"
+  },
+  "projekt": {
+    "ru": "проект",
+    "en": "project",
+    "kind": "new",
+    "introducedIn": "0018"
   },
   "proovima": {
     "ru": "пробовать",
@@ -472,6 +544,12 @@
     "en": "quite, pretty",
     "kind": "new",
     "introducedIn": "0008"
+  },
+  "püüdma": {
+    "ru": "пытаться, стараться",
+    "en": "to try",
+    "kind": "new",
+    "introducedIn": "0017"
   },
   "riik": {
     "ru": "государство, страна",
@@ -515,6 +593,12 @@
     "kind": "new",
     "introducedIn": "0002"
   },
+  "super": {
+    "ru": "супер, отлично",
+    "en": "super, great",
+    "kind": "colloquial",
+    "introducedIn": "0018"
+  },
   "suss": {
     "ru": "тапочек",
     "en": "slipper",
@@ -539,11 +623,29 @@
     "kind": "new",
     "introducedIn": "0008"
   },
+  "tegelema": {
+    "ru": "заниматься",
+    "en": "to do, to work on",
+    "kind": "new",
+    "introducedIn": "0018"
+  },
+  "tina": {
+    "ru": "олово",
+    "en": "tin",
+    "kind": "extra",
+    "introducedIn": "0019"
+  },
   "tsau": {
     "ru": "привет; пока",
     "en": "hi; bye",
     "kind": "colloquial",
     "introducedIn": "0008"
+  },
+  "tulevik": {
+    "ru": "будущее",
+    "en": "future",
+    "kind": "new",
+    "introducedIn": "0019"
   },
   "tunne": {
     "ru": "чувство, ощущение",
@@ -581,6 +683,18 @@
     "kind": "new",
     "introducedIn": "0015"
   },
+  "töötaja": {
+    "ru": "работник, сотрудник",
+    "en": "employee, worker",
+    "kind": "new",
+    "introducedIn": "0018"
+  },
+  "tühi": {
+    "ru": "пустой; разряженный",
+    "en": "empty; out of battery",
+    "kind": "extra",
+    "introducedIn": "0017"
+  },
   "umbes": {
     "ru": "примерно, около",
     "en": "about, around",
@@ -598,6 +712,12 @@
     "en": "enemy",
     "kind": "extra",
     "introducedIn": "0012"
+  },
+  "vaha": {
+    "ru": "воск",
+    "en": "wax",
+    "kind": "extra",
+    "introducedIn": "0019"
   },
   "vahel": {
     "ru": "иногда",
@@ -683,11 +803,29 @@
     "kind": "new",
     "introducedIn": "0009"
   },
+  "väljak": {
+    "ru": "площадь",
+    "en": "square",
+    "kind": "extra",
+    "introducedIn": "0017"
+  },
   "õnn": {
     "ru": "удача; счастье",
     "en": "luck; happiness",
     "kind": "new",
     "introducedIn": "0004"
+  },
+  "õnnevalamine": {
+    "ru": "гадание на олове",
+    "en": "fortune telling with molten tin",
+    "kind": "extra",
+    "introducedIn": "0019"
+  },
+  "äge": {
+    "ru": "круто, классно",
+    "en": "awesome, cool",
+    "kind": "colloquial",
+    "introducedIn": "0018"
   },
   "äkki": {
     "ru": "может, а может",

@@ -1,0 +1,138 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 76.455,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 1.759
+      },
+      {
+        "segment": 1,
+        "start": 2.059,
+        "end": 4.846
+      },
+      {
+        "segment": 2,
+        "start": 5.146,
+        "end": 7.166
+      },
+      {
+        "segment": 3,
+        "start": 7.466,
+        "end": 9.428
+      },
+      {
+        "segment": 4,
+        "start": 9.728,
+        "end": 10.773
+      },
+      {
+        "segment": 5,
+        "start": 11.473,
+        "end": 14.281
+      },
+      {
+        "segment": 6,
+        "start": 14.981,
+        "end": 17.709
+      },
+      {
+        "segment": 7,
+        "start": 18.009,
+        "end": 19.286
+      },
+      {
+        "segment": 8,
+        "start": 19.586,
+        "end": 22.361
+      },
+      {
+        "segment": 9,
+        "start": 22.661,
+        "end": 25.923
+      },
+      {
+        "segment": 10,
+        "start": 26.623,
+        "end": 29.396
+      },
+      {
+        "segment": 11,
+        "start": 30.096,
+        "end": 32.824
+      },
+      {
+        "segment": 12,
+        "start": 33.524,
+        "end": 35.51
+      },
+      {
+        "segment": 13,
+        "start": 36.21,
+        "end": 38.613
+      },
+      {
+        "segment": 14,
+        "start": 39.313,
+        "end": 40.137
+      },
+      {
+        "segment": 15,
+        "start": 40.837,
+        "end": 42.44
+      },
+      {
+        "segment": 16,
+        "start": 42.74,
+        "end": 44.516
+      },
+      {
+        "segment": 17,
+        "start": 45.216,
+        "end": 51.168
+      },
+      {
+        "segment": 18,
+        "start": 51.868,
+        "end": 54.016
+      },
+      {
+        "segment": 19,
+        "start": 54.716,
+        "end": 57.721
+      },
+      {
+        "segment": 20,
+        "start": 58.421,
+        "end": 59.64
+      },
+      {
+        "segment": 21,
+        "start": 59.94,
+        "end": 61.554
+      },
+      {
+        "segment": 22,
+        "start": 61.854,
+        "end": 64.884
+      },
+      {
+        "segment": 23,
+        "start": 65.184,
+        "end": 68.876
+      },
+      {
+        "segment": 24,
+        "start": 69.576,
+        "end": 72.314
+      },
+      {
+        "segment": 25,
+        "start": 73.014,
+        "end": 76.205
+      }
+    ]
+  }
+}
