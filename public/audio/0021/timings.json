@@ -1,0 +1,98 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 72.4,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 2.384
+      },
+      {
+        "segment": 1,
+        "start": 3.084,
+        "end": 7.62
+      },
+      {
+        "segment": 2,
+        "start": 8.32,
+        "end": 12.682
+      },
+      {
+        "segment": 3,
+        "start": 13.382,
+        "end": 18.15
+      },
+      {
+        "segment": 4,
+        "start": 18.85,
+        "end": 23.188
+      },
+      {
+        "segment": 5,
+        "start": 23.888,
+        "end": 24.956
+      },
+      {
+        "segment": 6,
+        "start": 25.656,
+        "end": 29.43
+      },
+      {
+        "segment": 7,
+        "start": 30.13,
+        "end": 33.646
+      },
+      {
+        "segment": 8,
+        "start": 34.346,
+        "end": 37.513
+      },
+      {
+        "segment": 9,
+        "start": 38.213,
+        "end": 39.781
+      },
+      {
+        "segment": 10,
+        "start": 40.481,
+        "end": 43.604
+      },
+      {
+        "segment": 11,
+        "start": 44.304,
+        "end": 49.095
+      },
+      {
+        "segment": 12,
+        "start": 49.795,
+        "end": 53.949
+      },
+      {
+        "segment": 13,
+        "start": 54.649,
+        "end": 57.492
+      },
+      {
+        "segment": 14,
+        "start": 58.192,
+        "end": 61.673
+      },
+      {
+        "segment": 15,
+        "start": 62.373,
+        "end": 65.007
+      },
+      {
+        "segment": 16,
+        "start": 65.707,
+        "end": 68.631
+      },
+      {
+        "segment": 17,
+        "start": 69.331,
+        "end": 72.15
+      }
+    ]
+  }
+}

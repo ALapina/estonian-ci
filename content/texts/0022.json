@@ -1,0 +1,1537 @@
+{
+  "id": "0022",
+  "title": "Leil ja viht",
+  "format": "explainer",
+  "aste": 1,
+  "topics": [
+    "sauna",
+    "traditions"
+  ],
+  "published": "2026-12-23",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Saun on väike maja või tuba.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Saun",
+          "l": "saun",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "maja",
+          "l": "maja",
+          "p": "S"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "tuba",
+          "l": "tuba",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal on väga soe ja inimesed pesevad ennast.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "soe",
+          "l": "soe",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "pesevad",
+          "l": "pesema",
+          "p": "V"
+        },
+        {
+          "f": "ennast",
+          "l": "ise",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kunagi oli see kodu kõige puhtam koht ja seal sündisid lapsed.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Kunagi",
+          "l": "kunagi",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kodu",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "puhtam",
+          "l": "puhtam",
+          "p": "C",
+          "alt": [
+            "puhas"
+          ]
+        },
+        {
+          "f": "koht",
+          "l": "koht",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "sündisid",
+          "l": "sündima",
+          "p": "V"
+        },
+        {
+          "f": "lapsed",
+          "l": "laps",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal otsisid abi ka haiged inimesed.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "otsisid",
+          "l": "otsima",
+          "p": "V"
+        },
+        {
+          "f": "abi",
+          "l": "abi",
+          "p": "S"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "haiged",
+          "l": "haige",
+          "p": "A"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd on selline tuba ka paljudes korterites.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "selline",
+          "l": "selline",
+          "p": "P"
+        },
+        {
+          "f": "tuba",
+          "l": "tuba",
+          "p": "S"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "paljudes",
+          "l": "palju",
+          "p": "P"
+        },
+        {
+          "f": "korterites",
+          "l": "korter",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Toas on palju kive ja need on väga soojad.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Toas",
+          "l": "tuba",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "kive",
+          "l": "kivi",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "soojad",
+          "l": "soe",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Inimesed viskavad kividele vett ja siis tõuseb õhku leil.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "viskavad",
+          "l": "viskama",
+          "p": "V"
+        },
+        {
+          "f": "kividele",
+          "l": "kivi",
+          "p": "S"
+        },
+        {
+          "f": "vett",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "tõuseb",
+          "l": "tõusma",
+          "p": "V"
+        },
+        {
+          "f": "õhku",
+          "l": "õhk",
+          "p": "S"
+        },
+        {
+          "f": "leil",
+          "l": "leil",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Varsti on kogu tuba leili täis.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Varsti",
+          "l": "varsti",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kogu",
+          "l": "kogu",
+          "p": "A"
+        },
+        {
+          "f": "tuba",
+          "l": "tuba",
+          "p": "S"
+        },
+        {
+          "f": "leili",
+          "l": "leil",
+          "p": "S"
+        },
+        {
+          "f": "täis",
+          "l": "täis",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Igal tegevusel on oma aeg.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Igal",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "tegevusel",
+          "l": "tegevus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "aeg",
+          "l": "aeg",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Enne viskavad inimesed kehale vett.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Enne",
+          "l": "enne",
+          "p": "D"
+        },
+        {
+          "f": "viskavad",
+          "l": "viskama",
+          "p": "V"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "kehale",
+          "l": "keha",
+          "p": "S"
+        },
+        {
+          "f": "vett",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis istuvad nad kolm või neli minutit ja ootavad leili.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "istuvad",
+          "l": "istuma",
+          "p": "V"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "kolm",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "neli",
+          "l": "neli",
+          "p": "N"
+        },
+        {
+          "f": "minutit",
+          "l": "minut",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ootavad",
+          "l": "ootama",
+          "p": "V"
+        },
+        {
+          "f": "leili",
+          "l": "leil",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Järgmise tegevuse jaoks on vaja vihta.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Järgmise",
+          "l": "järgmine",
+          "p": "A"
+        },
+        {
+          "f": "tegevuse",
+          "l": "tegevus",
+          "p": "S"
+        },
+        {
+          "f": "jaoks",
+          "l": "jaoks",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": "vihta",
+          "l": "viht",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Viht on nagu väike roheline puu: sellel on palju lehti.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Viht",
+          "l": "viht",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "roheline",
+          "l": "roheline",
+          "p": "A"
+        },
+        {
+          "f": "puu",
+          "l": "puu",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sellel",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "lehti",
+          "l": "leht",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõige parema viha saab teha suvel.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "parema",
+          "l": "parem",
+          "p": "C",
+          "alt": [
+            "hea"
+          ]
+        },
+        {
+          "f": "viha",
+          "l": "viha",
+          "p": "S",
+          "alt": [
+            "viht"
+          ]
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "teha",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "suvel",
+          "l": "suvi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eriti soe on õhk lae all.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Eriti",
+          "l": "eriti",
+          "p": "D"
+        },
+        {
+          "f": "soe",
+          "l": "soe",
+          "p": "A"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õhk",
+          "l": "õhk",
+          "p": "S"
+        },
+        {
+          "f": "lae",
+          "l": "lagi",
+          "p": "S",
+          "alt": [
+            "laad"
+          ]
+        },
+        {
+          "f": "all",
+          "l": "all",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Inimesed tõstavad viha üles ja löövad sellega oma keha.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "tõstavad",
+          "l": "tõstma",
+          "p": "V"
+        },
+        {
+          "f": "viha",
+          "l": "viha",
+          "p": "S",
+          "alt": [
+            "viht"
+          ]
+        },
+        {
+          "f": "üles",
+          "l": "üles",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "löövad",
+          "l": "lööma",
+          "p": "V"
+        },
+        {
+          "f": "sellega",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "keha",
+          "l": "keha",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nii toob viht sooja õhu naha juurde.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "toob",
+          "l": "tooma",
+          "p": "V"
+        },
+        {
+          "f": "viht",
+          "l": "viht",
+          "p": "S"
+        },
+        {
+          "f": "sooja",
+          "l": "soe",
+          "p": "A"
+        },
+        {
+          "f": "õhu",
+          "l": "õhk",
+          "p": "S"
+        },
+        {
+          "f": "naha",
+          "l": "nahk",
+          "p": "S"
+        },
+        {
+          "f": "juurde",
+          "l": "juurde",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See tõstab keha temperatuuri ja teeb naha puhtaks.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "tõstab",
+          "l": "tõstma",
+          "p": "V"
+        },
+        {
+          "f": "keha",
+          "l": "keha",
+          "p": "S"
+        },
+        {
+          "f": "temperatuuri",
+          "l": "temperatuur",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "teeb",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "naha",
+          "l": "nahk",
+          "p": "S"
+        },
+        {
+          "f": "puhtaks",
+          "l": "puhas",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lõpuks on inimestel väga soe ja nad lähevad välja.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Lõpuks",
+          "l": "lõpuks",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "inimestel",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "soe",
+          "l": "soe",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "lähevad",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "välja",
+          "l": "välja",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Mõned joovad seal midagi külma, teised lähevad jõkke, järve või merre.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Mõned",
+          "l": "mõni",
+          "p": "P"
+        },
+        {
+          "f": "joovad",
+          "l": "jooma",
+          "p": "V"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "midagi",
+          "l": "miski",
+          "p": "P"
+        },
+        {
+          "f": "külma",
+          "l": "külm",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "teised",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "lähevad",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "jõkke",
+          "l": "jõgi",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "järve",
+          "l": "järv",
+          "p": "S"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "merre",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Talvel lähevad mõned ka lumme.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "lähevad",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "mõned",
+          "l": "mõni",
+          "p": "P"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "lumme",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eestlased ütlevad: „Laupäev on saunapäev.“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Eestlased",
+          "l": "eestlane",
+          "p": "S"
+        },
+        {
+          "f": "ütlevad",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Laupäev",
+          "l": "laupäev",
+          "p": "S",
+          "parts": [
+            "laug",
+            "päev"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "saunapäev",
+          "l": "saunapäev",
+          "p": "S",
+          "parts": [
+            "saun",
+            "päev"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Leili võtavad nad ka teistel päevadel, näiteks enne jõulusid.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Leili",
+          "l": "leil",
+          "p": "S"
+        },
+        {
+          "f": "võtavad",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "teistel",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "päevadel",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "näiteks",
+          "l": "näiteks",
+          "p": "D"
+        },
+        {
+          "f": "enne",
+          "l": "enne",
+          "p": "K"
+        },
+        {
+          "f": "jõulusid",
+          "l": "jõulud",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vanal Võrumaal on suitsusaunal oma kultuur.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Vanal",
+          "l": "Vanal",
+          "p": "H"
+        },
+        {
+          "f": "Võrumaal",
+          "l": "Võrumaa",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "suitsusaunal",
+          "l": "suitsusaun",
+          "p": "S",
+          "parts": [
+            "suits",
+            "saun"
+          ]
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "kultuur",
+          "l": "kultuur",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Enne on tuba suitsu täis, aga lõpuks on õhk puhas ja inimesed lähevad sisse.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Enne",
+          "l": "enne",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tuba",
+          "l": "tuba",
+          "p": "S"
+        },
+        {
+          "f": "suitsu",
+          "l": "suits",
+          "p": "S"
+        },
+        {
+          "f": "täis",
+          "l": "täis",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "lõpuks",
+          "l": "lõpuks",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õhk",
+          "l": "õhk",
+          "p": "S"
+        },
+        {
+          "f": "puhas",
+          "l": "puhas",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "lähevad",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "sisse",
+          "l": "sisse",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "2014. aastast on see kultuur UNESCO nimekirjas.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "2014.",
+          "l": "2014.",
+          "p": "O"
+        },
+        {
+          "f": "aastast",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kultuur",
+          "l": "kultuur",
+          "p": "S"
+        },
+        {
+          "f": "UNESCO",
+          "l": "Unesco",
+          "p": "H"
+        },
+        {
+          "f": "nimekirjas",
+          "l": "nimekiri",
+          "p": "S",
+          "parts": [
+            "nimi",
+            "kiri"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "Saun",
+      "lemma": "saun",
+      "ru": "сауна, баня",
+      "en": "sauna",
+      "kind": "extra"
+    },
+    {
+      "form": "leil",
+      "lemma": "leil",
+      "ru": "пар в бане",
+      "en": "sauna steam",
+      "kind": "borrowed"
+    },
+    {
+      "form": "tegevusel",
+      "lemma": "tegevus",
+      "ru": "занятие, действие",
+      "en": "activity",
+      "kind": "new"
+    },
+    {
+      "form": "kehale",
+      "lemma": "keha",
+      "ru": "тело",
+      "en": "body",
+      "kind": "new"
+    },
+    {
+      "form": "vihta",
+      "lemma": "viht",
+      "ru": "банный веник",
+      "en": "sauna whisk",
+      "kind": "borrowed"
+    },
+    {
+      "form": "tõstavad",
+      "lemma": "tõstma",
+      "ru": "поднимать",
+      "en": "to raise, to lift",
+      "kind": "new"
+    },
+    {
+      "form": "naha",
+      "lemma": "nahk",
+      "ru": "кожа",
+      "en": "skin",
+      "kind": "new"
+    },
+    {
+      "form": "saunapäev",
+      "lemma": "saunapäev",
+      "ru": "банный день",
+      "en": "sauna day",
+      "kind": "extra"
+    },
+    {
+      "form": "suitsusaun",
+      "lemma": "suitsusaun",
+      "ru": "баня по-чёрному",
+      "en": "smoke sauna",
+      "kind": "extra"
+    },
+    {
+      "form": "suitsu",
+      "lemma": "suits",
+      "ru": "дым",
+      "en": "smoke",
+      "kind": "extra"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Kuidas tekib leil?",
+      "options": [
+        "Vesi läheb väga soojadele kividele.",
+        "Keegi teeb akna lahti.",
+        "Lumi tuleb tuppa."
+      ],
+      "answer": 0,
+      "explanation": "Kivid on väga soojad. Inimesed viskavad neile vett ja siis on toas leil."
+    },
+    {
+      "type": "choice",
+      "text": "Miks on saunas vihta vaja?",
+      "options": [
+        "Siis on inimestel veel soojem.",
+        "Siis läheb tuba külmemaks.",
+        "Siis ei ole vett vaja."
+      ],
+      "answer": 0,
+      "explanation": "Viht toob sooja õhu lae alt naha juurde."
+    },
+    {
+      "type": "truefalse",
+      "text": "Inimesed lähevad suitsusauna siis, kui seal on palju suitsu.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Inimesed ootavad. Nad lähevad sisse siis, kui õhk on puhas."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saun",
+      "url": "https://et.wikipedia.org/wiki/Saun",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Viht",
+      "url": "https://et.wikipedia.org/wiki/Viht",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Suitsusaun",
+      "url": "https://et.wikipedia.org/wiki/Suitsusaun",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Everything you need to know about saunas in Estonia",
+      "url": "https://visitestonia.com/en/what-to-do/everything-you-need-to-know-about-estonian-sauna",
+      "site": "Visit Estonia"
+    },
+    {
+      "title": "Algas Eesti suitsusaunade loendus",
+      "url": "https://www.err.ee/1609644962/algas-eesti-suitsusaunade-loendus",
+      "site": "ERR"
+    }
+  ],
+  "audio": {
+    "story": "audio/0022/story.mp3",
+    "timings": "audio/0022/timings.json",
+    "version": "0182d5787e"
+  }
+}

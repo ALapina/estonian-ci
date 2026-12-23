@@ -5,6 +5,12 @@
     "kind": "new",
     "introducedIn": "0017"
   },
+  "ahaa": {
+    "ru": "ага, понятно",
+    "en": "I see, aha",
+    "kind": "colloquial",
+    "introducedIn": "0021"
+  },
   "alates": {
     "ru": "начиная с",
     "en": "since, starting from",
@@ -52,6 +58,12 @@
     "en": "gladiator",
     "kind": "borrowed",
     "introducedIn": "0010"
+  },
+  "hei": {
+    "ru": "привет",
+    "en": "hi, hey",
+    "kind": "colloquial",
+    "introducedIn": "0021"
   },
   "hiiglane": {
     "ru": "великан",
@@ -191,6 +203,12 @@
     "kind": "new",
     "introducedIn": "0010"
   },
+  "keha": {
+    "ru": "тело",
+    "en": "body",
+    "kind": "new",
+    "introducedIn": "0022"
+  },
   "keskus": {
     "ru": "центр",
     "en": "centre",
@@ -221,11 +239,23 @@
     "kind": "new",
     "introducedIn": "0006"
   },
+  "klubi": {
+    "ru": "клуб",
+    "en": "club",
+    "kind": "new",
+    "introducedIn": "0021"
+  },
   "kohta": {
     "ru": "за, на (каждый)",
     "en": "per",
     "kind": "new",
     "introducedIn": "0015"
+  },
+  "kohtumine": {
+    "ru": "встреча",
+    "en": "meeting",
+    "kind": "new",
+    "introducedIn": "0020"
   },
   "kohver": {
     "ru": "чемодан",
@@ -305,11 +335,23 @@
     "kind": "borrowed",
     "introducedIn": "0012"
   },
+  "leil": {
+    "ru": "пар в бане",
+    "en": "sauna steam",
+    "kind": "borrowed",
+    "introducedIn": "0022"
+  },
   "lennujaam": {
     "ru": "аэропорт",
     "en": "airport",
     "kind": "borrowed",
     "introducedIn": "0004"
+  },
+  "lisama": {
+    "ru": "добавлять",
+    "en": "to add",
+    "kind": "new",
+    "introducedIn": "0020"
   },
   "lootma": {
     "ru": "надеяться",
@@ -407,6 +449,12 @@
     "kind": "new",
     "introducedIn": "0008"
   },
+  "mälestus": {
+    "ru": "воспоминание",
+    "en": "memory",
+    "kind": "borrowed",
+    "introducedIn": "0020"
+  },
   "mäng": {
     "ru": "игра",
     "en": "game",
@@ -418,6 +466,12 @@
     "en": "neighbour",
     "kind": "borrowed",
     "introducedIn": "0014"
+  },
+  "nahk": {
+    "ru": "кожа",
+    "en": "skin",
+    "kind": "new",
+    "introducedIn": "0022"
   },
   "no": {
     "ru": "ну",
@@ -442,6 +496,12 @@
     "en": "oh",
     "kind": "colloquial",
     "introducedIn": "0016"
+  },
+  "osalema": {
+    "ru": "участвовать",
+    "en": "to take part",
+    "kind": "new",
+    "introducedIn": "0021"
   },
   "otsus": {
     "ru": "решение",
@@ -508,6 +568,12 @@
     "en": "problem",
     "kind": "new",
     "introducedIn": "0013"
+  },
+  "programm": {
+    "ru": "программа",
+    "en": "programme",
+    "kind": "new",
+    "introducedIn": "0021"
   },
   "projekt": {
     "ru": "проект",
@@ -581,6 +647,18 @@
     "kind": "new",
     "introducedIn": "0006"
   },
+  "saun": {
+    "ru": "сауна, баня",
+    "en": "sauna",
+    "kind": "extra",
+    "introducedIn": "0022"
+  },
+  "saunapäev": {
+    "ru": "банный день",
+    "en": "sauna day",
+    "kind": "extra",
+    "introducedIn": "0022"
+  },
   "siiski": {
     "ru": "всё же, всё-таки",
     "en": "still, all the same",
@@ -592,6 +670,18 @@
     "en": "to recommend",
     "kind": "new",
     "introducedIn": "0002"
+  },
+  "suits": {
+    "ru": "дым",
+    "en": "smoke",
+    "kind": "extra",
+    "introducedIn": "0022"
+  },
+  "suitsusaun": {
+    "ru": "баня по-чёрному",
+    "en": "smoke sauna",
+    "kind": "extra",
+    "introducedIn": "0022"
   },
   "super": {
     "ru": "супер, отлично",
@@ -617,6 +707,18 @@
     "kind": "new",
     "introducedIn": "0011"
   },
+  "tase": {
+    "ru": "уровень",
+    "en": "level",
+    "kind": "new",
+    "introducedIn": "0021"
+  },
+  "tasu": {
+    "ru": "плата",
+    "en": "fee",
+    "kind": "new",
+    "introducedIn": "0021"
+  },
   "tasuma": {
     "ru": "платить",
     "en": "to pay",
@@ -629,11 +731,29 @@
     "kind": "new",
     "introducedIn": "0018"
   },
+  "tegevus": {
+    "ru": "занятие, действие",
+    "en": "activity",
+    "kind": "new",
+    "introducedIn": "0022"
+  },
   "tina": {
     "ru": "олово",
     "en": "tin",
     "kind": "extra",
     "introducedIn": "0019"
+  },
+  "toss": {
+    "ru": "кроссовки",
+    "en": "trainers, sneakers",
+    "kind": "extra",
+    "introducedIn": "0021"
+  },
+  "trenn": {
+    "ru": "тренировка",
+    "en": "training, workout",
+    "kind": "extra",
+    "introducedIn": "0021"
   },
   "tsau": {
     "ru": "привет; пока",
@@ -665,6 +785,12 @@
     "kind": "new",
     "introducedIn": "0005"
   },
+  "tõstma": {
+    "ru": "поднимать",
+    "en": "to raise, to lift",
+    "kind": "new",
+    "introducedIn": "0022"
+  },
   "tõttu": {
     "ru": "из-за",
     "en": "because of",
@@ -676,6 +802,12 @@
     "en": "full",
     "kind": "new",
     "introducedIn": "0003"
+  },
+  "tänu": {
+    "ru": "благодаря",
+    "en": "thanks to",
+    "kind": "new",
+    "introducedIn": "0020"
   },
   "täpselt": {
     "ru": "точно, именно",
@@ -773,6 +905,12 @@
     "kind": "extra",
     "introducedIn": "0003"
   },
+  "viht": {
+    "ru": "банный веник",
+    "en": "sauna whisk",
+    "kind": "borrowed",
+    "introducedIn": "0022"
+  },
   "võimalus": {
     "ru": "возможность",
     "en": "chance, opportunity",
@@ -808,6 +946,12 @@
     "en": "square",
     "kind": "extra",
     "introducedIn": "0017"
+  },
+  "õigus": {
+    "ru": "право; sul on õigus — ты прав",
+    "en": "right; sul on õigus – you are right",
+    "kind": "new",
+    "introducedIn": "0020"
   },
   "õnn": {
     "ru": "удача; счастье",
