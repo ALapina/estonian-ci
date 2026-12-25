@@ -11,11 +11,23 @@
     "kind": "colloquial",
     "introducedIn": "0021"
   },
+  "ajama": {
+    "ru": "(juttu ajama) болтать, беседовать",
+    "en": "(juttu ajama) to chat",
+    "kind": "new",
+    "introducedIn": "0023"
+  },
   "alates": {
     "ru": "начиная с",
     "en": "since, starting from",
     "kind": "new",
     "introducedIn": "0019"
+  },
+  "andmed": {
+    "ru": "данные",
+    "en": "data, details",
+    "kind": "new",
+    "introducedIn": "0023"
   },
   "avama": {
     "ru": "открывать",
@@ -83,6 +95,12 @@
     "kind": "new",
     "introducedIn": "0012"
   },
+  "hooaeg": {
+    "ru": "сезон",
+    "en": "season",
+    "kind": "new",
+    "introducedIn": "0025"
+  },
   "hoone": {
     "ru": "здание",
     "en": "building",
@@ -112,6 +130,18 @@
     "en": "to split, to share",
     "kind": "new",
     "introducedIn": "0015"
+  },
+  "jalgsi": {
+    "ru": "пешком",
+    "en": "on foot",
+    "kind": "extra",
+    "introducedIn": "0025"
+  },
+  "jama": {
+    "ru": "ерунда; неприятность",
+    "en": "nonsense; trouble",
+    "kind": "colloquial",
+    "introducedIn": "0024"
   },
   "joonistama": {
     "ru": "рисовать",
@@ -172,6 +202,12 @@
     "en": "to disappear, to get lost",
     "kind": "new",
     "introducedIn": "0012"
+  },
+  "kampsun": {
+    "ru": "свитер, кофта",
+    "en": "sweater",
+    "kind": "extra",
+    "introducedIn": "0024"
   },
   "kandma": {
     "ru": "носить (одежду); нести",
@@ -389,6 +425,18 @@
     "kind": "borrowed",
     "introducedIn": "0009"
   },
+  "maraton": {
+    "ru": "марафон",
+    "en": "marathon",
+    "kind": "borrowed",
+    "introducedIn": "0025"
+  },
+  "materjal": {
+    "ru": "материал",
+    "en": "material",
+    "kind": "new",
+    "introducedIn": "0024"
+  },
   "meeskond": {
     "ru": "команда",
     "en": "team",
@@ -485,6 +533,12 @@
     "kind": "colloquial",
     "introducedIn": "0016"
   },
+  "nojah": {
+    "ru": "ну да",
+    "en": "well, yeah",
+    "kind": "colloquial",
+    "introducedIn": "0024"
+  },
   "näiteks": {
     "ru": "например",
     "en": "for example",
@@ -496,6 +550,12 @@
     "en": "oh",
     "kind": "colloquial",
     "introducedIn": "0016"
+  },
+  "olukord": {
+    "ru": "ситуация",
+    "en": "situation",
+    "kind": "new",
+    "introducedIn": "0023"
   },
   "osalema": {
     "ru": "участвовать",
@@ -527,6 +587,12 @@
     "kind": "new",
     "introducedIn": "0016"
   },
+  "piirkond": {
+    "ru": "регион, район",
+    "en": "region",
+    "kind": "new",
+    "introducedIn": "0025"
+  },
   "pilv": {
     "ru": "облако",
     "en": "cloud",
@@ -557,6 +623,12 @@
     "kind": "borrowed",
     "introducedIn": "0007"
   },
+  "praegune": {
+    "ru": "нынешний, текущий",
+    "en": "current, present",
+    "kind": "new",
+    "introducedIn": "0024"
+  },
   "president": {
     "ru": "президент",
     "en": "president",
@@ -586,6 +658,12 @@
     "en": "to try",
     "kind": "new",
     "introducedIn": "0008"
+  },
+  "protsent": {
+    "ru": "процент",
+    "en": "per cent",
+    "kind": "new",
+    "introducedIn": "0024"
   },
   "põhjus": {
     "ru": "причина",
@@ -695,6 +773,18 @@
     "kind": "extra",
     "introducedIn": "0006"
   },
+  "suurus": {
+    "ru": "размер",
+    "en": "size",
+    "kind": "new",
+    "introducedIn": "0024"
+  },
+  "suusahooaeg": {
+    "ru": "лыжный сезон",
+    "en": "ski season",
+    "kind": "extra",
+    "introducedIn": "0025"
+  },
   "suusk": {
     "ru": "лыжа",
     "en": "ski",
@@ -761,6 +851,12 @@
     "kind": "colloquial",
     "introducedIn": "0008"
   },
+  "tšekk": {
+    "ru": "чек",
+    "en": "receipt",
+    "kind": "extra",
+    "introducedIn": "0024"
+  },
   "tulevik": {
     "ru": "будущее",
     "en": "future",
@@ -802,6 +898,12 @@
     "en": "full",
     "kind": "new",
     "introducedIn": "0003"
+  },
+  "täitma": {
+    "ru": "заполнять",
+    "en": "to fill in",
+    "kind": "new",
+    "introducedIn": "0023"
   },
   "tänu": {
     "ru": "благодаря",
@@ -857,6 +959,12 @@
     "kind": "new",
     "introducedIn": "0008"
   },
+  "vahetama": {
+    "ru": "менять, обменивать",
+    "en": "to exchange",
+    "kind": "new",
+    "introducedIn": "0024"
+  },
   "vaid": {
     "ru": "а (не …, а …)",
     "en": "but (not …, but …)",
@@ -899,6 +1007,18 @@
     "kind": "new",
     "introducedIn": "0003"
   },
+  "video": {
+    "ru": "видео",
+    "en": "video",
+    "kind": "new",
+    "introducedIn": "0023"
+  },
+  "videokõne": {
+    "ru": "видеозвонок",
+    "en": "video call",
+    "kind": "extra",
+    "introducedIn": "0023"
+  },
   "vihmavari": {
     "ru": "зонт",
     "en": "umbrella",
@@ -916,6 +1036,18 @@
     "en": "chance, opportunity",
     "kind": "new",
     "introducedIn": "0001"
+  },
+  "võistlus": {
+    "ru": "соревнование",
+    "en": "competition, race",
+    "kind": "new",
+    "introducedIn": "0025"
+  },
+  "võit": {
+    "ru": "победа",
+    "en": "victory, win",
+    "kind": "new",
+    "introducedIn": "0025"
   },
   "võitma": {
     "ru": "победить, выиграть",

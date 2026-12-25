@@ -1,0 +1,1370 @@
+{
+  "id": "0025",
+  "title": "Tartu maraton",
+  "format": "explainer",
+  "aste": 1,
+  "topics": [
+    "sport",
+    "nature"
+  ],
+  "published": "2026-12-25",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Talvel on Eestis suusahooaeg.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Talvel",
+          "l": "talv",
+          "p": "S",
+          "alt": [
+            "tali"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eestis",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "suusahooaeg",
+          "l": "suusahooaeg",
+          "p": "S",
+          "parts": [
+            "suusk",
+            "hoog",
+            "aeg"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Hooaja suur võistlus on Tartu maraton.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Hooaja",
+          "l": "hooaeg",
+          "p": "S",
+          "parts": [
+            "hoog",
+            "aeg"
+          ]
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "võistlus",
+          "l": "võistlus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Tartu",
+          "l": "Tartu",
+          "p": "H"
+        },
+        {
+          "f": "maraton",
+          "l": "maraton",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See on veebruaris Lõuna-Eestis.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "veebruaris",
+          "l": "veebruar",
+          "p": "S"
+        },
+        {
+          "f": "Lõuna-Eestis",
+          "l": "Lõuna-Eesti",
+          "p": "H",
+          "alt": [
+            "Lõuna-Eest"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Inimesed sõidavad suuskadega läbi metsa.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "sõidavad",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "suuskadega",
+          "l": "suusk",
+          "p": "S"
+        },
+        {
+          "f": "läbi",
+          "l": "läbi",
+          "p": "K"
+        },
+        {
+          "f": "metsa",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Esimene maraton oli 1960. aasta jaanuaris.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "maraton",
+          "l": "maraton",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "1960.",
+          "l": "1960.",
+          "p": "O"
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "jaanuaris",
+          "l": "jaanuar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Umbes kakssada inimest alustas Tartust ja sõitis Käärikule.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "kakssada",
+          "l": "kakssada",
+          "p": "N",
+          "parts": [
+            "kaks",
+            "sada"
+          ]
+        },
+        {
+          "f": "inimest",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "alustas",
+          "l": "alustama",
+          "p": "V"
+        },
+        {
+          "f": "Tartust",
+          "l": "Tartu",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "sõitis",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "Käärikule",
+          "l": "Kääriku",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Hiljem osales palju rohkem inimesi.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Hiljem",
+          "l": "hiljem",
+          "p": "D"
+        },
+        {
+          "f": "osales",
+          "l": "osalema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "rohkem",
+          "l": "rohkem",
+          "p": "D"
+        },
+        {
+          "f": "inimesi",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "1986. aastal jõudis lõpuni üle üheksa tuhande inimese.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "1986.",
+          "l": "1986.",
+          "p": "O"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "jõudis",
+          "l": "jõudma",
+          "p": "V"
+        },
+        {
+          "f": "lõpuni",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "üheksa",
+          "l": "üheksa",
+          "p": "N"
+        },
+        {
+          "f": "tuhande",
+          "l": "tuhat",
+          "p": "N"
+        },
+        {
+          "f": "inimese",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pärast seda ei olnud neid enam kunagi nii palju.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "olnud",
+          "l": "olema",
+          "p": "V",
+          "alt": [
+            "olnud"
+          ]
+        },
+        {
+          "f": "neid",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "kunagi",
+          "l": "kunagi",
+          "p": "D"
+        },
+        {
+          "f": "nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd algab pikk maraton Otepäält ja lõpeb Elva juures.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "algab",
+          "l": "algama",
+          "p": "V"
+        },
+        {
+          "f": "pikk",
+          "l": "pikk",
+          "p": "A"
+        },
+        {
+          "f": "maraton",
+          "l": "maraton",
+          "p": "S"
+        },
+        {
+          "f": "Otepäält",
+          "l": "Otepää",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "lõpeb",
+          "l": "lõppema",
+          "p": "V",
+          "alt": [
+            "lõpma"
+          ]
+        },
+        {
+          "f": "Elva",
+          "l": "Elva",
+          "p": "H"
+        },
+        {
+          "f": "juures",
+          "l": "juures",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See on 63 kilomeetrit pikk.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "63",
+          "l": "63",
+          "p": "N"
+        },
+        {
+          "f": "kilomeetrit",
+          "l": "kilomeeter",
+          "p": "S",
+          "parts": [
+            "kilo",
+            "meeter"
+          ]
+        },
+        {
+          "f": "pikk",
+          "l": "pikk",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Alates 1997. aastast on ka lühike maraton.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Alates",
+          "l": "alates",
+          "p": "K"
+        },
+        {
+          "f": "1997.",
+          "l": "1997.",
+          "p": "O"
+        },
+        {
+          "f": "aastast",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "lühike",
+          "l": "lühike",
+          "p": "A"
+        },
+        {
+          "f": "maraton",
+          "l": "maraton",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "2026. aastal jõudis kõige kiirem mees lõpuni vähem kui kolme tunniga.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "2026.",
+          "l": "2026.",
+          "p": "O"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "jõudis",
+          "l": "jõudma",
+          "p": "V"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "kiirem",
+          "l": "kiirem",
+          "p": "C",
+          "alt": [
+            "kiire"
+          ]
+        },
+        {
+          "f": "mees",
+          "l": "mees",
+          "p": "S"
+        },
+        {
+          "f": "lõpuni",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "vähem",
+          "l": "vähem",
+          "p": "D"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "kolme",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "tunniga",
+          "l": "tund",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta võitis, aga võit ei olnud kerge: teine mees tuli kohe pärast teda.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "võitis",
+          "l": "võitma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "võit",
+          "l": "võit",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "olnud",
+          "l": "olema",
+          "p": "V",
+          "alt": [
+            "olnud"
+          ]
+        },
+        {
+          "f": "kerge",
+          "l": "kerge",
+          "p": "A"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "teine",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "mees",
+          "l": "mees",
+          "p": "S"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "kohe",
+          "l": "kohe",
+          "p": "D"
+        },
+        {
+          "f": "pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "teda",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aga kas igal hooajal on lund?",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "igal",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "hooajal",
+          "l": "hooaeg",
+          "p": "S",
+          "parts": [
+            "hoog",
+            "aeg"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "lund",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ei ole.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Mõnel aastal jääb maraton ära, sest lund on liiga vähe.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Mõnel",
+          "l": "mõni",
+          "p": "P"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "jääb",
+          "l": "jääma",
+          "p": "V"
+        },
+        {
+          "f": "maraton",
+          "l": "maraton",
+          "p": "S"
+        },
+        {
+          "f": "ära",
+          "l": "ära",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sest",
+          "l": "sest",
+          "p": "J"
+        },
+        {
+          "f": "lund",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "liiga",
+          "l": "liiga",
+          "p": "D"
+        },
+        {
+          "f": "vähe",
+          "l": "vähe",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "2020. aastal läks umbes tuhat inimest Otepäält Käärikule jalgsi.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "2020.",
+          "l": "2020.",
+          "p": "O"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "läks",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "tuhat",
+          "l": "tuhat",
+          "p": "N"
+        },
+        {
+          "f": "inimest",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "Otepäält",
+          "l": "Otepää",
+          "p": "H"
+        },
+        {
+          "f": "Käärikule",
+          "l": "Kääriku",
+          "p": "H"
+        },
+        {
+          "f": "jalgsi",
+          "l": "jalgsi",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "2025. aastal oli Lõuna-Eestis liiga vähe lund ja võistlus oli teises piirkonnas, Ida-Virumaal.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "2025.",
+          "l": "2025.",
+          "p": "O"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Lõuna-Eestis",
+          "l": "Lõuna-Eesti",
+          "p": "H",
+          "alt": [
+            "Lõuna-Eest"
+          ]
+        },
+        {
+          "f": "liiga",
+          "l": "liiga",
+          "p": "D"
+        },
+        {
+          "f": "vähe",
+          "l": "vähe",
+          "p": "D"
+        },
+        {
+          "f": "lund",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "võistlus",
+          "l": "võistlus",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "teises",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "piirkonnas",
+          "l": "piirkond",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ida-Virumaal",
+          "l": "Ida-Virumaa",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Maraton on suur töö: tavalisel aastal töötab seal umbes tuhat inimest.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Maraton",
+          "l": "maraton",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "töö",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tavalisel",
+          "l": "tavaline",
+          "p": "A"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "töötab",
+          "l": "töötama",
+          "p": "V"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "tuhat",
+          "l": "tuhat",
+          "p": "N"
+        },
+        {
+          "f": "inimest",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lõuna-Eestisse tulevad siis inimesed kogu maailmast, sest selle piirkonna loodus on ilus.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Lõuna-Eestisse",
+          "l": "Lõuna-Eest",
+          "p": "H",
+          "alt": [
+            "Lõuna-Eesti"
+          ]
+        },
+        {
+          "f": "tulevad",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "kogu",
+          "l": "kogu",
+          "p": "A"
+        },
+        {
+          "f": "maailmast",
+          "l": "maailm",
+          "p": "S",
+          "parts": [
+            "maa",
+            "ilm"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sest",
+          "l": "sest",
+          "p": "J"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "piirkonna",
+          "l": "piirkond",
+          "p": "S"
+        },
+        {
+          "f": "loodus",
+          "l": "loodus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ilus",
+          "l": "ilus",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pikal maratonil läheb võit ühele mehele ja ühele naisele, aga osaleda saavad paljud.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Pikal",
+          "l": "pikk",
+          "p": "A"
+        },
+        {
+          "f": "maratonil",
+          "l": "maraton",
+          "p": "S"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "võit",
+          "l": "võit",
+          "p": "S"
+        },
+        {
+          "f": "ühele",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "mehele",
+          "l": "mees",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ühele",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "naisele",
+          "l": "naine",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "osaleda",
+          "l": "osalema",
+          "p": "V"
+        },
+        {
+          "f": "saavad",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "paljud",
+          "l": "palju",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "suusahooaeg",
+      "lemma": "suusahooaeg",
+      "ru": "лыжный сезон",
+      "en": "ski season",
+      "kind": "extra"
+    },
+    {
+      "form": "hooaja",
+      "lemma": "hooaeg",
+      "ru": "сезон",
+      "en": "season",
+      "kind": "new"
+    },
+    {
+      "form": "võistlus",
+      "lemma": "võistlus",
+      "ru": "соревнование",
+      "en": "competition, race",
+      "kind": "new"
+    },
+    {
+      "form": "maraton",
+      "lemma": "maraton",
+      "ru": "марафон",
+      "en": "marathon",
+      "kind": "borrowed"
+    },
+    {
+      "form": "suuskadega",
+      "lemma": "suusk",
+      "ru": "лыжа",
+      "en": "ski",
+      "kind": "extra"
+    },
+    {
+      "form": "võit",
+      "lemma": "võit",
+      "ru": "победа",
+      "en": "victory, win",
+      "kind": "new"
+    },
+    {
+      "form": "jalgsi",
+      "lemma": "jalgsi",
+      "ru": "пешком",
+      "en": "on foot",
+      "kind": "extra"
+    },
+    {
+      "form": "piirkonnas",
+      "lemma": "piirkond",
+      "ru": "регион, район",
+      "en": "region",
+      "kind": "new"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Miks ei toimu maraton igal aastal?",
+      "options": [
+        "Vahel ei tule inimesi.",
+        "Vahel on lund liiga vähe.",
+        "Vahel on ilm liiga külm."
+      ],
+      "answer": 1,
+      "explanation": "Suuskadega sõitmiseks on vaja lund, aga mõnel talvel on seda liiga vähe."
+    },
+    {
+      "type": "choice",
+      "text": "Kus lõppes esimene maraton?",
+      "options": [
+        "Elva juures",
+        "Otepääl",
+        "Käärikul"
+      ],
+      "answer": 2,
+      "explanation": "Esimesel korral sõitsid inimesed Tartust Käärikule. Elva juures lõpeb maraton nüüd."
+    },
+    {
+      "type": "truefalse",
+      "text": "Kõige rohkem inimesi lõpetas maratoni 2026. aastal.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Kõige rohkem inimesi oli maratonil 1986. aastal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tartu maraton",
+      "url": "https://et.wikipedia.org/wiki/Tartu_maraton",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Tartus tähistati 65 aasta möödumist esimesest Tartu maratonist",
+      "url": "https://www.err.ee/1609578580/tartus-tahistati-65-aasta-moodumist-esimesest-tartu-maratonist",
+      "site": "ERR"
+    },
+    {
+      "title": "Alutagusel toimunud Tartu maraton tõi elevust nii kohalikele kui ka korraldajaile",
+      "url": "https://www.err.ee/1609607201/alutagusel-toimunud-tartu-maraton-toi-elevust-nii-kohalikele-kui-ka-korraldajaile",
+      "site": "ERR"
+    },
+    {
+      "title": "Tartu maraton toimub tõenäoliselt Ida-Virumaal",
+      "url": "https://sport.err.ee/1609595405/tartu-maraton-toimub-toenaoliselt-ida-virumaal",
+      "site": "ERR"
+    },
+    {
+      "title": "Christopher Kalev and Tatjana Mannima win Tartu Maraton 2026",
+      "url": "https://www.worldloppet.com/?p=33940",
+      "site": "Worldloppet"
+    },
+    {
+      "title": "63/31 km CT",
+      "url": "https://tartumaraton.ee/en/tartu-maraton-2027/6331-km-ct",
+      "site": "Tartu Maraton"
+    }
+  ],
+  "audio": {
+    "story": "audio/0025/story.mp3",
+    "timings": "audio/0025/timings.json",
+    "version": "aa507ebbd8"
+  }
+}

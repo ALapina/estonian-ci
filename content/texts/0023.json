@@ -1,0 +1,1534 @@
+{
+  "id": "0023",
+  "title": "Lagi ja kõrv",
+  "format": "story",
+  "aste": 1,
+  "topics": [
+    "technology",
+    "family"
+  ],
+  "published": "2026-12-25",
+  "cast": {
+    "tytar": {
+      "name": "Tütar",
+      "voice": "liivika"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Helgi istub köögis ja vaatab oma uut telefoni.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
+        },
+        {
+          "f": "istub",
+          "l": "istuma",
+          "p": "V"
+        },
+        {
+          "f": "köögis",
+          "l": "köök",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "vaatab",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "uut",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "telefoni",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tütar Tartus tahab temaga videokõnet teha.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Tütar",
+          "l": "tütar",
+          "p": "S"
+        },
+        {
+          "f": "Tartus",
+          "l": "Tartu",
+          "p": "H"
+        },
+        {
+          "f": "tahab",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "temaga",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "videokõnet",
+          "l": "videokõne",
+          "p": "S",
+          "parts": [
+            "video",
+            "kõne"
+          ]
+        },
+        {
+          "f": "teha",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aga Helgi ei oska seda veel teha ja naaber Kadri tuleb talle appi.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "oska",
+          "l": "oskama",
+          "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "teha",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "naaber",
+          "l": "naaber",
+          "p": "S"
+        },
+        {
+          "f": "Kadri",
+          "l": "Kadri",
+          "p": "H"
+        },
+        {
+          "f": "tuleb",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "talle",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "appi",
+          "l": "abi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "helgi",
+      "text": "„Kadri, vaata! Telefon küsib minu andmeid.“",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kadri",
+          "l": "Kadri",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vaata",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Telefon",
+          "l": "Telefon",
+          "p": "H"
+        },
+        {
+          "f": "küsib",
+          "l": "küsima",
+          "p": "V"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "andmeid",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "kadri",
+      "text": "„See on kerge. Me täidame andmed koos: nimi, sünnipäev ja aadress.“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kerge",
+          "l": "kerge",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "täidame",
+          "l": "täitma",
+          "p": "V"
+        },
+        {
+          "f": "andmed",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": "koos",
+          "l": "koos",
+          "p": "D"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "nimi",
+          "l": "nimi",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sünnipäev",
+          "l": "sünnipäev",
+          "p": "S",
+          "parts": [
+            "sünd",
+            "päev"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "aadress",
+          "l": "aadress",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Helgi täidab kõik ära ja helistab tütrele.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
+        },
+        {
+          "f": "täidab",
+          "l": "täitma",
+          "p": "V"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "ära",
+          "l": "ära",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "helistab",
+          "l": "helistama",
+          "p": "V"
+        },
+        {
+          "f": "tütrele",
+          "l": "tütar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Video läheb tööle.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Video",
+          "l": "video",
+          "p": "S"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "tööle",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tytar",
+      "text": "„Ema, kus sa oled? Videos on ainult lagi!“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "oled",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Videos",
+          "l": "video",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "lagi",
+          "l": "lagi",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Telefon on laua peal.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Telefon",
+          "l": "Telefon",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "laua",
+          "l": "laud",
+          "p": "S"
+        },
+        {
+          "f": "peal",
+          "l": "peal",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Helgi tõstab telefoni üles ja paneb kõrva juurde.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
+        },
+        {
+          "f": "tõstab",
+          "l": "tõstma",
+          "p": "V"
+        },
+        {
+          "f": "telefoni",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "üles",
+          "l": "üles",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "paneb",
+          "l": "panema",
+          "p": "V"
+        },
+        {
+          "f": "kõrva",
+          "l": "kõrv",
+          "p": "S"
+        },
+        {
+          "f": "juurde",
+          "l": "juurde",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tytar",
+      "text": "„Ja nüüd näen ma ainult sinu kõrva!“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "näen",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "sinu",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "kõrva",
+          "l": "kõrv",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kadri naerab.",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "Kadri",
+          "l": "Kadri",
+          "p": "H"
+        },
+        {
+          "f": "naerab",
+          "l": "naerma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "helgi",
+      "text": "„Oi, olukord on päris halb! Mida ma nüüd teen?“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Oi",
+          "l": "oi",
+          "p": "I"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "olukord",
+          "l": "olukord",
+          "p": "S",
+          "parts": [
+            "olu",
+            "kord"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "päris",
+          "l": "päris",
+          "p": "D"
+        },
+        {
+          "f": "halb",
+          "l": "halb",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mida",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "teen",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "kadri",
+      "text": "„Olukord ei ole halb! Hoidke telefoni näo ees ja proovige uuesti.“",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Olukord",
+          "l": "olukord",
+          "p": "S",
+          "parts": [
+            "olu",
+            "kord"
+          ]
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "halb",
+          "l": "halb",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Hoidke",
+          "l": "hoidma",
+          "p": "V"
+        },
+        {
+          "f": "telefoni",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "näo",
+          "l": "nägu",
+          "p": "S"
+        },
+        {
+          "f": "ees",
+          "l": "ees",
+          "p": "K"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "proovige",
+          "l": "proovima",
+          "p": "V"
+        },
+        {
+          "f": "uuesti",
+          "l": "uuesti",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Helgi proovib uuesti.",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
+        },
+        {
+          "f": "proovib",
+          "l": "proovima",
+          "p": "V"
+        },
+        {
+          "f": "uuesti",
+          "l": "uuesti",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd näeb ta tütart ja tütar näeb ema.",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "näeb",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "tütart",
+          "l": "tütar",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tütar",
+          "l": "tütar",
+          "p": "S"
+        },
+        {
+          "f": "näeb",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tytar",
+      "text": "„Lõpuks näen ma sind!“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lõpuks",
+          "l": "lõpuks",
+          "p": "D"
+        },
+        {
+          "f": "näen",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "sind",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kadri läheb koju.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Kadri",
+          "l": "Kadri",
+          "p": "H"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "koju",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ema ja tütar ajavad juttu terve tunni.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tütar",
+          "l": "tütar",
+          "p": "S"
+        },
+        {
+          "f": "ajavad",
+          "l": "ajama",
+          "p": "V"
+        },
+        {
+          "f": "juttu",
+          "l": "jutt",
+          "p": "S"
+        },
+        {
+          "f": "terve",
+          "l": "terve",
+          "p": "A"
+        },
+        {
+          "f": "tunni",
+          "l": "tund",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nad räägivad ilmast, tööst ja toidust.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "räägivad",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "ilmast",
+          "l": "ilm",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tööst",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "toidust",
+          "l": "toit",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aga siis kaob ema ära.",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "kaob",
+          "l": "kaduma",
+          "p": "V"
+        },
+        {
+          "f": "ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": "ära",
+          "l": "ära",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tytar",
+      "text": "„Ema, kus sa oled? Ma näen ainult midagi halli!“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "oled",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "näen",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "midagi",
+          "l": "miski",
+          "p": "P"
+        },
+        {
+          "f": "halli",
+          "l": "hall",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "helgi",
+      "text": "„See on Mirri! Ka tema tahab sinuga juttu ajada.“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Mirri",
+          "l": "Mirri",
+          "p": "H"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "tahab",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "sinuga",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "juttu",
+          "l": "jutt",
+          "p": "S"
+        },
+        {
+          "f": "ajada",
+          "l": "ajama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kass istub laua peal telefoni ees ja ei lähe ära.",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "Kass",
+          "l": "kass",
+          "p": "S"
+        },
+        {
+          "f": "istub",
+          "l": "istuma",
+          "p": "V"
+        },
+        {
+          "f": "laua",
+          "l": "laud",
+          "p": "S"
+        },
+        {
+          "f": "peal",
+          "l": "peal",
+          "p": "K"
+        },
+        {
+          "f": "telefoni",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "ees",
+          "l": "ees",
+          "p": "K"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "lähe",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "ära",
+          "l": "ära",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Õhtul saadab Helgi Kadrile Mirri pildi ja kirjutab:",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "Õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "saadab",
+          "l": "saatma",
+          "p": "V"
+        },
+        {
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
+        },
+        {
+          "f": "Kadrile",
+          "l": "kadri",
+          "p": "S"
+        },
+        {
+          "f": "Mirri",
+          "l": "Mirr",
+          "p": "H",
+          "alt": [
+            "Mirri"
+          ]
+        },
+        {
+          "f": "pildi",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kirjutab",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "helgi",
+      "text": "„Aitäh! Mul on õnne: mul on väga hea naaber.“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aitäh",
+          "l": "aitäh",
+          "p": "I"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mul",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õnne",
+          "l": "õnn",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mul",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "naaber",
+          "l": "naaber",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "videokõnet",
+      "lemma": "videokõne",
+      "ru": "видеозвонок",
+      "en": "video call",
+      "kind": "extra"
+    },
+    {
+      "form": "andmeid",
+      "lemma": "andmed",
+      "ru": "данные",
+      "en": "data, details",
+      "kind": "new"
+    },
+    {
+      "form": "täidame",
+      "lemma": "täitma",
+      "ru": "заполнять",
+      "en": "to fill in",
+      "kind": "new"
+    },
+    {
+      "form": "Video",
+      "lemma": "video",
+      "ru": "видео",
+      "en": "video",
+      "kind": "new"
+    },
+    {
+      "form": "olukord",
+      "lemma": "olukord",
+      "ru": "ситуация",
+      "en": "situation",
+      "kind": "new"
+    },
+    {
+      "form": "ajavad",
+      "lemma": "ajama",
+      "ru": "(juttu ajama) болтать, беседовать",
+      "en": "(juttu ajama) to chat",
+      "kind": "new"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Miks ei näe tütar alguses ema nägu?",
+      "options": [
+        "Ema telefon on katki.",
+        "Ema telefon on laua peal.",
+        "Mirri istub telefoni ees."
+      ],
+      "answer": 1,
+      "explanation": "Telefon on laual ja näitab tütrele ainult köögi lage."
+    },
+    {
+      "type": "choice",
+      "text": "Miks on Kadri Helgi juures?",
+      "options": [
+        "Ta annab Mirrile süüa.",
+        "Ta tahab Helgi tütrega rääkida.",
+        "Ta aitab naabrit uue telefoniga."
+      ],
+      "answer": 2,
+      "explanation": "Helgi ei oska uut telefoni veel kasutada. Kadri näitab, mida teha."
+    },
+    {
+      "type": "truefalse",
+      "text": "Ema ja tütar räägivad ainult paar minutit.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Nad räägivad kaua, terve tunni."
+    }
+  ],
+  "sources": [],
+  "audio": {
+    "story": "audio/0023/story.mp3",
+    "timings": "audio/0023/timings.json",
+    "version": "b6670ada6a"
+  }
+}

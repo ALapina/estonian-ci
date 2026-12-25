@@ -7,7 +7,7 @@ Read this file before writing an episode; update it after every run that writes 
 | Id | Name | Voice | Facts |
 |---|---|---|---|
 | `kadri` | Kadri | kylli | A young woman in a block of flats in Tallinn (0014). |
-| `helgi` | Helgi | mari | Kadri's old neighbour, with a grey cat Mirri and a daughter in Tartu; her knees ache in winter (0014, 0016). |
+| `helgi` | Helgi | mari | Kadri's old neighbour, with a grey cat Mirri and a daughter in Tartu; her knees ache in winter (0014, 0016). She has a new phone and talks with her daughter by video (0023). She calls Kadri *sina*; Kadri calls her *teie*. |
 | `martin` | Martin | indrek | Kadri's brother (0015); he does not live in the house. |
 | `toomas` | Toomas | tambet | A neighbour from the third floor (0016); he has lived in the house since he was a child. |
 | `leida` | Leida | vesta | Episode 4 only, in the text's `cast`. 74, a retired music teacher, lived on the second floor, now lives in Pärnu. |
