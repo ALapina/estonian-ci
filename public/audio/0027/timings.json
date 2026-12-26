@@ -1,0 +1,118 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 96.187,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 4.008
+      },
+      {
+        "segment": 1,
+        "start": 4.708,
+        "end": 9.857
+      },
+      {
+        "segment": 2,
+        "start": 10.557,
+        "end": 11.881
+      },
+      {
+        "segment": 3,
+        "start": 12.581,
+        "end": 17.815
+      },
+      {
+        "segment": 4,
+        "start": 18.515,
+        "end": 19.862
+      },
+      {
+        "segment": 5,
+        "start": 20.562,
+        "end": 24.205
+      },
+      {
+        "segment": 6,
+        "start": 24.905,
+        "end": 26.206
+      },
+      {
+        "segment": 7,
+        "start": 26.906,
+        "end": 31.883
+      },
+      {
+        "segment": 8,
+        "start": 32.583,
+        "end": 35.541
+      },
+      {
+        "segment": 9,
+        "start": 36.241,
+        "end": 41.242
+      },
+      {
+        "segment": 10,
+        "start": 41.942,
+        "end": 47.162
+      },
+      {
+        "segment": 11,
+        "start": 47.862,
+        "end": 48.466
+      },
+      {
+        "segment": 12,
+        "start": 49.166,
+        "end": 50.327
+      },
+      {
+        "segment": 13,
+        "start": 51.027,
+        "end": 54.009
+      },
+      {
+        "segment": 14,
+        "start": 54.709,
+        "end": 61.752
+      },
+      {
+        "segment": 15,
+        "start": 62.452,
+        "end": 65.945
+      },
+      {
+        "segment": 16,
+        "start": 66.645,
+        "end": 74.42
+      },
+      {
+        "segment": 17,
+        "start": 75.12,
+        "end": 76.595
+      },
+      {
+        "segment": 18,
+        "start": 77.295,
+        "end": 82.968
+      },
+      {
+        "segment": 19,
+        "start": 83.668,
+        "end": 89.93
+      },
+      {
+        "segment": 20,
+        "start": 90.63,
+        "end": 92.974
+      },
+      {
+        "segment": 21,
+        "start": 93.674,
+        "end": 95.937
+      }
+    ]
+  }
+}

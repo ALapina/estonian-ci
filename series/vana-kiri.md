@@ -31,3 +31,13 @@ Facts to keep: they read only the first line and the end of the letter, because 
 ## Episodes told
 
 Filled after every episode: title, what it told, new facts, the words it introduced.
+
+| Ep | Text | Title | What it told |
+|---|---|---|---|
+| 1 | 0026 | Kiri keldris | A Saturday. Helgi wants to clear her cellar room; her knees ache, so Kadri helps. They carry out old chairs and lamps and move the big old cupboard from the wall. Behind it Kadri notices an old envelope: no name, address or stamp. Kadri reads only the start, "Kallis L.!", and the end, "Sinu A." and 1978. The handwriting is not familiar to Helgi. In the evening, over tea in Helgi's kitchen, with Mirri next to the envelope, they decide to find the person. |
+
+New facts (agent): the cupboard was in the cellar room before Helgi's time, and Helgi came to the house after Leida had moved to Pärnu, so she never met her; the cellar room was once Leida and Arvo's (episode 3 can say so); Helgi has kept old things there for many years; the envelope stays with Helgi. The letter shows only the year, no day or month: in episode 4 the "week later" comes from Leida's own memory, not from a date in the letter.
+
+## Words the series introduced
+
+- Ep 1: kelder, ümbrik (borrowed); tühi, peaaegu, märkama, põnev, tuttav; põlv, mark, taha (extras). *Käekiri* is used and counts as known (käsi + kiri).

@@ -11,6 +11,18 @@
     "kind": "colloquial",
     "introducedIn": "0021"
   },
+  "ai": {
+    "ru": "ай",
+    "en": "ouch",
+    "kind": "colloquial",
+    "introducedIn": "0027"
+  },
+  "ajalugu": {
+    "ru": "история",
+    "en": "history",
+    "kind": "new",
+    "introducedIn": "0028"
+  },
   "ajama": {
     "ru": "(juttu ajama) болтать, беседовать",
     "en": "(juttu ajama) to chat",
@@ -47,6 +59,12 @@
     "kind": "new",
     "introducedIn": "0009"
   },
+  "elanik": {
+    "ru": "житель",
+    "en": "inhabitant",
+    "kind": "new",
+    "introducedIn": "0028"
+  },
   "enam": {
     "ru": "больше (не)",
     "en": "(not) any more",
@@ -70,6 +88,18 @@
     "en": "gladiator",
     "kind": "borrowed",
     "introducedIn": "0010"
+  },
+  "haigus": {
+    "ru": "болезнь",
+    "en": "illness",
+    "kind": "new",
+    "introducedIn": "0027"
+  },
+  "haridus": {
+    "ru": "образование",
+    "en": "education",
+    "kind": "new",
+    "introducedIn": "0028"
   },
   "hei": {
     "ru": "привет",
@@ -203,6 +233,12 @@
     "kind": "new",
     "introducedIn": "0012"
   },
+  "kahjuks": {
+    "ru": "к сожалению",
+    "en": "unfortunately",
+    "kind": "new",
+    "introducedIn": "0027"
+  },
   "kampsun": {
     "ru": "свитер, кофта",
     "en": "sweater",
@@ -245,11 +281,23 @@
     "kind": "new",
     "introducedIn": "0022"
   },
+  "kelder": {
+    "ru": "подвал",
+    "en": "cellar",
+    "kind": "borrowed",
+    "introducedIn": "0026"
+  },
   "keskus": {
     "ru": "центр",
     "en": "centre",
     "kind": "new",
     "introducedIn": "0002"
+  },
+  "kestma": {
+    "ru": "длиться",
+    "en": "to last",
+    "kind": "new",
+    "introducedIn": "0027"
   },
   "kiire": {
     "ru": "спешка",
@@ -347,6 +395,12 @@
     "kind": "new",
     "introducedIn": "0005"
   },
+  "käekiri": {
+    "ru": "почерк",
+    "en": "handwriting",
+    "kind": "extra",
+    "introducedIn": "0026"
+  },
   "küla": {
     "ru": "деревня",
     "en": "village",
@@ -431,6 +485,12 @@
     "kind": "borrowed",
     "introducedIn": "0025"
   },
+  "mark": {
+    "ru": "марка",
+    "en": "stamp",
+    "kind": "extra",
+    "introducedIn": "0026"
+  },
   "materjal": {
     "ru": "материал",
     "en": "material",
@@ -473,6 +533,12 @@
     "kind": "extra",
     "introducedIn": "0007"
   },
+  "mure": {
+    "ru": "беспокойство, проблема",
+    "en": "worry, trouble",
+    "kind": "new",
+    "introducedIn": "0027"
+  },
   "muu": {
     "ru": "другой, иной",
     "en": "other, else",
@@ -509,6 +575,12 @@
     "kind": "new",
     "introducedIn": "0010"
   },
+  "märkama": {
+    "ru": "заметить",
+    "en": "to notice",
+    "kind": "new",
+    "introducedIn": "0026"
+  },
   "naaber": {
     "ru": "сосед, соседка",
     "en": "neighbour",
@@ -520,6 +592,12 @@
     "en": "skin",
     "kind": "new",
     "introducedIn": "0022"
+  },
+  "nimetama": {
+    "ru": "называть, упоминать",
+    "en": "to name, to mention",
+    "kind": "new",
+    "introducedIn": "0028"
   },
   "no": {
     "ru": "ну",
@@ -586,6 +664,12 @@
     "en": "better",
     "kind": "new",
     "introducedIn": "0016"
+  },
+  "peaaegu": {
+    "ru": "почти",
+    "en": "almost",
+    "kind": "new",
+    "introducedIn": "0026"
   },
   "piirkond": {
     "ru": "регион, район",
@@ -677,6 +761,12 @@
     "kind": "extra",
     "introducedIn": "0016"
   },
+  "põnev": {
+    "ru": "интересный, захватывающий",
+    "en": "exciting",
+    "kind": "new",
+    "introducedIn": "0026"
+  },
   "päkapikk": {
     "ru": "рождественский гном",
     "en": "Christmas elf",
@@ -713,6 +803,18 @@
     "kind": "new",
     "introducedIn": "0014"
   },
+  "sageli": {
+    "ru": "часто",
+    "en": "often",
+    "kind": "new",
+    "introducedIn": "0028"
+  },
+  "sajand": {
+    "ru": "век, столетие",
+    "en": "century",
+    "kind": "new",
+    "introducedIn": "0028"
+  },
   "salm": {
     "ru": "стишок",
     "en": "short verse, rhyme",
@@ -736,6 +838,12 @@
     "en": "sauna day",
     "kind": "extra",
     "introducedIn": "0022"
+  },
+  "segama": {
+    "ru": "мешать",
+    "en": "to disturb",
+    "kind": "new",
+    "introducedIn": "0027"
   },
   "siiski": {
     "ru": "всё же, всё-таки",
@@ -797,6 +905,12 @@
     "kind": "new",
     "introducedIn": "0011"
   },
+  "taha": {
+    "ru": "за, позади (куда?)",
+    "en": "behind (moving to)",
+    "kind": "extra",
+    "introducedIn": "0026"
+  },
   "tase": {
     "ru": "уровень",
     "en": "level",
@@ -814,6 +928,12 @@
     "en": "to pay",
     "kind": "new",
     "introducedIn": "0008"
+  },
+  "tavaliselt": {
+    "ru": "обычно",
+    "en": "usually",
+    "kind": "new",
+    "introducedIn": "0027"
   },
   "tegelema": {
     "ru": "заниматься",
@@ -875,6 +995,12 @@
     "kind": "extra",
     "introducedIn": "0007"
   },
+  "tuttav": {
+    "ru": "знакомый",
+    "en": "familiar",
+    "kind": "new",
+    "introducedIn": "0026"
+  },
   "tõesti": {
     "ru": "правда, действительно",
     "en": "really",
@@ -892,6 +1018,12 @@
     "en": "because of",
     "kind": "new",
     "introducedIn": "0016"
+  },
+  "tähtis": {
+    "ru": "важный",
+    "en": "important",
+    "kind": "new",
+    "introducedIn": "0028"
   },
   "täis": {
     "ru": "полный",
@@ -1115,10 +1247,28 @@
     "kind": "new",
     "introducedIn": "0014"
   },
+  "ülikool": {
+    "ru": "университет",
+    "en": "university",
+    "kind": "extra",
+    "introducedIn": "0028"
+  },
+  "üliõpilane": {
+    "ru": "студент",
+    "en": "student",
+    "kind": "extra",
+    "introducedIn": "0028"
+  },
   "ümber": {
     "ru": "вокруг",
     "en": "around",
     "kind": "new",
     "introducedIn": "0007"
+  },
+  "ümbrik": {
+    "ru": "конверт",
+    "en": "envelope",
+    "kind": "borrowed",
+    "introducedIn": "0026"
   }
 }
