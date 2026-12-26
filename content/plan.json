@@ -1224,6 +1224,673 @@
         "narrator"
       ],
       "idea": "Paul Keres, the chess player (1916-1975): childhood and first tournaments, his best results, how near he came to the world title, why Estonians remember him, his portrait on the five-kroon banknote. Facts only; the war and occupation years in neutral words and only as the sources tell them. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0038",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "transport",
+        "weather"
+      ],
+      "newWords": [
+        "mootor",
+        "sõit",
+        "tõmbama",
+        "järel",
+        "keerama"
+      ],
+      "borrowed": [
+        "garaaž"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "probleem",
+        "lahendus",
+        "peaaegu",
+        "tühi",
+        "suutma"
+      ],
+      "characters": [
+        "narrator",
+        "martin",
+        "toomas"
+      ],
+      "idea": "A very cold January morning in the yard of Kadri's house. Martin stayed the night at his sister's and has to drive to work; he turns the key again and again, but the engine is silent. Suddenly Toomas comes out and pulls the car behind his own to a garage; the engine starts halfway there. Martin is late for work, but thanks Toomas with a cake. Past tense."
+    },
+    {
+      "id": "0039",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "work"
+      ],
+      "newWords": [
+        "amet",
+        "palk",
+        "keeruline",
+        "konkreetne",
+        "korralik",
+        "positiivne"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "ettevõte",
+        "meeskond",
+        "töötaja",
+        "tegelema",
+        "eesmärk"
+      ],
+      "characters": [
+        "karin",
+        "priit"
+      ],
+      "idea": "A job interview in a small company (both side characters in cast): Karin wants the job, Priit leads the team. What she did before, what was difficult, a concrete example, what the salary is, when she could start. Priit promises to phone; at the end he does not wait and gives a positive answer at once. No question about age or family, no real company."
+    },
+    {
+      "id": "0040",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "towns",
+        "history"
+      ],
+      "newWords": [
+        "piir",
+        "läti",
+        "mööda",
+        "eri",
+        "kontroll",
+        "ots"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "riik",
+        "elanik",
+        "sajand",
+        "nimetama",
+        "alates"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Valga and Valka: one town in two countries. Where it is, how the border came in 1920, how it runs along streets, what changed when border control ended, two languages, what people share today. No opinions on current politics. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0041",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "family",
+        "everyday"
+      ],
+      "newWords": [
+        "lasteaed",
+        "uudis",
+        "sündmus",
+        "vastu võtma",
+        "igasugune",
+        "värav"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "märkama",
+        "põnev",
+        "mingi",
+        "vastu tulema",
+        "ära minema"
+      ],
+      "characters": [
+        "narrator",
+        "rein",
+        "opetaja"
+      ],
+      "idea": "Rein (side character in cast) fetches his small daughter Liisa from the kindergarten. At the gate she says she has very big news but will tell it only at home. On the way he guesses all sorts of things: a new friend, a lost tooth, a party. The kindergarten teacher (in cast) phones in the evening and explains: the group has taken in a toy hedgehog that every child takes home for a week, and Liisa is first. Past tense; Liisa's words are told by the narrator, because there is no child voice."
+    },
+    {
+      "id": "0042",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "transport"
+      ],
+      "newWords": [
+        "juhtima",
+        "pöörama",
+        "märk",
+        "sõiduk",
+        "tehniline",
+        "põhimõte"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "eks"
+      ],
+      "repeat": [
+        "probleem",
+        "kartma",
+        "täpselt",
+        "tõesti"
+      ],
+      "characters": [
+        "kadri",
+        "opetaja"
+      ],
+      "idea": "Kadri's first driving lesson with a teacher (side character in cast). She is nervous. He explains the main principle: look first, then turn. Left, right, a road sign, a bus that must go first. At the end she drives well, but cannot find how to switch the wipers off. The rules in the text are simple and checked."
+    },
+    {
+      "id": "0043",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "music",
+        "traditions"
+      ],
+      "newWords": [
+        "osa võtma",
+        "koguma",
+        "esinema",
+        "organisatsioon",
+        "ühiskond"
+      ],
+      "borrowed": [
+        "dirigent"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "ajalugu",
+        "tähtis",
+        "võimalus",
+        "alates",
+        "piirkond"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "The Estonian song festival: the first one in Tartu in 1869 (0028 mentions it), how often it is held, where the singers stand, how many people take part, how choirs from all over the country practise for it, why it is important for Estonians. Numbers only with their year; history without opinions on current politics. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0044",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "health",
+        "everyday"
+      ],
+      "newWords": [
+        "haigla",
+        "hing",
+        "pehme",
+        "madal",
+        "trenn",
+        "aktiivne"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "haigus",
+        "mure",
+        "kahjuks",
+        "kestma",
+        "naaber"
+      ],
+      "characters": [
+        "narrator",
+        "toomas",
+        "kadri",
+        "helgi"
+      ],
+      "idea": "Toomas slipped on the ice and is in hospital for two days with a sore leg. Kadri and Helgi visit him with soup and a soft pillow. He is too active a patient: he already does his training in bed and has moved the furniture. Helgi tells him to rest; he asks about the news of the house. Past tense. No diagnosis, no medicine names, no doses."
+    },
+    {
+      "id": "0045",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "travel",
+        "transport"
+      ],
+      "newWords": [
+        "reis",
+        "variant",
+        "soovitus",
+        "dokument",
+        "müük",
+        "rootsi"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "kihvt"
+      ],
+      "repeat": [
+        "võrdlema",
+        "otsus",
+        "piir",
+        "tasu",
+        "hotell"
+      ],
+      "characters": [
+        "kadri",
+        "martin"
+      ],
+      "idea": "Kadri and Martin plan a weekend trip to Stockholm by ship. They compare two options, a cabin with a window and a cheaper one, read a friend's recommendations, check which documents they need and when the tickets go on sale. Martin knows three words of Swedish. Prices are invented and said to be about; no real shipping company; the document rule is checked."
+    },
+    {
+      "id": "0046",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "newWords": [
+        "energia",
+        "aine",
+        "sekund",
+        "põhi",
+        "protsess"
+      ],
+      "borrowed": [
+        "virmalised"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "sageli",
+        "peaaegu",
+        "kõrge",
+        "tõttu",
+        "tavaliselt"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "The northern lights: what they are, how particles from the Sun meet the air high above the Earth, how fast they fly, why the lights are green or red, when and where they can be seen in Estonia, a tip for people who want to see them. Simple science, numbers only from the sources. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0047",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "cooking",
+        "food"
+      ],
+      "newWords": [
+        "välja mõtlema",
+        "õli",
+        "vorm",
+        "kaup"
+      ],
+      "borrowed": [
+        "retsept",
+        "jahu"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "lisama",
+        "lahendus",
+        "maitsev",
+        "tühi",
+        "otsustama"
+      ],
+      "characters": [
+        "narrator",
+        "martin",
+        "kadri"
+      ],
+      "idea": "Martin wants to bake a cake for his colleagues, but it is Sunday evening, he has no butter and the shop's shelves are nearly empty. He invents his own recipe with oil and puts the cake in a bread tin. It looks strange and tastes very good. Kadri asks for the recipe, but Martin did not write anything down. Past tense."
+    },
+    {
+      "id": "0048",
+      "aste": 2,
+      "format": "dialogue",
+      "topics": [
+        "money",
+        "home"
+      ],
+      "newWords": [
+        "laen",
+        "sõltuma",
+        "etapp",
+        "juhatus",
+        "pealt",
+        "vanus"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "protsent",
+        "tasuma",
+        "andmed",
+        "summa",
+        "otsus"
+      ],
+      "characters": [
+        "toomas",
+        "pangatootaja"
+      ],
+      "idea": "Toomas is on the board of the house's flat association and asks a bank worker (side character in cast) about a loan for new windows on the stairs. What the loan depends on, the age of the house, the stages, how much is paid on top of the loan, which data the bank needs. He takes the papers to the neighbours. No real bank, no advice on whether to borrow; the numbers are invented."
+    },
+    {
+      "id": "0049",
+      "aste": 2,
+      "format": "explainer",
+      "topics": [
+        "nature"
+      ],
+      "newWords": [
+        "kaitse",
+        "maakond",
+        "muutus",
+        "roll"
+      ],
+      "borrowed": [
+        "rahvuspark",
+        "raba"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "loodus",
+        "küla",
+        "kaitsma",
+        "alates",
+        "eriti"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Lahemaa, the oldest national park in Estonia: where it is, when it was founded and why, the bays, forests and bogs, old fishing villages and manors, what is protected, how to walk there on a boardwalk and what a visitor must not do. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0050",
+      "aste": 2,
+      "format": "story",
+      "topics": [
+        "technology",
+        "everyday"
+      ],
+      "newWords": [
+        "saade",
+        "ettepanek",
+        "mudel",
+        "kava"
+      ],
+      "borrowed": [
+        "intervjuu",
+        "sõnum"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "kelder",
+        "parandama",
+        "kuulama",
+        "tuttav",
+        "põnev"
+      ],
+      "characters": [
+        "narrator",
+        "kadri",
+        "helgi",
+        "saatejuht"
+      ],
+      "idea": "Kadri and Helgi repair an old radio from Helgi's cellar. A programme asks listeners about old things that still work, and Kadri sends a message about this model. The presenter (side character in cast) phones with a proposal: an interview live on air. Kadri is too nervous to speak, so Helgi talks for ten minutes, and they listen to the repeat on the old radio. Past tense."
+    },
+    {
+      "id": "0051",
+      "aste": 3,
+      "format": "dialogue",
+      "topics": [
+        "books"
+      ],
+      "newWords": [
+        "raamatukogu",
+        "ajakiri",
+        "luba",
+        "läbi lugema",
+        "välja valima",
+        "vaikselt"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "soovitama",
+        "põnev",
+        "andmed",
+        "kuuluma",
+        "soovitus"
+      ],
+      "characters": [
+        "martin",
+        "raamatukoguhoidja"
+      ],
+      "idea": "Martin goes to a library for the first time in ten years. The librarian (side character in cast) makes him a card, helps him to choose a book and a magazine, tells how long he may keep them and asks him to speak quietly. He wants one short book and leaves with five."
+    },
+    {
+      "id": "0052",
+      "aste": 3,
+      "format": "explainer",
+      "topics": [
+        "people",
+        "history"
+      ],
+      "newWords": [
+        "kunst",
+        "kunstnik",
+        "mõjuma",
+        "hulka",
+        "samasugune"
+      ],
+      "borrowed": [
+        "maal",
+        "näitus"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "muuseum",
+        "sajand",
+        "loodus",
+        "tähtis",
+        "elanik"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Konrad Mägi, one of the best-known Estonian painters (1878-1925): his childhood, study and years abroad, Saaremaa and southern Estonia in his pictures, his strong colours, his work at the Pallas school in Tartu, where his paintings can be seen today. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0053",
+      "aste": 3,
+      "format": "story",
+      "topics": [
+        "home",
+        "everyday"
+      ],
+      "newWords": [
+        "kolima",
+        "kast",
+        "häda",
+        "kaasas",
+        "üksteise",
+        "kõigepealt"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "olukord",
+        "lahendus",
+        "tõstma",
+        "tühi",
+        "tänu"
+      ],
+      "characters": [
+        "narrator",
+        "martin",
+        "kadri",
+        "toomas"
+      ],
+      "idea": "Martin moves to a new flat in Tallinn, on the fourth floor without a lift. Kadri and Toomas help. All the boxes look the same and nobody wrote on them what is inside; the kettle, the cups and the key of the old flat are missing. They open box after box on the floor; the key was in Martin's pocket. In the evening they drink tea from glasses. Past tense."
+    },
+    {
+      "id": "0054",
+      "aste": 3,
+      "format": "dialogue",
+      "topics": [
+        "family",
+        "food"
+      ],
+      "newWords": [
+        "külaline",
+        "kingitus",
+        "tänama",
+        "kiitma",
+        "kena",
+        "lõhn"
+      ],
+      "borrowed": [],
+      "colloquial": [
+        "vau"
+      ],
+      "repeat": [
+        "maitsev",
+        "kutsuma",
+        "rõõm",
+        "värske",
+        "kahju"
+      ],
+      "characters": [
+        "martin",
+        "kadri",
+        "helgi"
+      ],
+      "idea": "Martin's housewarming (after 0053): Kadri and Helgi come as guests. Something smells very good, but it is from the neighbour's kitchen: Martin's soup is not ready. They praise the flat, give him a present, a set of cups, and he thanks them. What guests say in Estonia at the door and at the table."
+    },
+    {
+      "id": "0055",
+      "aste": 3,
+      "format": "explainer",
+      "topics": [
+        "towns",
+        "nature"
+      ],
+      "newWords": [
+        "rand",
+        "külastama",
+        "populaarne",
+        "sadam",
+        "kuum",
+        "ravi"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "elanik",
+        "ajalugu",
+        "hooaeg",
+        "sajand",
+        "keskus"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Pärnu, Estonia's summer capital: where it is, how old it is, the long sandy beach, how the first bathing house started the resort in the 19th century, mud treatment, the harbour, what people do there in summer and in winter. No medical claims beyond what the sources say. Two to four sources read before writing and listed in sources."
+    },
+    {
+      "id": "0056",
+      "aste": 3,
+      "format": "story",
+      "topics": [
+        "everyday"
+      ],
+      "newWords": [
+        "lava",
+        "näitleja",
+        "publik",
+        "saal",
+        "tõsine",
+        "ammu"
+      ],
+      "borrowed": [
+        "etendus"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "kohtumine",
+        "märkama",
+        "segama",
+        "vaid",
+        "tunne"
+      ],
+      "characters": [
+        "narrator",
+        "helgi",
+        "kadri"
+      ],
+      "idea": "Kadri takes Helgi to the theatre; Helgi has not been there for a long time. The play is very serious and the hall is silent. Then an actor forgets his words, and Helgi, who saw the same play when she was young, says them aloud from the third row. The audience laughs and claps, and after the play the actor comes to thank her. Past tense; no real theatre or play is named."
+    },
+    {
+      "id": "0057",
+      "aste": 3,
+      "format": "dialogue",
+      "topics": [
+        "work"
+      ],
+      "newWords": [
+        "arutama",
+        "leppima",
+        "rühm",
+        "täpne",
+        "tellimus",
+        "kasulik"
+      ],
+      "borrowed": [],
+      "colloquial": [],
+      "repeat": [
+        "projekt",
+        "meeskond",
+        "eesmärk",
+        "muutuma",
+        "ettepanek"
+      ],
+      "characters": [
+        "martin",
+        "juht",
+        "kolleeg"
+      ],
+      "idea": "A meeting at Martin's small games company (the team leader and a colleague are side characters in cast). A customer has changed the order and wants the game a week earlier. They discuss what is possible, split into two groups and agree on an exact day. Martin's most useful proposal: one meeting a week instead of three."
+    },
+    {
+      "id": "0058",
+      "aste": 3,
+      "format": "explainer",
+      "topics": [
+        "legends",
+        "towns"
+      ],
+      "newWords": [
+        "päästma",
+        "katus",
+        "rahu",
+        "sõda",
+        "kõrgus"
+      ],
+      "borrowed": [
+        "torn",
+        "raekoda"
+      ],
+      "colloquial": [],
+      "repeat": [
+        "legend",
+        "sajand",
+        "ajalugu",
+        "võistlus",
+        "võitma"
+      ],
+      "characters": [
+        "narrator"
+      ],
+      "idea": "Old Thomas (Vana Toomas), the weather vane on the tower of Tallinn Town Hall: what he looks like, since when he has stood there, the legend of the poor boy who won the shooting contest and became a town guard, what happened to the figure in the wars and where the old ones are now. The legend is told as a legend. Two to four sources read before writing and listed in sources."
     }
   ]
 }
