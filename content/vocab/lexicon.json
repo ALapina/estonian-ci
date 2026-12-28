@@ -53,6 +53,12 @@
     "kind": "new",
     "introducedIn": "0017"
   },
+  "eepos": {
+    "ru": "эпос",
+    "en": "epic",
+    "kind": "borrowed",
+    "introducedIn": "0034"
+  },
   "eesmärk": {
     "ru": "цель",
     "en": "goal",
@@ -82,6 +88,18 @@
     "en": "(not) any more",
     "kind": "new",
     "introducedIn": "0005"
+  },
+  "eraldi": {
+    "ru": "отдельно",
+    "en": "separately",
+    "kind": "new",
+    "introducedIn": "0033"
+  },
+  "eriline": {
+    "ru": "особенный",
+    "en": "special",
+    "kind": "new",
+    "introducedIn": "0034"
   },
   "eriti": {
     "ru": "особенно",
@@ -185,6 +203,12 @@
     "kind": "new",
     "introducedIn": "0015"
   },
+  "ilmuma": {
+    "ru": "выходить (о книге)",
+    "en": "to be published",
+    "kind": "extra",
+    "introducedIn": "0034"
+  },
   "ilutulestik": {
     "ru": "фейерверк, салют",
     "en": "fireworks",
@@ -196,6 +220,12 @@
     "en": "lynx",
     "kind": "borrowed",
     "introducedIn": "0031"
+  },
+  "isiklik": {
+    "ru": "личный",
+    "en": "personal, private",
+    "kind": "new",
+    "introducedIn": "0032"
   },
   "issand": {
     "ru": "боже (мой)",
@@ -238,6 +268,12 @@
     "en": "to happen",
     "kind": "new",
     "introducedIn": "0004"
+  },
+  "jõud": {
+    "ru": "сила",
+    "en": "strength",
+    "kind": "new",
+    "introducedIn": "0034"
   },
   "jõudma": {
     "ru": "добираться, успевать",
@@ -286,6 +322,12 @@
     "en": "to disappear, to get lost",
     "kind": "new",
     "introducedIn": "0012"
+  },
+  "kahju": {
+    "ru": "жаль",
+    "en": "sorry, a pity",
+    "kind": "new",
+    "introducedIn": "0033"
   },
   "kahjuks": {
     "ru": "к сожалению",
@@ -341,6 +383,12 @@
     "kind": "extra",
     "introducedIn": "0013"
   },
+  "kaunis": {
+    "ru": "красивый",
+    "en": "beautiful",
+    "kind": "new",
+    "introducedIn": "0034"
+  },
   "keegi": {
     "ru": "кто-то, кто-нибудь; (не) никто",
     "en": "someone, anyone; (not) anyone",
@@ -395,6 +443,18 @@
     "kind": "new",
     "introducedIn": "0006"
   },
+  "kirjeldama": {
+    "ru": "описывать",
+    "en": "to describe",
+    "kind": "new",
+    "introducedIn": "0032"
+  },
+  "klaver": {
+    "ru": "пианино",
+    "en": "piano",
+    "kind": "extra",
+    "introducedIn": "0032"
+  },
   "klubi": {
     "ru": "клуб",
     "en": "club",
@@ -425,6 +485,12 @@
     "kind": "extra",
     "introducedIn": "0009"
   },
+  "komm": {
+    "ru": "конфета",
+    "en": "sweet, candy",
+    "kind": "extra",
+    "introducedIn": "0032"
+  },
   "kontrollima": {
     "ru": "проверять",
     "en": "to check",
@@ -454,6 +520,12 @@
     "en": "some day, ever",
     "kind": "new",
     "introducedIn": "0001"
+  },
+  "kuningas": {
+    "ru": "король",
+    "en": "king",
+    "kind": "extra",
+    "introducedIn": "0034"
   },
   "kutsuma": {
     "ru": "приглашать, звать",
@@ -647,17 +719,41 @@
     "kind": "new",
     "introducedIn": "0013"
   },
+  "mõjutama": {
+    "ru": "влиять",
+    "en": "to influence",
+    "kind": "new",
+    "introducedIn": "0034"
+  },
   "mõni": {
     "ru": "некоторый, какой-нибудь",
     "en": "some",
     "kind": "new",
     "introducedIn": "0008"
   },
+  "mõnus": {
+    "ru": "приятный, уютный",
+    "en": "nice, cosy",
+    "kind": "colloquial",
+    "introducedIn": "0033"
+  },
+  "mõõk": {
+    "ru": "меч",
+    "en": "sword",
+    "kind": "extra",
+    "introducedIn": "0034"
+  },
   "mälestus": {
     "ru": "воспоминание",
     "en": "memory",
     "kind": "borrowed",
     "introducedIn": "0020"
+  },
+  "mäletama": {
+    "ru": "помнить",
+    "en": "to remember",
+    "kind": "new",
+    "introducedIn": "0032"
   },
   "mäng": {
     "ru": "игра",
@@ -670,6 +766,12 @@
     "en": "to notice",
     "kind": "new",
     "introducedIn": "0026"
+  },
+  "müts": {
+    "ru": "шапка",
+    "en": "hat",
+    "kind": "extra",
+    "introducedIn": "0032"
   },
   "naaber": {
     "ru": "сосед, соседка",
@@ -767,6 +869,12 @@
     "kind": "extra",
     "introducedIn": "0011"
   },
+  "paik": {
+    "ru": "место",
+    "en": "place",
+    "kind": "new",
+    "introducedIn": "0034"
+  },
   "parandama": {
     "ru": "чинить",
     "en": "to repair",
@@ -808,6 +916,12 @@
     "en": "dark",
     "kind": "borrowed",
     "introducedIn": "0013"
+  },
+  "pisut": {
+    "ru": "немного",
+    "en": "a little",
+    "kind": "new",
+    "introducedIn": "0032"
   },
   "pitsa": {
     "ru": "пицца",
@@ -917,11 +1031,23 @@
     "kind": "new",
     "introducedIn": "0017"
   },
+  "rida": {
+    "ru": "строка",
+    "en": "line",
+    "kind": "new",
+    "introducedIn": "0034"
+  },
   "riik": {
     "ru": "государство, страна",
     "en": "country, state",
     "kind": "new",
     "introducedIn": "0011"
+  },
+  "saabas": {
+    "ru": "сапог",
+    "en": "boot",
+    "kind": "extra",
+    "introducedIn": "0034"
   },
   "saar": {
     "ru": "остров",
@@ -965,6 +1091,12 @@
     "kind": "new",
     "introducedIn": "0006"
   },
+  "sarnane": {
+    "ru": "похожий",
+    "en": "similar",
+    "kind": "new",
+    "introducedIn": "0032"
+  },
   "saun": {
     "ru": "сауна, баня",
     "en": "sauna",
@@ -988,6 +1120,12 @@
     "en": "to disturb",
     "kind": "new",
     "introducedIn": "0027"
+  },
+  "seni": {
+    "ru": "до сих пор",
+    "en": "until now",
+    "kind": "new",
+    "introducedIn": "0032"
   },
   "siiski": {
     "ru": "всё же, всё-таки",
@@ -1013,6 +1151,12 @@
     "kind": "extra",
     "introducedIn": "0022"
   },
+  "summa": {
+    "ru": "сумма",
+    "en": "sum, total",
+    "kind": "new",
+    "introducedIn": "0033"
+  },
   "super": {
     "ru": "супер, отлично",
     "en": "super, great",
@@ -1024,6 +1168,12 @@
     "en": "slipper",
     "kind": "extra",
     "introducedIn": "0006"
+  },
+  "suurepärane": {
+    "ru": "отличный, великолепный",
+    "en": "excellent",
+    "kind": "new",
+    "introducedIn": "0033"
   },
   "suurus": {
     "ru": "размер",
@@ -1283,6 +1433,12 @@
     "kind": "new",
     "introducedIn": "0002"
   },
+  "valmistama": {
+    "ru": "готовить",
+    "en": "to prepare, to cook",
+    "kind": "new",
+    "introducedIn": "0033"
+  },
   "vanapagan": {
     "ru": "Ванапаган (чёрт)",
     "en": "Vanapagan (the devil)",
@@ -1384,6 +1540,12 @@
     "en": "square",
     "kind": "extra",
     "introducedIn": "0017"
+  },
+  "värske": {
+    "ru": "свежий",
+    "en": "fresh",
+    "kind": "new",
+    "introducedIn": "0033"
   },
   "õigus": {
     "ru": "право; sul on õigus — ты прав",

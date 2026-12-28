@@ -1,0 +1,2105 @@
+{
+  "id": "0034",
+  "title": "Kes on Kalevipoeg?",
+  "format": "explainer",
+  "aste": 2,
+  "topics": [
+    "legends",
+    "books"
+  ],
+  "published": "2026-12-28",
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Eestlastel on üks eriline raamat.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Eestlastel",
+          "l": "eestlane",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "eriline",
+          "l": "eriline",
+          "p": "A"
+        },
+        {
+          "f": "raamat",
+          "l": "raamat",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Selle nimi on „Kalevipoeg“.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "nimi",
+          "l": "nimi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kalevipoeg",
+          "l": "Kalevipoeg",
+          "p": "H"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See on eepos: väga pikk lugu, mis on nagu laul.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "eepos",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "pikk",
+          "l": "pikk",
+          "p": "A"
+        },
+        {
+          "f": "lugu",
+          "l": "lugu",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "laul",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Selles on umbes 19 000 rida.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Selles",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "19 000",
+          "l": "19000",
+          "p": "N"
+        },
+        {
+          "f": "rida",
+          "l": "rida",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kes on Kalevipoeg?",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Kalevipoeg",
+          "l": "Kalevipoeg",
+          "p": "H"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eepose järgi on tema isa Kalev ja ema Linda.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Eepose",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "isa",
+          "l": "isa",
+          "p": "S"
+        },
+        {
+          "f": "Kalev",
+          "l": "Kalev",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": "Linda",
+          "l": "Linda",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta sündis pärast isa surma ja on nende kõige noorem poeg.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "sündis",
+          "l": "sündima",
+          "p": "V"
+        },
+        {
+          "f": "pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "isa",
+          "l": "isa",
+          "p": "S"
+        },
+        {
+          "f": "surma",
+          "l": "surm",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nende",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "noorem",
+          "l": "noorem",
+          "p": "C",
+          "alt": [
+            "noor"
+          ]
+        },
+        {
+          "f": "poeg",
+          "l": "poeg",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kalevipoeg on hiiglane ja tal on eriline jõud.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Kalevipoeg",
+          "l": "Kalevipoeg",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hiiglane",
+          "l": "hiiglane",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tal",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "eriline",
+          "l": "eriline",
+          "p": "A"
+        },
+        {
+          "f": "jõud",
+          "l": "jõud",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Juba väikese lapsena oli tal palju jõudu.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Juba",
+          "l": "juba",
+          "p": "D"
+        },
+        {
+          "f": "väikese",
+          "l": "väike",
+          "p": "A",
+          "alt": [
+            "väikene"
+          ]
+        },
+        {
+          "f": "lapsena",
+          "l": "laps",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tal",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "jõudu",
+          "l": "jõud",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ühel päeval viskasid kolm venda kive.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Ühel",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "päeval",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "viskasid",
+          "l": "viskama",
+          "p": "V"
+        },
+        {
+          "f": "kolm",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "venda",
+          "l": "vend",
+          "p": "S"
+        },
+        {
+          "f": "kive",
+          "l": "kivi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ainult Kalevipoja kivi jõudis üle järve.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "Kalevipoja",
+          "l": "Kalevipoeg",
+          "p": "H"
+        },
+        {
+          "f": "kivi",
+          "l": "kivi",
+          "p": "S"
+        },
+        {
+          "f": "jõudis",
+          "l": "jõudma",
+          "p": "V"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "järve",
+          "l": "järv",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nii sai temast kuningas.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "sai",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "temast",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "kuningas",
+          "l": "kuningas",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta käis läbi suure Peipsi järve, ehitas uusi linnasid ja kaitses oma maad.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "käis",
+          "l": "käima",
+          "p": "V"
+        },
+        {
+          "f": "läbi",
+          "l": "läbi",
+          "p": "K"
+        },
+        {
+          "f": "suure",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "Peipsi",
+          "l": "Peipsi",
+          "p": "H"
+        },
+        {
+          "f": "järve",
+          "l": "järv",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ehitas",
+          "l": "ehitama",
+          "p": "V"
+        },
+        {
+          "f": "uusi",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "linnasid",
+          "l": "linn",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kaitses",
+          "l": "kaitsma",
+          "p": "V",
+          "alt": [
+            "kaitsema"
+          ]
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "maad",
+          "l": "maa",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aga eepose lõpus kaotas ta oma mõõga tõttu jalad ja suri.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "eepose",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "kaotas",
+          "l": "kaotama",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "mõõga",
+          "l": "mõõk",
+          "p": "S"
+        },
+        {
+          "f": "tõttu",
+          "l": "tõttu",
+          "p": "K"
+        },
+        {
+          "f": "jalad",
+          "l": "jalg",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "suri",
+          "l": "surema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eepose viimased read lubavad siiski, et kord tuleb ta koju tagasi ja toob oma lastele õnne.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Eepose",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": "viimased",
+          "l": "viimane",
+          "p": "A"
+        },
+        {
+          "f": "read",
+          "l": "rida",
+          "p": "S"
+        },
+        {
+          "f": "lubavad",
+          "l": "lubama",
+          "p": "V"
+        },
+        {
+          "f": "siiski",
+          "l": "siiski",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "kord",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "tuleb",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "koju",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": "tagasi",
+          "l": "tagasi",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "toob",
+          "l": "tooma",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "lastele",
+          "l": "laps",
+          "p": "S"
+        },
+        {
+          "f": "õnne",
+          "l": "õnn",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kalevipojast räägivad ka vanad legendid.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Kalevipojast",
+          "l": "Kalevipoeg",
+          "p": "H"
+        },
+        {
+          "f": "räägivad",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "vanad",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "legendid",
+          "l": "legend",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eesti looduses on palju kauneid paiku, millest need legendid räägivad.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "looduses",
+          "l": "loodus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "kauneid",
+          "l": "kaunis",
+          "p": "A"
+        },
+        {
+          "f": "paiku",
+          "l": "paik",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "millest",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "legendid",
+          "l": "legend",
+          "p": "S"
+        },
+        {
+          "f": "räägivad",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Näiteks Torma juures on mägi, mis on legendi järgi tema voodi.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Näiteks",
+          "l": "näiteks",
+          "p": "D",
+          "alt": [
+            "näide"
+          ]
+        },
+        {
+          "f": "Torma",
+          "l": "Torma",
+          "p": "H"
+        },
+        {
+          "f": "juures",
+          "l": "juures",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "mägi",
+          "l": "mägi",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "legendi",
+          "l": "legend",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "voodi",
+          "l": "voodi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kord magas ta seal seitse päeva.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Kord",
+          "l": "kord",
+          "p": "D"
+        },
+        {
+          "f": "magas",
+          "l": "magama",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "seitse",
+          "l": "seitse",
+          "p": "N"
+        },
+        {
+          "f": "päeva",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Rapla juures on tema suur kivi.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Rapla",
+          "l": "Rapla",
+          "p": "H"
+        },
+        {
+          "f": "juures",
+          "l": "juures",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "kivi",
+          "l": "kivi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta tahtis selle kiriku peale visata, aga kivi oli raske ja kukkus enne maha.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "tahtis",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kiriku",
+          "l": "kirik",
+          "p": "S"
+        },
+        {
+          "f": "peale",
+          "l": "peale",
+          "p": "K"
+        },
+        {
+          "f": "visata",
+          "l": "viskama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "kivi",
+          "l": "kivi",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "raske",
+          "l": "raske",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kukkus",
+          "l": "kukkuma",
+          "p": "V"
+        },
+        {
+          "f": "enne",
+          "l": "enne",
+          "p": "D"
+        },
+        {
+          "f": "maha",
+          "l": "maha",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kaunis paik on ka Saadjärv.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Kaunis",
+          "l": "kaunis",
+          "p": "A"
+        },
+        {
+          "f": "paik",
+          "l": "paik",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "Saadjärv",
+          "l": "saadjärv",
+          "p": "S",
+          "parts": [
+            "saama",
+            "järv"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Järves on kuni 25 meetrit vett, aga Kalevipojal oli vesi ainult saabasteni.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Järves",
+          "l": "järv",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kuni",
+          "l": "kuni",
+          "p": "K"
+        },
+        {
+          "f": "25",
+          "l": "25",
+          "p": "N"
+        },
+        {
+          "f": "meetrit",
+          "l": "meeter",
+          "p": "S"
+        },
+        {
+          "f": "vett",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "Kalevipojal",
+          "l": "Kalevipoeg",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vesi",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "saabasteni",
+          "l": "saabas",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kuidas eepos sündis?",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Kuidas",
+          "l": "kuidas",
+          "p": "D"
+        },
+        {
+          "f": "eepos",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": "sündis",
+          "l": "sündima",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "19. sajandi alguses oli eestlastel palju vanu laule ja jutte, aga oma eepost ei olnud.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "19.",
+          "l": "19.",
+          "p": "O"
+        },
+        {
+          "f": "sajandi",
+          "l": "sajand",
+          "p": "S"
+        },
+        {
+          "f": "alguses",
+          "l": "algus",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "eestlastel",
+          "l": "eestlane",
+          "p": "S"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "vanu",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "laule",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "jutte",
+          "l": "jutt",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "eepost",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "olnud",
+          "l": "olema",
+          "p": "V",
+          "alt": [
+            "olnud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Friedrich Robert Faehlmann alustas tööd, aga ta suri 1850. aastal.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Friedrich",
+          "l": "Friedrich",
+          "p": "H"
+        },
+        {
+          "f": "Robert",
+          "l": "Robert",
+          "p": "H"
+        },
+        {
+          "f": "Faehlmann",
+          "l": "Faehlmann",
+          "p": "H"
+        },
+        {
+          "f": "alustas",
+          "l": "alustama",
+          "p": "V"
+        },
+        {
+          "f": "tööd",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "suri",
+          "l": "surema",
+          "p": "V"
+        },
+        {
+          "f": "1850.",
+          "l": "1850.",
+          "p": "O"
+        },
+        {
+          "f": "aastal",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tööd jätkas Friedrich Reinhold Kreutzwald, Võru linna arst.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Tööd",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": "jätkas",
+          "l": "jätkama",
+          "p": "V"
+        },
+        {
+          "f": "Friedrich",
+          "l": "Friedrich",
+          "p": "H"
+        },
+        {
+          "f": "Reinhold",
+          "l": "Reinhold",
+          "p": "H"
+        },
+        {
+          "f": "Kreutzwald",
+          "l": "Kreutzwald",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Võru",
+          "l": "Võru",
+          "p": "H"
+        },
+        {
+          "f": "linna",
+          "l": "linn",
+          "p": "S"
+        },
+        {
+          "f": "arst",
+          "l": "arst",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta võttis vanad jutud ja laulud ja tegi neist ühe suure loo.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "võttis",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "vanad",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "jutud",
+          "l": "jutt",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "laulud",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tegi",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "neist",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ühe",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "suure",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "loo",
+          "l": "lugu",
+          "p": "S",
+          "alt": [
+            "lood",
+            "loog"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Umbes iga kaheksas rida tuli vanadest rahvalauludest.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Umbes",
+          "l": "umbes",
+          "p": "D"
+        },
+        {
+          "f": "iga",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "kaheksas",
+          "l": "kaheksas",
+          "p": "O"
+        },
+        {
+          "f": "rida",
+          "l": "rida",
+          "p": "S"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "vanadest",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "rahvalauludest",
+          "l": "rahvalaul",
+          "p": "S",
+          "parts": [
+            "rahvas",
+            "laul"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Teised read kirjutas Kreutzwald ise.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Teised",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "read",
+          "l": "rida",
+          "p": "S"
+        },
+        {
+          "f": "kirjutas",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "Kreutzwald",
+          "l": "Kreutzwald",
+          "p": "H"
+        },
+        {
+          "f": "ise",
+          "l": "ise",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aastatel 1857 kuni 1861 ilmus eepos eesti ja saksa keeles.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Aastatel",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "1857",
+          "l": "1857",
+          "p": "N"
+        },
+        {
+          "f": "kuni",
+          "l": "kuni",
+          "p": "K"
+        },
+        {
+          "f": "1861",
+          "l": "1861",
+          "p": "N"
+        },
+        {
+          "f": "ilmus",
+          "l": "ilmuma",
+          "p": "V"
+        },
+        {
+          "f": "eepos",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "saksa",
+          "l": "saksa",
+          "p": "G"
+        },
+        {
+          "f": "keeles",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd nimetavad inimesed „Kalevipoega“ eesti rahva eeposeks.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "nimetavad",
+          "l": "nimetama",
+          "p": "V"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kalevipoega",
+          "l": "Kalevipoeg",
+          "p": "H"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "rahva",
+          "l": "rahvas",
+          "p": "S"
+        },
+        {
+          "f": "eeposeks",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Eepos mõjutas mitmeid raamatuid, laule ja pilte.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Eepos",
+          "l": "eepos",
+          "p": "S"
+        },
+        {
+          "f": "mõjutas",
+          "l": "mõjutama",
+          "p": "V"
+        },
+        {
+          "f": "mitmeid",
+          "l": "mitu",
+          "p": "P"
+        },
+        {
+          "f": "raamatuid",
+          "l": "raamat",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "laule",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "pilte",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See mõjutas ka Eesti ajalugu: väikesel rahval oli oma suur lugu.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "mõjutas",
+          "l": "mõjutama",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "ajalugu",
+          "l": "ajalugu",
+          "p": "S",
+          "parts": [
+            "aeg",
+            "lugu"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "väikesel",
+          "l": "väike",
+          "p": "A",
+          "alt": [
+            "väikene"
+          ]
+        },
+        {
+          "f": "rahval",
+          "l": "rahvas",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "lugu",
+          "l": "lugu",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "eriline",
+      "lemma": "eriline",
+      "ru": "особенный",
+      "en": "special",
+      "kind": "new"
+    },
+    {
+      "form": "eepos",
+      "lemma": "eepos",
+      "ru": "эпос",
+      "en": "epic",
+      "kind": "borrowed"
+    },
+    {
+      "form": "rida",
+      "lemma": "rida",
+      "ru": "строка",
+      "en": "line",
+      "kind": "new"
+    },
+    {
+      "form": "jõud",
+      "lemma": "jõud",
+      "ru": "сила",
+      "en": "strength",
+      "kind": "new"
+    },
+    {
+      "form": "kuningas",
+      "lemma": "kuningas",
+      "ru": "король",
+      "en": "king",
+      "kind": "extra"
+    },
+    {
+      "form": "mõõga",
+      "lemma": "mõõk",
+      "ru": "меч",
+      "en": "sword",
+      "kind": "extra"
+    },
+    {
+      "form": "kauneid",
+      "lemma": "kaunis",
+      "ru": "красивый",
+      "en": "beautiful",
+      "kind": "new"
+    },
+    {
+      "form": "paiku",
+      "lemma": "paik",
+      "ru": "место",
+      "en": "place",
+      "kind": "new"
+    },
+    {
+      "form": "saabasteni",
+      "lemma": "saabas",
+      "ru": "сапог",
+      "en": "boot",
+      "kind": "extra"
+    },
+    {
+      "form": "ilmus",
+      "lemma": "ilmuma",
+      "ru": "выходить (о книге)",
+      "en": "to be published",
+      "kind": "extra"
+    },
+    {
+      "form": "mõjutas",
+      "lemma": "mõjutama",
+      "ru": "влиять",
+      "en": "to influence",
+      "kind": "new"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Kuidas sai Kalevipojast kuningas?",
+      "options": [
+        "Ta viskas kivi kõige kaugemale.",
+        "Tema isa andis talle oma maa.",
+        "Ta oli kõige vanem vend."
+      ],
+      "answer": 0,
+      "explanation": "Kahe vanema venna kivid ei jõudnud üle järve. Kalevipoja kivi jõudis."
+    },
+    {
+      "type": "truefalse",
+      "text": "Kreutzwald võttis kõik eepose read vanadest lauludest.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Suure osa ridadest kirjutas ta ise."
+    },
+    {
+      "type": "choice",
+      "text": "Mida räägivad vanad jutud Rapla kivist?",
+      "options": [
+        "Kalevipoeg magas selle peal.",
+        "Kalevipoeg ei visanud seda nii kaugele, kui ta tahtis.",
+        "Kalevipoeg ehitas sellest kiriku."
+      ],
+      "answer": 1,
+      "explanation": "Kalevipoeg tahtis visata kivi kiriku peale, aga see kukkus enne maha."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kalevipoeg",
+      "url": "https://et.wikipedia.org/wiki/Kalevipoeg",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Friedrich Reinhold Kreutzwald",
+      "url": "https://et.wikipedia.org/wiki/Friedrich_Reinhold_Kreutzwald",
+      "site": "Vikipeedia"
+    },
+    {
+      "title": "Oral literature: Estonian",
+      "url": "https://ernie.uva.nl/viewer.p/21/56/object/122-160473",
+      "site": "Encyclopedia of Romantic Nationalism in Europe"
+    },
+    {
+      "title": "Kalevipoeg – Sängid",
+      "url": "https://www.folklore.ee/rl/folkte/myte/kalev/25.html",
+      "site": "Eesti Kirjandusmuuseum"
+    },
+    {
+      "title": "Kalevipoeg – Kivid linnade ja losside pihta",
+      "url": "https://www.folklore.ee/rl/folkte/myte/kalev/6.html",
+      "site": "Eesti Kirjandusmuuseum"
+    },
+    {
+      "title": "Järved, jõed, meri",
+      "url": "https://www.folklore.ee/loodus/veed/jarved-joed-meri",
+      "site": "Looduspärimuse antoloogia"
+    },
+    {
+      "title": "Saadjärv",
+      "url": "https://www.puhkaeestis.ee/et/saadjarv",
+      "site": "Puhka Eestis"
+    }
+  ],
+  "audio": {
+    "story": "audio/0034/story.mp3",
+    "timings": "audio/0034/timings.json",
+    "version": "d3ac5a4d1f"
+  }
+}
