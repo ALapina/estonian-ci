@@ -20,3 +20,6 @@ __pycache__/
 
 # local tool settings
 .claude/
+
+# Keys and other secrets: this repository is public
+.env
