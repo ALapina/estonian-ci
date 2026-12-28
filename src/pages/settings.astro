@@ -1,12 +1,13 @@
 ---
-// Settings (DESIGN.md 9.4): interface language, audio speed, export and import of the reader's data.
+// Settings (DESIGN.md 9.4): interface language, audio speed (when a text has audio), export and import of the reader's data.
 import Settings from '../components/Settings';
 import T from '../components/T';
 import Base from '../layouts/Base.astro';
+import { allTexts } from '../lib/content';
 import { ui } from '../lib/i18n';
 ---
 
 <Base title={ui.settings}>
   <h1><T m={ui.settings} /></h1>
-  <Settings client:load />
+  <Settings client:load hasAudio={allTexts().some((t) => t.audio)} />
 </Base>

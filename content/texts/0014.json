@@ -2,7 +2,7 @@
   "id": "0014",
   "title": "Naabri kass",
   "format": "story",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "pets",
     "home"
@@ -58,7 +58,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tema naaber Helgi on vana naine.",
+      "text": "Tema naaber on Helgi.",
       "para": 0,
       "tokens": [
         {
@@ -71,6 +71,28 @@
           "l": "naaber",
           "p": "S"
         },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Helgi on vana naine ja tal on hall kass.",
+      "para": 0,
+      "tokens": [
         {
           "f": "Helgi",
           "l": "Helgi",
@@ -92,19 +114,12 @@
           "p": "S"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Tal on hall kass Mirri.",
-      "para": 0,
-      "tokens": [
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
         {
-          "f": "Tal",
+          "f": "tal",
           "l": "tema",
           "p": "P"
         },
@@ -124,6 +139,33 @@
           "p": "S"
         },
         {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kassi nimi on Mirri.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Kassi",
+          "l": "kass",
+          "p": "S"
+        },
+        {
+          "f": "nimi",
+          "l": "nimi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
           "f": "Mirri",
           "l": "Mirri",
           "p": "H"
@@ -137,7 +179,7 @@
     },
     {
       "speaker": "helgi",
-      "text": "„Kadri, ma lähen kolmeks päevaks ära, tütre juurde Tartusse. Kas sa saad Mirrile süüa anda?“",
+      "text": "„Kadri, ma sõidan kolmeks päevaks tütre juurde Tartusse. Kas sa annad Mirrile süüa?“",
       "para": 1,
       "tokens": [
         {
@@ -161,8 +203,8 @@
           "p": "P"
         },
         {
-          "f": "lähen",
-          "l": "minema",
+          "f": "sõidan",
+          "l": "sõitma",
           "p": "V"
         },
         {
@@ -174,16 +216,6 @@
           "f": "päevaks",
           "l": "päev",
           "p": "S"
-        },
-        {
-          "f": "ära",
-          "l": "ära",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
         },
         {
           "f": "tütre",
@@ -216,8 +248,8 @@
           "p": "P"
         },
         {
-          "f": "saad",
-          "l": "saama",
+          "f": "annad",
+          "l": "andma",
           "p": "V"
         },
         {
@@ -234,11 +266,6 @@
           "p": "V"
         },
         {
-          "f": "anda",
-          "l": "andma",
-          "p": "V"
-        },
-        {
           "f": "?",
           "l": null,
           "p": "Z"
@@ -252,7 +279,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Muidugi!“",
+      "text": "„Muidugi, Helgi!“",
       "para": 2,
       "tokens": [
         {
@@ -266,88 +293,9 @@
           "p": "D"
         },
         {
-          "f": "!",
+          "f": ",",
           "l": null,
           "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "helgi",
-      "text": "„Aitäh! Ja saada mulle vahel pilte!“",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Aitäh",
-          "l": "aitäh",
-          "p": "I"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "saada",
-          "l": "saatma",
-          "p": "V"
-        },
-        {
-          "f": "mulle",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "vahel",
-          "l": "vahel",
-          "p": "D"
-        },
-        {
-          "f": "pilte",
-          "l": "pilt",
-          "p": "S"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Õhtul läheb Helgi ära.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Õhtul",
-          "l": "õhtu",
-          "p": "S"
-        },
-        {
-          "f": "läheb",
-          "l": "minema",
-          "p": "V"
         },
         {
           "f": "Helgi",
@@ -355,12 +303,12 @@
           "p": "H"
         },
         {
-          "f": "ära",
-          "l": "ära",
-          "p": "D"
+          "f": "!",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": ".",
+          "f": "“",
           "l": null,
           "p": "Z"
         }
@@ -369,7 +317,7 @@
     {
       "speaker": "narrator",
       "text": "Esimesel päeval on kõik hästi.",
-      "para": 4,
+      "para": 3,
       "tokens": [
         {
           "f": "Esimesel",
@@ -405,33 +353,18 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kadri teeb Helgi ukse lahti ja Mirri tuleb talle kohe vastu.",
-      "para": 4,
+      "text": "Mirri sööb ja Kadri istub tema juures.",
+      "para": 3,
       "tokens": [
         {
-          "f": "Kadri",
-          "l": "Kadri",
+          "f": "Mirri",
+          "l": "Mirri",
           "p": "H"
         },
         {
-          "f": "teeb",
-          "l": "tegema",
+          "f": "sööb",
+          "l": "sööma",
           "p": "V"
-        },
-        {
-          "f": "Helgi",
-          "l": "Helgi",
-          "p": "H"
-        },
-        {
-          "f": "ukse",
-          "l": "uks",
-          "p": "S"
-        },
-        {
-          "f": "lahti",
-          "l": "lahti",
-          "p": "D"
         },
         {
           "f": "ja",
@@ -439,29 +372,24 @@
           "p": "J"
         },
         {
-          "f": "Mirri",
-          "l": "Mirri",
+          "f": "Kadri",
+          "l": "Kadri",
           "p": "H"
         },
         {
-          "f": "tuleb",
-          "l": "tulema",
+          "f": "istub",
+          "l": "istuma",
           "p": "V"
         },
         {
-          "f": "talle",
+          "f": "tema",
           "l": "tema",
           "p": "P"
         },
         {
-          "f": "kohe",
-          "l": "kohe",
-          "p": "D"
-        },
-        {
-          "f": "vastu",
-          "l": "vastu",
-          "p": "D"
+          "f": "juures",
+          "l": "juures",
+          "p": "K"
         },
         {
           "f": ".",
@@ -473,7 +401,7 @@
     {
       "speaker": "narrator",
       "text": "Teisel päeval tuleb Kadri jälle.",
-      "para": 5,
+      "para": 4,
       "tokens": [
         {
           "f": "Teisel",
@@ -509,8 +437,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Aga keegi ei tule talle vastu.",
-      "para": 5,
+      "text": "Aga kus on kass?",
+      "para": 4,
       "tokens": [
         {
           "f": "Aga",
@@ -518,32 +446,22 @@
           "p": "J"
         },
         {
-          "f": "keegi",
-          "l": "keegi",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "tule",
-          "l": "tulema",
-          "p": "V"
-        },
-        {
-          "f": "talle",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "vastu",
-          "l": "vastu",
+          "f": "kus",
+          "l": "kus",
           "p": "D"
         },
         {
-          "f": ".",
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kass",
+          "l": "kass",
+          "p": "S"
+        },
+        {
+          "f": "?",
           "l": null,
           "p": "Z"
         }
@@ -551,8 +469,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kadri otsib igal pool: köögis, voodi all, diivani taga.",
-      "para": 5,
+      "text": "Kadri otsib köögist ja toast.",
+      "para": 4,
       "tokens": [
         {
           "f": "Kadri",
@@ -565,53 +483,50 @@
           "p": "V"
         },
         {
-          "f": "igal",
-          "l": "iga",
-          "p": "P"
-        },
-        {
-          "f": "pool",
-          "l": "pool",
-          "p": "K"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "köögis",
+          "f": "köögist",
           "l": "köök",
           "p": "S"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": "voodi",
-          "l": "voodi",
+          "f": "toast",
+          "l": "tuba",
           "p": "S"
         },
         {
-          "f": "all",
-          "l": "all",
-          "p": "K"
-        },
-        {
-          "f": ",",
+          "f": ".",
           "l": null,
           "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta vaatab laua alla.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
         },
         {
-          "f": "diivani",
-          "l": "diivan",
+          "f": "vaatab",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "laua",
+          "l": "laud",
           "p": "S"
         },
         {
-          "f": "taga",
-          "l": "taga",
+          "f": "alla",
+          "l": "alla",
           "p": "K"
         },
         {
@@ -623,78 +538,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Mirri on kadunud!",
-      "para": 5,
+      "text": "Kassi ei ole.",
+      "para": 4,
       "tokens": [
         {
-          "f": "Mirri",
-          "l": "Mirri",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kadunud",
-          "l": "kaduma",
-          "p": "V",
-          "alt": [
-            "kadunud"
-          ]
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Kadri küsib ka teistelt naabritelt, aga keegi ei tea midagi.",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "Kadri",
-          "l": "Kadri",
-          "p": "H"
-        },
-        {
-          "f": "küsib",
-          "l": "küsima",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "teistelt",
-          "l": "teine",
-          "p": "P"
-        },
-        {
-          "f": "naabritelt",
-          "l": "naaber",
+          "f": "Kassi",
+          "l": "kass",
           "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "keegi",
-          "l": "keegi",
-          "p": "P"
         },
         {
           "f": "ei",
@@ -702,14 +552,9 @@
           "p": "V"
         },
         {
-          "f": "tea",
-          "l": "teadma",
+          "f": "ole",
+          "l": "olema",
           "p": "V"
-        },
-        {
-          "f": "midagi",
-          "l": "miski",
-          "p": "P"
         },
         {
           "f": ".",
@@ -720,8 +565,8 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Ma kaotasin naabri kassi! Mis ma nüüd teen?“",
-      "para": 6,
+      "text": "„Mirri! Kus sa oled?“",
+      "para": 5,
       "tokens": [
         {
           "f": "„",
@@ -729,24 +574,9 @@
           "p": "Z"
         },
         {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "kaotasin",
-          "l": "kaotama",
-          "p": "V"
-        },
-        {
-          "f": "naabri",
-          "l": "naaber",
-          "p": "S"
-        },
-        {
-          "f": "kassi",
-          "l": "kass",
-          "p": "S"
+          "f": "Mirri",
+          "l": "Mirri",
+          "p": "H"
         },
         {
           "f": "!",
@@ -754,23 +584,18 @@
           "p": "Z"
         },
         {
-          "f": "Mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "nüüd",
-          "l": "nüüd",
+          "f": "Kus",
+          "l": "kus",
           "p": "D"
         },
         {
-          "f": "teen",
-          "l": "tegema",
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "oled",
+          "l": "olema",
           "p": "V"
         },
         {
@@ -787,40 +612,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Lõpuks läheb ta koju.",
-      "para": 7,
-      "tokens": [
-        {
-          "f": "Lõpuks",
-          "l": "lõpuks",
-          "p": "D"
-        },
-        {
-          "f": "läheb",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "koju",
-          "l": "kodu",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
       "text": "Õhtul tuleb Kadri veel kord.",
-      "para": 8,
+      "para": 6,
       "tokens": [
         {
           "f": "Õhtul",
@@ -856,47 +649,32 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta teeb ukse lahti ja kuuleb mingit häält.",
-      "para": 8,
+      "text": "Toas on suur vana kott.",
+      "para": 6,
       "tokens": [
         {
-          "f": "Ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "teeb",
-          "l": "tegema",
-          "p": "V"
-        },
-        {
-          "f": "ukse",
-          "l": "uks",
+          "f": "Toas",
+          "l": "tuba",
           "p": "S"
         },
         {
-          "f": "lahti",
-          "l": "lahti",
-          "p": "D"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kuuleb",
-          "l": "kuulma",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "mingit",
-          "l": "mingi",
-          "p": "P"
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
         },
         {
-          "f": "häält",
-          "l": "hääl",
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "kott",
+          "l": "kott",
           "p": "S"
         },
         {
@@ -908,8 +686,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ja Mirri tuleb talle vastu!",
-      "para": 8,
+      "text": "Ja see kott … liigub!",
+      "para": 6,
       "tokens": [
         {
           "f": "Ja",
@@ -917,150 +695,51 @@
           "p": "J"
         },
         {
-          "f": "Mirri",
-          "l": "Mirri",
-          "p": "H"
-        },
-        {
-          "f": "tuleb",
-          "l": "tulema",
-          "p": "V"
-        },
-        {
-          "f": "talle",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "vastu",
-          "l": "vastu",
-          "p": "D"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Mirri! Kus sa olid?“",
-      "para": 9,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mirri",
-          "l": "Mirri",
-          "p": "H"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kus",
-          "l": "kus",
-          "p": "D"
-        },
-        {
-          "f": "sa",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "olid",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Kass läheb tuppa, suure kapi juurde.",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "Kass",
-          "l": "kass",
-          "p": "S"
-        },
-        {
-          "f": "läheb",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "tuppa",
-          "l": "tuba",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "suure",
-          "l": "suur",
-          "p": "A"
-        },
-        {
-          "f": "kapi",
-          "l": "kapp",
-          "p": "S"
-        },
-        {
-          "f": "juurde",
-          "l": "juurde",
-          "p": "K"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Selle uks on natuke lahti.",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "Selle",
+          "f": "see",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "uks",
-          "l": "uks",
+          "f": "kott",
+          "l": "kott",
           "p": "S"
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": "…",
+          "l": "…",
+          "p": "Y"
+        },
+        {
+          "f": "liigub",
+          "l": "liikuma",
           "p": "V"
         },
         {
-          "f": "natuke",
-          "l": "natuke",
-          "p": "D"
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kadri teeb koti lahti.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Kadri",
+          "l": "Kadri",
+          "p": "H"
+        },
+        {
+          "f": "teeb",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "koti",
+          "l": "kott",
+          "p": "S"
         },
         {
           "f": "lahti",
@@ -1076,13 +755,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kapis on soe ja pime.",
-      "para": 10,
+      "text": "Seal on Mirri!",
+      "para": 6,
       "tokens": [
         {
-          "f": "Kapis",
-          "l": "kapp",
-          "p": "S"
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
         },
         {
           "f": "on",
@@ -1090,160 +769,26 @@
           "p": "V"
         },
         {
-          "f": "soe",
-          "l": "soe",
-          "p": "A"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "pime",
-          "l": "pime",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Sa olid kogu aeg kapis! Kas see on mingi mäng?“",
-      "para": 11,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Sa",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "olid",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kogu",
-          "l": "kogu",
-          "p": "A"
-        },
-        {
-          "f": "aeg",
-          "l": "aeg",
-          "p": "S"
-        },
-        {
-          "f": "kapis",
-          "l": "kapp",
-          "p": "S"
+          "f": "Mirri",
+          "l": "Mirri",
+          "p": "H"
         },
         {
           "f": "!",
           "l": null,
           "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "mingi",
-          "l": "mingi",
-          "p": "P"
-        },
-        {
-          "f": "mäng",
-          "l": "mäng",
-          "p": "S"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
         }
       ]
     },
     {
       "speaker": "narrator",
-      "text": "Kadri naerab ja ei usu oma õnne.",
-      "para": 12,
+      "text": "Kadri saadab Tartusse pildi: kass kotis.",
+      "para": 7,
       "tokens": [
         {
           "f": "Kadri",
           "l": "Kadri",
           "p": "H"
-        },
-        {
-          "f": "naerab",
-          "l": "naerma",
-          "p": "V"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "usu",
-          "l": "uskuma",
-          "p": "V"
-        },
-        {
-          "f": "oma",
-          "l": "oma",
-          "p": "P"
-        },
-        {
-          "f": "õnne",
-          "l": "õnn",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ta saadab Tartusse pildi: Mirri kapis.",
-      "para": 12,
-      "tokens": [
-        {
-          "f": "Ta",
-          "l": "tema",
-          "p": "P"
         },
         {
           "f": "saadab",
@@ -1266,16 +811,13 @@
           "p": "Z"
         },
         {
-          "f": "Mirri",
-          "l": "Mirr",
-          "p": "H",
-          "alt": [
-            "Mirri"
-          ]
+          "f": "kass",
+          "l": "kass",
+          "p": "S"
         },
         {
-          "f": "kapis",
-          "l": "kapp",
+          "f": "kotis",
+          "l": "kott",
           "p": "S"
         },
         {
@@ -1287,13 +829,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Varsti vastab Helgi.",
-      "para": 12,
+      "text": "Helgi vastab kohe.",
+      "para": 7,
       "tokens": [
         {
-          "f": "Varsti",
-          "l": "varsti",
-          "p": "D"
+          "f": "Helgi",
+          "l": "Helgi",
+          "p": "H"
         },
         {
           "f": "vastab",
@@ -1301,9 +843,9 @@
           "p": "V"
         },
         {
-          "f": "Helgi",
-          "l": "Helgi",
-          "p": "H"
+          "f": "kohe",
+          "l": "kohe",
+          "p": "D"
         },
         {
           "f": ".",
@@ -1314,21 +856,11 @@
     },
     {
       "speaker": "helgi",
-      "text": "„Aitäh! Mirri armastab seda kappi. Seal magab ta vahel terve päeva.“",
-      "para": 13,
+      "text": "„Mirri armastab seda kotti. See on tema tuba!“",
+      "para": 8,
       "tokens": [
         {
           "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Aitäh",
-          "l": "aitäh",
-          "p": "I"
-        },
-        {
-          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1348,8 +880,8 @@
           "p": "P"
         },
         {
-          "f": "kappi",
-          "l": "kapp",
+          "f": "kotti",
+          "l": "kott",
           "p": "S"
         },
         {
@@ -1358,37 +890,27 @@
           "p": "Z"
         },
         {
-          "f": "Seal",
-          "l": "seal",
-          "p": "D"
+          "f": "See",
+          "l": "see",
+          "p": "P"
         },
         {
-          "f": "magab",
-          "l": "magama",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "ta",
+          "f": "tema",
           "l": "tema",
           "p": "P"
         },
         {
-          "f": "vahel",
-          "l": "vahel",
-          "p": "K"
-        },
-        {
-          "f": "terve",
-          "l": "terve",
-          "p": "A"
-        },
-        {
-          "f": "päeva",
-          "l": "päev",
+          "f": "tuba",
+          "l": "tuba",
           "p": "S"
         },
         {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1402,68 +924,50 @@
   ],
   "newWords": [
     {
+      "form": "kass",
+      "lemma": "kass",
+      "ru": "кот, кошка",
+      "en": "cat",
+      "kind": "new"
+    },
+    {
       "form": "naaber",
       "lemma": "naaber",
       "ru": "сосед, соседка",
       "en": "neighbour",
-      "kind": "borrowed"
+      "kind": "extra"
     },
     {
-      "form": "lähen … ära",
-      "lemma": "ära minema",
-      "ru": "уходить, уезжать",
-      "en": "to go away, to leave",
-      "kind": "new"
-    },
-    {
-      "form": "saada",
+      "form": "saadab",
       "lemma": "saatma",
-      "ru": "посылать, отправлять",
+      "ru": "послать, отправить",
       "en": "to send",
-      "kind": "new"
-    },
-    {
-      "form": "tuleb … vastu",
-      "lemma": "vastu tulema",
-      "ru": "выходить навстречу",
-      "en": "to come to meet",
-      "kind": "new"
-    },
-    {
-      "form": "mingit",
-      "lemma": "mingi",
-      "ru": "какой-то",
-      "en": "some (kind of)",
-      "kind": "new"
+      "kind": "extra"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Kus on Mirri teisel päeval?",
+      "text": "Miks käib Kadri Helgi juures?",
       "options": [
-        "Helgi toas, suures kapis.",
-        "Teise naabri juures.",
-        "Tartus koos Helgiga."
+        "Ta otsib vana kotti.",
+        "Ta tahab Helgiga rääkida.",
+        "Ta annab kassile süüa."
       ],
-      "answer": 0,
-      "explanation": "Kadri otsib kassi, aga ei leia. Õhtul saab ta aru: Mirri oli kogu aeg kapis."
+      "answer": 2,
+      "explanation": "Helgi on Tartus ja Mirri on kodus."
     },
     {
-      "type": "truefalse",
-      "text": "Mirri magab vahel kapis ja Helgi teab seda.",
+      "type": "choice",
+      "text": "Kus on Mirri teisel päeval?",
       "options": [
-        "õige",
-        "vale"
+        "Laua all.",
+        "Kotis.",
+        "Tartus."
       ],
-      "answer": 0,
-      "explanation": "Helgi vastab Kadrile: Mirri armastab seda kappi. Seal magab ta vahel kaua."
+      "answer": 1,
+      "explanation": "Kott liigub ja Kadri teeb selle lahti."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0014/story.mp3",
-    "timings": "audio/0014/timings.json",
-    "version": "49b0279804"
-  }
+  "sources": []
 }

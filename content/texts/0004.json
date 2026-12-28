@@ -2,7 +2,7 @@
   "id": "0004",
   "title": "Kus on pass?",
   "format": "story",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "travel",
     "transport"
@@ -79,28 +79,6 @@
     },
     {
       "speaker": "narrator",
-      "text": "On külm.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "On",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "külm",
-          "l": "külm",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
       "text": "Liis ja Tanel sõidavad taksoga lennujaama.",
       "para": 0,
       "tokens": [
@@ -147,74 +125,37 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nad jõuavad lennujaama kell viis.",
+      "text": "Kell viis on nad lennujaamas.",
       "para": 0,
       "tokens": [
         {
-          "f": "Nad",
+          "f": "Kell",
+          "l": "kell",
+          "p": "S"
+        },
+        {
+          "f": "viis",
+          "l": "viis",
+          "p": "N"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nad",
           "l": "tema",
           "p": "P"
         },
         {
-          "f": "jõuavad",
-          "l": "jõudma",
-          "p": "V"
-        },
-        {
-          "f": "lennujaama",
+          "f": "lennujaamas",
           "l": "lennujaam",
           "p": "S",
           "parts": [
             "lend",
             "jaam"
           ]
-        },
-        {
-          "f": "kell",
-          "l": "kell",
-          "p": "S"
-        },
-        {
-          "f": "viis",
-          "l": "viima",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Lennuk Rooma lendab kell seitse.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Lennuk",
-          "l": "lennuk",
-          "p": "S"
-        },
-        {
-          "f": "Rooma",
-          "l": "Rooma",
-          "p": "H"
-        },
-        {
-          "f": "lendab",
-          "l": "lendama",
-          "p": "V"
-        },
-        {
-          "f": "kell",
-          "l": "kell",
-          "p": "S"
-        },
-        {
-          "f": "seitse",
-          "l": "seitse",
-          "p": "N"
         },
         {
           "f": ".",
@@ -284,7 +225,7 @@
     },
     {
       "speaker": "vika",
-      "text": "„Ma olen bussis! Buss on täna väga aeglane. Ma ei tea, kas ma jõuan.“",
+      "text": "„Ma olen bussis! Ma tulen varsti.“",
       "para": 2,
       "tokens": [
         {
@@ -313,69 +254,19 @@
           "p": "Z"
         },
         {
-          "f": "Buss",
-          "l": "buss",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "täna",
-          "l": "täna",
-          "p": "D"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "aeglane",
-          "l": "aeglane",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
           "f": "Ma",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "ei",
-          "l": "ei",
+          "f": "tulen",
+          "l": "tulema",
           "p": "V"
         },
         {
-          "f": "tea",
-          "l": "teadma",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kas",
-          "l": "kas",
+          "f": "varsti",
+          "l": "varsti",
           "p": "D"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "jõuan",
-          "l": "jõudma",
-          "p": "V"
         },
         {
           "f": ".",
@@ -391,7 +282,7 @@
     },
     {
       "speaker": "liis",
-      "text": "„Me ootame sind.“",
+      "text": "„Me ootame sind lennujaamas.“",
       "para": 3,
       "tokens": [
         {
@@ -415,6 +306,15 @@
           "p": "P"
         },
         {
+          "f": "lennujaamas",
+          "l": "lennujaam",
+          "p": "S",
+          "parts": [
+            "lend",
+            "jaam"
+          ]
+        },
+        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -428,7 +328,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kell pool kuus jõuab Vika lõpuks lennujaama.",
+      "text": "Kell pool kuus tuleb Vika.",
       "para": 4,
       "tokens": [
         {
@@ -447,28 +347,14 @@
           "p": "N"
         },
         {
-          "f": "jõuab",
-          "l": "jõudma",
+          "f": "tuleb",
+          "l": "tulema",
           "p": "V"
         },
         {
           "f": "Vika",
           "l": "Vika",
           "p": "H"
-        },
-        {
-          "f": "lõpuks",
-          "l": "lõpuks",
-          "p": "D"
-        },
-        {
-          "f": "lennujaama",
-          "l": "lennujaam",
-          "p": "S",
-          "parts": [
-            "lend",
-            "jaam"
-          ]
         },
         {
           "f": ".",
@@ -479,7 +365,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tal on suur ja raske kohver.",
+      "text": "Tal on raske kott ja ta jookseb.",
       "para": 4,
       "tokens": [
         {
@@ -493,9 +379,14 @@
           "p": "V"
         },
         {
-          "f": "suur",
-          "l": "suur",
+          "f": "raske",
+          "l": "raske",
           "p": "A"
+        },
+        {
+          "f": "kott",
+          "l": "kott",
+          "p": "S"
         },
         {
           "f": "ja",
@@ -503,14 +394,14 @@
           "p": "J"
         },
         {
-          "f": "raske",
-          "l": "raske",
-          "p": "A"
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
         },
         {
-          "f": "kohver",
-          "l": "kohver",
-          "p": "S"
+          "f": "jookseb",
+          "l": "jooksma",
+          "p": "V"
         },
         {
           "f": ".",
@@ -521,7 +412,7 @@
     },
     {
       "speaker": "vika",
-      "text": "„Ma olen siin! Ma jõudsin!“",
+      "text": "„Ma olen siin!“",
       "para": 5,
       "tokens": [
         {
@@ -550,17 +441,59 @@
           "p": "Z"
         },
         {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Väga hea! Kas sul pass on?“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "jõudsin",
-          "l": "jõudma",
-          "p": "V"
+          "f": "Väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
         },
         {
           "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "sul",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "pass",
+          "l": "pass",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "?",
           "l": null,
           "p": "Z"
         },
@@ -573,13 +506,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Siis otsib Vika oma passi.",
-      "para": 6,
+      "text": "Vika otsib passi kotist.",
+      "para": 7,
       "tokens": [
         {
-          "f": "Siis",
-          "l": "siis",
-          "p": "D"
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
         },
         {
           "f": "otsib",
@@ -587,18 +520,13 @@
           "p": "V"
         },
         {
-          "f": "Vika",
-          "l": "Vika",
-          "p": "H"
-        },
-        {
-          "f": "oma",
-          "l": "oma",
-          "p": "P"
-        },
-        {
           "f": "passi",
           "l": "pass",
+          "p": "S"
+        },
+        {
+          "f": "kotist",
+          "l": "kott",
           "p": "S"
         },
         {
@@ -610,8 +538,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta otsib kotist, ta otsib kohvrist.",
-      "para": 6,
+      "text": "Ta otsib kaua.",
+      "para": 7,
       "tokens": [
         {
           "f": "Ta",
@@ -624,29 +552,9 @@
           "p": "V"
         },
         {
-          "f": "kotist",
-          "l": "kott",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "otsib",
-          "l": "otsima",
-          "p": "V"
-        },
-        {
-          "f": "kohvrist",
-          "l": "kohver",
-          "p": "S"
+          "f": "kaua",
+          "l": "kaua",
+          "p": "D"
         },
         {
           "f": ".",
@@ -658,7 +566,7 @@
     {
       "speaker": "narrator",
       "text": "Passi ei ole.",
-      "para": 6,
+      "para": 7,
       "tokens": [
         {
           "f": "Passi",
@@ -684,8 +592,8 @@
     },
     {
       "speaker": "vika",
-      "text": "„Ei! Ma kaotasin passi! Mis nüüd saab? Ma ei saa Rooma sõita!“",
-      "para": 7,
+      "text": "„Minu pass! Kus see on? Ma ei saa ju ilma passita sõita!“",
+      "para": 8,
       "tokens": [
         {
           "f": "„",
@@ -693,27 +601,12 @@
           "p": "Z"
         },
         {
-          "f": "Ei",
-          "l": "ei",
-          "p": "D"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
+          "f": "Minu",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "kaotasin",
-          "l": "kaotama",
-          "p": "V"
-        },
-        {
-          "f": "passi",
+          "f": "pass",
           "l": "pass",
           "p": "S"
         },
@@ -723,18 +616,18 @@
           "p": "Z"
         },
         {
-          "f": "Mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "nüüd",
-          "l": "nüüd",
+          "f": "Kus",
+          "l": "kus",
           "p": "D"
         },
         {
-          "f": "saab",
-          "l": "saama",
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
@@ -758,9 +651,19 @@
           "p": "V"
         },
         {
-          "f": "Rooma",
-          "l": "Rooma",
-          "p": "H"
+          "f": "ju",
+          "l": "ju",
+          "p": "D"
+        },
+        {
+          "f": "ilma",
+          "l": "ilma",
+          "p": "K"
+        },
+        {
+          "f": "passita",
+          "l": "pass",
+          "p": "S"
         },
         {
           "f": "sõita",
@@ -781,8 +684,8 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Kas sa kaotasid passi kodus või bussis?“",
-      "para": 8,
+      "text": "„Võib-olla on see kodus?“",
+      "para": 9,
       "tokens": [
         {
           "f": "„",
@@ -790,38 +693,27 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
+          "f": "Võib-olla",
+          "l": "võib-olla",
+          "p": "D",
+          "parts": [
+            "võima",
+            "-olla"
+          ]
         },
         {
-          "f": "sa",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "kaotasid",
-          "l": "kaotama",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "passi",
-          "l": "pass",
-          "p": "S"
+          "f": "see",
+          "l": "see",
+          "p": "P"
         },
         {
           "f": "kodus",
           "l": "kodu",
-          "p": "S"
-        },
-        {
-          "f": "või",
-          "l": "või",
-          "p": "J"
-        },
-        {
-          "f": "bussis",
-          "l": "buss",
           "p": "S"
         },
         {
@@ -838,11 +730,21 @@
     },
     {
       "speaker": "vika",
-      "text": "„Ma ei tea, kus see juhtus!“",
-      "para": 9,
+      "text": "„Ei! Ma võtsin selle kaasa.“",
+      "para": 10,
       "tokens": [
         {
           "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ei",
+          "l": "ei",
+          "p": "D"
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -852,37 +754,22 @@
           "p": "P"
         },
         {
-          "f": "ei",
-          "l": "ei",
+          "f": "võtsin",
+          "l": "võtma",
           "p": "V"
         },
         {
-          "f": "tea",
-          "l": "teadma",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kus",
-          "l": "kus",
-          "p": "D"
-        },
-        {
-          "f": "see",
+          "f": "selle",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "juhtus",
-          "l": "juhtuma",
-          "p": "V"
+          "f": "kaasa",
+          "l": "kaasa",
+          "p": "D"
         },
         {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -895,8 +782,8 @@
     },
     {
       "speaker": "liis",
-      "text": "„Vika, vaata veel kord kotti.“",
-      "para": 10,
+      "text": "„Vika, mis sul käes on?“",
+      "para": 11,
       "tokens": [
         {
           "f": "„",
@@ -914,27 +801,27 @@
           "p": "Z"
         },
         {
-          "f": "vaata",
-          "l": "vaatama",
-          "p": "V"
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
         },
         {
-          "f": "veel",
-          "l": "veel",
-          "p": "D"
+          "f": "sul",
+          "l": "sina",
+          "p": "P"
         },
         {
-          "f": "kord",
-          "l": "kord",
-          "p": "D"
-        },
-        {
-          "f": "kotti",
-          "l": "kott",
+          "f": "käes",
+          "l": "käsi",
           "p": "S"
         },
         {
-          "f": ".",
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "?",
           "l": null,
           "p": "Z"
         },
@@ -947,8 +834,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Vika vaatab veel kord.",
-      "para": 11,
+      "text": "Vika vaatab oma kätt.",
+      "para": 12,
       "tokens": [
         {
           "f": "Vika",
@@ -961,13 +848,13 @@
           "p": "V"
         },
         {
-          "f": "veel",
-          "l": "veel",
-          "p": "D"
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
         },
         {
-          "f": "kord",
-          "l": "kord",
+          "f": "kätt",
+          "l": "käsi",
           "p": "S"
         },
         {
@@ -979,75 +866,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ja seal pass ongi: kotis, telefoni all!",
-      "para": 11,
-      "tokens": [
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
-        },
-        {
-          "f": "pass",
-          "l": "pass",
-          "p": "S"
-        },
-        {
-          "f": "ongi",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kotis",
-          "l": "kott",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "telefoni",
-          "l": "telefon",
-          "p": "S"
-        },
-        {
-          "f": "all",
-          "l": "all",
-          "p": "K"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "vika",
-      "text": "„Mul on õnne!“",
+      "text": "Seal on telefon ja … pass.",
       "para": 12,
       "tokens": [
         {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mul",
-          "l": "mina",
-          "p": "P"
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
         },
         {
           "f": "on",
@@ -1055,25 +880,35 @@
           "p": "V"
         },
         {
-          "f": "õnne",
-          "l": "õnn",
+          "f": "telefon",
+          "l": "telefon",
           "p": "S"
         },
         {
-          "f": "!",
-          "l": null,
-          "p": "Z"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": "“",
+          "f": "…",
+          "l": "…",
+          "p": "Y"
+        },
+        {
+          "f": "pass",
+          "l": "pass",
+          "p": "S"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         }
       ]
     },
     {
-      "speaker": "liis",
-      "text": "„Jah, täna on sul õnne.“",
+      "speaker": "vika",
+      "text": "„Siin see ju on!“",
       "para": 13,
       "tokens": [
         {
@@ -1082,18 +917,18 @@
           "p": "Z"
         },
         {
-          "f": "Jah",
-          "l": "jah",
+          "f": "Siin",
+          "l": "siin",
           "p": "D"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
+          "f": "see",
+          "l": "see",
+          "p": "P"
         },
         {
-          "f": "täna",
-          "l": "täna",
+          "f": "ju",
+          "l": "ju",
           "p": "D"
         },
         {
@@ -1102,17 +937,7 @@
           "p": "V"
         },
         {
-          "f": "sul",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "õnne",
-          "l": "õnn",
-          "p": "S"
-        },
-        {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1125,17 +950,39 @@
     },
     {
       "speaker": "narrator",
-      "text": "Lõpuks istuvad nad kõik kolm ja ootavad lennukit.",
+      "text": "Kõik naeravad.",
       "para": 14,
       "tokens": [
         {
-          "f": "Lõpuks",
-          "l": "lõpuks",
+          "f": "Kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "naeravad",
+          "l": "naerma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd saavad nad Rooma sõita.",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
           "p": "D"
         },
         {
-          "f": "istuvad",
-          "l": "istuma",
+          "f": "saavad",
+          "l": "saama",
           "p": "V"
         },
         {
@@ -1144,111 +991,17 @@
           "p": "P"
         },
         {
-          "f": "kõik",
-          "l": "kõik",
-          "p": "P"
+          "f": "Rooma",
+          "l": "Rooma",
+          "p": "H"
         },
         {
-          "f": "kolm",
-          "l": "kolm",
-          "p": "N"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "ootavad",
-          "l": "ootama",
+          "f": "sõita",
+          "l": "sõitma",
           "p": "V"
         },
         {
-          "f": "lennukit",
-          "l": "lennuk",
-          "p": "S"
-        },
-        {
           "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "tanel",
-      "text": "„Mis veel täna juhtub?“",
-      "para": 15,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "veel",
-          "l": "veel",
-          "p": "D"
-        },
-        {
-          "f": "täna",
-          "l": "täna",
-          "p": "D"
-        },
-        {
-          "f": "juhtub",
-          "l": "juhtuma",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "liis",
-      "text": "„Ainult head asjad.“",
-      "para": 16,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ainult",
-          "l": "ainult",
-          "p": "D"
-        },
-        {
-          "f": "head",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": "asjad",
-          "l": "asi",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
           "l": null,
           "p": "Z"
         }
@@ -1262,70 +1015,31 @@
       "ru": "аэропорт",
       "en": "airport",
       "kind": "borrowed"
-    },
-    {
-      "form": "jõuavad",
-      "lemma": "jõudma",
-      "ru": "добираться, успевать",
-      "en": "to get to, to arrive (in time)",
-      "kind": "new"
-    },
-    {
-      "form": "lõpuks",
-      "lemma": "lõpuks",
-      "ru": "наконец",
-      "en": "finally, at last",
-      "kind": "new"
-    },
-    {
-      "form": "kaotasin",
-      "lemma": "kaotama",
-      "ru": "терять",
-      "en": "to lose",
-      "kind": "new"
-    },
-    {
-      "form": "juhtus",
-      "lemma": "juhtuma",
-      "ru": "случаться",
-      "en": "to happen",
-      "kind": "new"
-    },
-    {
-      "form": "õnne",
-      "lemma": "õnn",
-      "ru": "удача; счастье",
-      "en": "luck; happiness",
-      "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks ei ole Vika kell viis lennujaamas?",
+      "text": "Kus on Vika pass?",
       "options": [
-        "Tema buss ei sõida kiiresti.",
-        "Ta otsib kodus passi.",
-        "Ta ei leia taksot."
+        "Kodus.",
+        "Kotis.",
+        "Käes."
       ],
-      "answer": 0,
-      "explanation": "Vika sõidab bussiga ja buss on täna väga aeglane."
+      "answer": 2,
+      "explanation": "Vika otsib passi kotist, aga pass on tal käes."
     },
     {
-      "type": "truefalse",
-      "text": "Vika pass on kodus.",
+      "type": "choice",
+      "text": "Kes tuleb lennujaama viimasena?",
       "options": [
-        "õige",
-        "vale"
+        "Liis",
+        "Vika",
+        "Tanel"
       ],
       "answer": 1,
-      "explanation": "Pass on Vika kotis, telefoni all."
+      "explanation": "Liis ja Tanel on seal kell viis. Vika tuleb kell pool kuus."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0004/story.mp3",
-    "timings": "audio/0004/timings.json",
-    "version": "eb8724be13"
-  }
+  "sources": []
 }

@@ -1,6 +1,6 @@
 /**
  * The reader's progress (DESIGN.md 7), computed in the browser from the event log summary and the
- * per-text lemma counts that the Progress page carries (src/lib/progress-data.ts builds them):
+ * per-text lemma lists that the Progress page carries (src/lib/progress-data.ts builds them):
  * - Tase, the reader's level by words read, with the next threshold (7.3);
  * - the CEFR bars: for A1, A2 and B1, the lemmas met and the lemmas familiar (7.2);
  * - the history by day.
@@ -12,9 +12,8 @@ import { dayOf, type Summary } from './state';
 import type { Level } from './types';
 
 export const CEFR_LEVELS: Level[] = ['A1', 'A2', 'B1'];
-/** DESIGN.md 7.2: familiar means met at least 5 times in at least 2 different texts. */
-export const FAMILIAR_TIMES = 5;
-export const FAMILIAR_TEXTS = 2;
+/** DESIGN.md 7.2: familiar means met in at least 4 different texts, like `KNOWN_AFTER` in words.ts (4.3). */
+export const FAMILIAR_TEXTS = 4;
 /** DESIGN.md 7.2: familiar with 80% of a level's lemmas is the guide for a confident reader of that level. */
 export const CONFIDENT_SHARE = 0.8;
 
@@ -28,8 +27,8 @@ export interface ProgressData {
     string,
     {
       title: string;
-      /** Lemma index and number of occurrences in the story, in pairs: [i, n, i, n, ...]. */
-      counts: number[];
+      /** Indices of the lemmas that occur in the story, each once. */
+      lemmas: number[];
     }
   >;
 }
@@ -59,29 +58,22 @@ export interface LevelProgress {
 }
 
 /**
- * Lemmas met and familiar per level. Every counted read adds the text's occurrences again, so rereads
- * count toward "familiar" (DESIGN.md 7.2); a text counts once toward the number of different texts.
+ * Lemmas met and familiar per level (DESIGN.md 7.2). A text counts once, however often it was read.
  */
 export function cefrProgress(data: ProgressData, summary: Summary): Record<Level, LevelProgress> {
   const n = data.levels.length;
-  const encounters = new Uint32Array(n);
   const texts = new Uint16Array(n);
   for (const [id, p] of Object.entries(summary.texts)) {
-    const times = p.reads.length;
     const t = data.texts[id];
-    if (!times || !t) continue;
-    for (let k = 0; k < t.counts.length; k += 2) {
-      const i = t.counts[k]!;
-      encounters[i] += t.counts[k + 1]! * times;
-      texts[i]++;
-    }
+    if (!p.reads.length || !t) continue;
+    for (const i of t.lemmas) texts[i]++;
   }
   const out = Object.fromEntries(CEFR_LEVELS.map((l) => [l, { met: 0, familiar: 0, total: data.totals[l] }])) as Record<Level, LevelProgress>;
   for (let i = 0; i < n; i++) {
     if (!texts[i]) continue;
     const level = CEFR_LEVELS[Number(data.levels[i])]!;
     out[level].met++;
-    if (encounters[i]! >= FAMILIAR_TIMES && texts[i]! >= FAMILIAR_TEXTS) out[level].familiar++;
+    if (texts[i]! >= FAMILIAR_TEXTS) out[level].familiar++;
   }
   return out;
 }

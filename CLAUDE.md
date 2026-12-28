@@ -1,6 +1,6 @@
 # estonian-ci
 
-A public library of short graded Estonian texts with audio for comprehensible input, in the spirit of Dreaming Spanish: stories and series, dialogues and explainers on many topics, from A2 to B1. The author reads it with her husband and friends. DESIGN.md records every decision and the reason for it; BACKLOG.md holds later work. The predecessor, `estonian-constitution-ci`, is finished; its pipeline was copied here and stripped of the law and exam parts.
+A public library of short graded Estonian texts for comprehensible input (the audio is being remade, DESIGN.md 8), in the spirit of Dreaming Spanish: stories and series, dialogues and explainers on many topics, from A2 to B1. The author reads it with her husband and friends. DESIGN.md records every decision and the reason for it; BACKLOG.md holds later work. The predecessor, `estonian-constitution-ci`, is finished; its pipeline was copied here and stripped of the law and exam parts.
 
 ## Language
 
@@ -13,11 +13,11 @@ A public library of short graded Estonian texts with audio for comprehensible in
 - `content/`: everything the site is built from. The contracts are in `src/lib/types.ts`.
   - `texts/<id>.json`: one text each; `plan.json`: the planned texts of a batch;
   - `characters.json`, `series.json`, `topics.json`;
-  - `vocab/`: `base.json` (etLex A1-B1), `frequency.json` (ühendkorpus 2021 counts), `aste.json` (the Aste split), `konekeel.json` (colloquial words), `lexicon.json` (our translations of every glossed lemma).
+  - `vocab/`: `base.json` (etLex A1-B1), `frequency.json` (ühendkorpus 2021 counts), `aste.json` (the Aste split), `konekeel.json` (colloquial words), `lexicon.json` (our translations of every glossed lemma), `core.json` (the words known from the start and the familiar ones, DESIGN.md 4.3).
 - `series/<id>.md`: the memory file of a series: characters, voices, facts, what each episode told.
 - `scripts/`: importers, Aste split, checks, lemmatiser, TTS, icons. Commands are the `package.json` scripts; the lemmatiser runs as `uv run scripts/lemmatize.py`.
 - `src/`: Astro pages, Preact islands, the service worker template `src/sw.js`; `integrations/service-worker.mjs` writes `dist/sw.js` at build time.
-- `public/audio/<id>/`: `story.mp3` and `timings.json` of each text; `public/audio/voices/`: voice samples.
+- `public/audio/<id>/`: `story.mp3` and `timings.json` of each text; empty since 28.12, until the new audio is made.
 - Node 24: run `nvm use` in the project folder first, because the machine's nvm default is Node 22.
 
 ## Tasks
@@ -38,4 +38,4 @@ A public library of short graded Estonian texts with audio for comprehensible in
 
 - Commit and push only when the author asks. One exception: a daily run (docs/batch.md) commits its finished texts to the local `main`; it never pushes. Only the author pushes texts. GitHub Pages deploys `main` through `.github/workflows/deploy.yml`.
 - Commits use the repo-local identity `Anna Lapina <alapina@outlook.com>`. The machine's global git email is a work address and stays out of this repository; after a fresh clone, set `git config user.name` and `user.email` before the first commit.
-- Text audio in `public/audio/<id>/` is committed together with its batch. Regenerate an MP3 only when its text changed: every version stays in git history (DESIGN.md 8).
+- When texts have audio again, `public/audio/<id>/` is committed together with its batch. Regenerate an MP3 only when its text changed: every version stays in git history (DESIGN.md 8).

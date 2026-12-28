@@ -318,15 +318,13 @@ h2 {
 }
 
 .new-words ul,
-.other-words ul,
 .sources ul {
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
-.new-words li,
-.other-words li {
+.new-words li {
   padding: 0.2rem 0;
 }
 
@@ -340,16 +338,6 @@ h2 {
 }
 
 .sep {
-  color: var(--muted);
-}
-
-.other-words {
-  margin-top: 1rem;
-  font-size: 0.95rem;
-}
-
-.other-words summary {
-  cursor: pointer;
   color: var(--muted);
 }
 

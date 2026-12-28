@@ -1,6 +1,6 @@
 {
   "id": "0024",
-  "title": "Vale suurus",
+  "title": "Liiga väike kott",
   "format": "dialogue",
   "aste": 1,
   "topics": [
@@ -69,7 +69,7 @@
     },
     {
       "speaker": "martin",
-      "text": "„Tere! Ma ostsin eile siit kampsuni, aga suurus on vale. Kas ma saan selle ära vahetada?“",
+      "text": "„Tere! Ma ostsin siit eile koti. Aga see on liiga väike.“",
       "para": 1,
       "tokens": [
         {
@@ -98,266 +98,19 @@
           "p": "V"
         },
         {
-          "f": "eile",
-          "l": "eile",
-          "p": "D"
-        },
-        {
           "f": "siit",
           "l": "siit",
           "p": "D"
         },
         {
-          "f": "kampsuni",
-          "l": "kampsun",
+          "f": "eile",
+          "l": "eile",
+          "p": "D"
+        },
+        {
+          "f": "koti",
+          "l": "kott",
           "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "suurus",
-          "l": "suurus",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "vale",
-          "l": "vale",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "saan",
-          "l": "saama",
-          "p": "V"
-        },
-        {
-          "f": "selle",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "ära",
-          "l": "ära",
-          "p": "D"
-        },
-        {
-          "f": "vahetada",
-          "l": "vahetama",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "myyja",
-      "text": "„Muidugi, me vahetame. Kas teil tšekk on?“",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Muidugi",
-          "l": "muidugi",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "me",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "vahetame",
-          "l": "vahetama",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "teil",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "tšekk",
-          "l": "tšekk",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Jah, siin.“",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Jah",
-          "l": "jah",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "myyja",
-      "text": "„Aitäh. Mis suurust te kannate?“",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Aitäh",
-          "l": "aitäh",
-          "p": "I"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "suurust",
-          "l": "suurus",
-          "p": "S"
-        },
-        {
-          "f": "te",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "kannate",
-          "l": "kandma",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Viiskümmend. Aga see siin on nelikümmend kuus.“",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Viiskümmend",
-          "l": "viiskümmend",
-          "p": "N",
-          "parts": [
-            "viis",
-            "kümmend"
-          ]
         },
         {
           "f": ".",
@@ -375,28 +128,19 @@
           "p": "P"
         },
         {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
           "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "nelikümmend",
-          "l": "nelikümmend",
-          "p": "N",
-          "parts": [
-            "neli",
-            "kümmend"
-          ]
+          "f": "liiga",
+          "l": "liiga",
+          "p": "D"
         },
         {
-          "f": "kuus",
-          "l": "kuus",
-          "p": "N"
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
         },
         {
           "f": ".",
@@ -412,8 +156,112 @@
     },
     {
       "speaker": "myyja",
-      "text": "„Kas te ei proovinud seda eile?“",
-      "para": 6,
+      "text": "„Kas kott on kohe täis?“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "kott",
+          "l": "kott",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kohe",
+          "l": "kohe",
+          "p": "D"
+        },
+        {
+          "f": "täis",
+          "l": "täis",
+          "p": "A"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "martin",
+      "text": "„Jah. Minu arvuti ei lähe sisse.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "arvuti",
+          "l": "arvuti",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "lähe",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "sisse",
+          "l": "sisse",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "myyja",
+      "text": "„Kas te eile ei proovinud?“",
+      "para": 4,
       "tokens": [
         {
           "f": "„",
@@ -431,6 +279,11 @@
           "p": "P"
         },
         {
+          "f": "eile",
+          "l": "eile",
+          "p": "D"
+        },
+        {
           "f": "ei",
           "l": "ei",
           "p": "V"
@@ -442,16 +295,6 @@
           "alt": [
             "proovinud"
           ]
-        },
-        {
-          "f": "seda",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "eile",
-          "l": "eile",
-          "p": "D"
         },
         {
           "f": "?",
@@ -467,8 +310,8 @@
     },
     {
       "speaker": "martin",
-      "text": "„Nojah, ei proovinud. Mul oli kiire.“",
-      "para": 7,
+      "text": "„Ei. Mul ei olnud aega.“",
+      "para": 5,
       "tokens": [
         {
           "f": "„",
@@ -476,31 +319,9 @@
           "p": "Z"
         },
         {
-          "f": "Nojah",
-          "l": "nojah",
-          "p": "I",
-          "parts": [
-            "no",
-            "jah"
-          ]
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ei",
+          "f": "Ei",
           "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "proovinud",
-          "l": "proovima",
-          "p": "V",
-          "alt": [
-            "proovinud"
-          ]
+          "p": "D"
         },
         {
           "f": ".",
@@ -513,285 +334,48 @@
           "p": "P"
         },
         {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kiire",
-          "l": "kiire",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "myyja",
-      "text": "„Üks hetk… Sinist teie suuruses enam ei ole. On ainult roheline.“",
-      "para": 8,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "hetk",
-          "l": "hetk",
-          "p": "S"
-        },
-        {
-          "f": "…",
-          "l": "…",
-          "p": "Y"
-        },
-        {
-          "f": "Sinist",
-          "l": "Sinist",
-          "p": "H"
-        },
-        {
-          "f": "teie",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "suuruses",
-          "l": "suurus",
-          "p": "S"
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
           "f": "ei",
           "l": "ei",
           "p": "V"
         },
         {
-          "f": "ole",
+          "f": "olnud",
           "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "On",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "ainult",
-          "l": "ainult",
-          "p": "D"
-        },
-        {
-          "f": "roheline",
-          "l": "roheline",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Mis jama! Mulle meeldib just sinine. Kas muud valikut ei ole?“",
-      "para": 9,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "jama",
-          "l": "jama",
-          "p": "S"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mulle",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "meeldib",
-          "l": "meeldima",
-          "p": "V"
-        },
-        {
-          "f": "just",
-          "l": "just",
-          "p": "D"
-        },
-        {
-          "f": "sinine",
-          "l": "sinine",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "muud",
-          "l": "muu",
-          "p": "P"
-        },
-        {
-          "f": "valikut",
-          "l": "valik",
-          "p": "S"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "myyja",
-      "text": "„Praegu mitte. Aga proovige rohelist!“",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Praegu",
-          "l": "praegu",
-          "p": "D"
-        },
-        {
-          "f": "mitte",
-          "l": "mitte",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "proovige",
-          "l": "proovima",
-          "p": "V"
-        },
-        {
-          "f": "rohelist",
-          "l": "roheline",
-          "p": "A"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Nojah, ma proovin. Kas materjal on sama?“",
-      "para": 11,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Nojah",
-          "l": "nojah",
-          "p": "I",
-          "parts": [
-            "no",
-            "jah"
+          "p": "V",
+          "alt": [
+            "olnud"
           ]
         },
         {
-          "f": ",",
+          "f": "aega",
+          "l": "aeg",
+          "p": "S"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "myyja",
+      "text": "„Vaatame. Siin on üks suurem kott. See on punane.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "proovin",
-          "l": "proovima",
+          "f": "Vaatame",
+          "l": "vaatama",
           "p": "V"
         },
         {
@@ -800,14 +384,9 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
-          "l": "kas",
+          "f": "Siin",
+          "l": "siin",
           "p": "D"
-        },
-        {
-          "f": "materjal",
-          "l": "materjal",
-          "p": "S"
         },
         {
           "f": "on",
@@ -815,45 +394,21 @@
           "p": "V"
         },
         {
-          "f": "sama",
-          "l": "sama",
+          "f": "üks",
+          "l": "üks",
           "p": "P"
         },
         {
-          "f": "?",
-          "l": null,
-          "p": "Z"
+          "f": "suurem",
+          "l": "suurem",
+          "p": "C",
+          "alt": [
+            "suur"
+          ]
         },
         {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "myyja",
-      "text": "„Täpselt sama materjal. See on soe ja kerge.“",
-      "para": 12,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Täpselt",
-          "l": "täpselt",
-          "p": "D"
-        },
-        {
-          "f": "sama",
-          "l": "sama",
-          "p": "P"
-        },
-        {
-          "f": "materjal",
-          "l": "materjal",
+          "f": "kott",
+          "l": "kott",
           "p": "S"
         },
         {
@@ -872,18 +427,8 @@
           "p": "V"
         },
         {
-          "f": "soe",
-          "l": "soe",
-          "p": "A"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kerge",
-          "l": "kerge",
+          "f": "punane",
+          "l": "punane",
           "p": "A"
         },
         {
@@ -900,8 +445,8 @@
     },
     {
       "speaker": "martin",
-      "text": "„Oi, see on päris mugav! Ja kui palju see maksab?“",
-      "para": 13,
+      "text": "„Punane mulle ei meeldi. Kas teil musta ei ole?“",
+      "para": 7,
       "tokens": [
         {
           "f": "„",
@@ -909,19 +454,111 @@
           "p": "Z"
         },
         {
-          "f": "Oi",
-          "l": "oi",
-          "p": "I"
+          "f": "Punane",
+          "l": "Punane",
+          "p": "H"
         },
         {
-          "f": ",",
+          "f": "mulle",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "meeldi",
+          "l": "meeldima",
+          "p": "V"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "see",
-          "l": "see",
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "teil",
+          "l": "sina",
           "p": "P"
+        },
+        {
+          "f": "musta",
+          "l": "must",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "myyja",
+      "text": "„Musta ei ole enam. Aga siin on sinine kott.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Musta",
+          "l": "Must",
+          "p": "H"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
         },
         {
           "f": "on",
@@ -929,17 +566,183 @@
           "p": "V"
         },
         {
-          "f": "päris",
-          "l": "päris",
-          "p": "D"
+          "f": "sinine",
+          "l": "sinine",
+          "p": "A"
         },
         {
-          "f": "mugav",
-          "l": "mugav",
+          "f": "kott",
+          "l": "kott",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "martin",
+      "text": "„Sinine on ilus! Kas ma võin proovida?“",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sinine",
+          "l": "sinine",
+          "p": "A"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ilus",
+          "l": "ilus",
           "p": "A"
         },
         {
           "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "võin",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "proovida",
+          "l": "proovima",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "myyja",
+      "text": "„Muidugi. Siin on minu arvuti.“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Muidugi",
+          "l": "muidugi",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "arvuti",
+          "l": "arvuti",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "martin",
+      "text": "„Arvuti läheb sisse! Raamat ka. Ja leib läheb ka sisse!“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Arvuti",
+          "l": "arvuti",
+          "p": "S"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "sisse",
+          "l": "sisse",
+          "p": "D"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Raamat",
+          "l": "raamat",
+          "p": "S"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -949,7 +752,111 @@
           "p": "J"
         },
         {
-          "f": "kui",
+          "f": "leib",
+          "l": "leib",
+          "p": "S"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "sisse",
+          "l": "sisse",
+          "p": "D"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "myyja",
+      "text": "„Leib?“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Leib",
+          "l": "leib",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "martin",
+      "text": "„Jah. Me unustame alati leiva. Kui palju see kott maksab?“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "unustame",
+          "l": "unustama",
+          "p": "V"
+        },
+        {
+          "f": "alati",
+          "l": "alati",
+          "p": "D"
+        },
+        {
+          "f": "leiva",
+          "l": "leib",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kui",
           "l": "kui",
           "p": "J"
         },
@@ -962,6 +869,11 @@
           "f": "see",
           "l": "see",
           "p": "P"
+        },
+        {
+          "f": "kott",
+          "l": "kott",
+          "p": "S"
         },
         {
           "f": "maksab",
@@ -982,7 +894,7 @@
     },
     {
       "speaker": "myyja",
-      "text": "„Praegune hind on nelikümmend eurot. See on kakskümmend protsenti vähem kui eile.“",
+      "text": "„Nelikümmend eurot. Eile maksis see viiskümmend.“",
       "para": 14,
       "tokens": [
         {
@@ -991,22 +903,7 @@
           "p": "Z"
         },
         {
-          "f": "Praegune",
-          "l": "praegune",
-          "p": "A"
-        },
-        {
-          "f": "hind",
-          "l": "hind",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "nelikümmend",
+          "f": "Nelikümmend",
           "l": "nelikümmend",
           "p": "N",
           "parts": [
@@ -1025,43 +922,28 @@
           "p": "Z"
         },
         {
-          "f": "See",
+          "f": "Eile",
+          "l": "eile",
+          "p": "D"
+        },
+        {
+          "f": "maksis",
+          "l": "maksma",
+          "p": "V"
+        },
+        {
+          "f": "see",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kakskümmend",
-          "l": "kakskümmend",
+          "f": "viiskümmend",
+          "l": "viiskümmend",
           "p": "N",
           "parts": [
-            "kaks",
+            "viis",
             "kümmend"
           ]
-        },
-        {
-          "f": "protsenti",
-          "l": "protsent",
-          "p": "S"
-        },
-        {
-          "f": "vähem",
-          "l": "vähem",
-          "p": "D"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "eile",
-          "l": "eile",
-          "p": "D"
         },
         {
           "f": ".",
@@ -1077,7 +959,7 @@
     },
     {
       "speaker": "martin",
-      "text": "„Kakskümmend protsenti! Eile maksin ma viiskümmend eurot.“",
+      "text": "„Minu väike kott maksis eile ka viiskümmend eurot.“",
       "para": 15,
       "tokens": [
         {
@@ -1086,38 +968,34 @@
           "p": "Z"
         },
         {
-          "f": "Kakskümmend",
-          "l": "kakskümmend",
-          "p": "N",
-          "parts": [
-            "kaks",
-            "kümmend"
-          ]
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": "protsenti",
-          "l": "protsent",
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "kott",
+          "l": "kott",
           "p": "S"
         },
         {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Eile",
-          "l": "eile",
-          "p": "D"
-        },
-        {
-          "f": "maksin",
+          "f": "maksis",
           "l": "maksma",
           "p": "V"
         },
         {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
+          "f": "eile",
+          "l": "eile",
+          "p": "D"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
         },
         {
           "f": "viiskümmend",
@@ -1199,11 +1077,51 @@
     },
     {
       "speaker": "martin",
-      "text": "„Väga tore! Praegune hind meeldib mulle rohkem.“",
+      "text": "„Suur kott maksab vähem kui väike kott? Väga hea pood!“",
       "para": 17,
       "tokens": [
         {
           "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "kott",
+          "l": "kott",
+          "p": "S"
+        },
+        {
+          "f": "maksab",
+          "l": "maksma",
+          "p": "V"
+        },
+        {
+          "f": "vähem",
+          "l": "vähem",
+          "p": "D"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "kott",
+          "l": "kott",
+          "p": "S"
+        },
+        {
+          "f": "?",
           "l": null,
           "p": "Z"
         },
@@ -1213,42 +1131,17 @@
           "p": "D"
         },
         {
-          "f": "tore",
-          "l": "tore",
+          "f": "hea",
+          "l": "hea",
           "p": "A"
         },
         {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Praegune",
-          "l": "praegune",
-          "p": "A"
-        },
-        {
-          "f": "hind",
-          "l": "hind",
+          "f": "pood",
+          "l": "pood",
           "p": "S"
         },
         {
-          "f": "meeldib",
-          "l": "meeldima",
-          "p": "V"
-        },
-        {
-          "f": "mulle",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "rohkem",
-          "l": "rohkem",
-          "p": "D"
-        },
-        {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1261,11 +1154,26 @@
     },
     {
       "speaker": "myyja",
-      "text": "„Ja roheline värv?“",
+      "text": "„Tulge jälle! Ja järgmine kord proovige enne!“",
       "para": 18,
       "tokens": [
         {
           "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tulge",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "jälle",
+          "l": "jälle",
+          "p": "D"
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1275,45 +1183,23 @@
           "p": "J"
         },
         {
-          "f": "roheline",
-          "l": "roheline",
+          "f": "järgmine",
+          "l": "järgmine",
           "p": "A"
         },
         {
-          "f": "värv",
-          "l": "värv",
+          "f": "kord",
+          "l": "kord",
           "p": "S"
         },
         {
-          "f": "?",
-          "l": null,
-          "p": "Z"
+          "f": "proovige",
+          "l": "proovima",
+          "p": "V"
         },
         {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„See ka! Enne oli jama, aga nüüd on kõik hästi.“",
-      "para": 19,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
+          "f": "enne",
+          "l": "enne",
           "p": "D"
         },
         {
@@ -1322,56 +1208,6 @@
           "p": "Z"
         },
         {
-          "f": "Enne",
-          "l": "enne",
-          "p": "D"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "jama",
-          "l": "jama",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "nüüd",
-          "l": "nüüd",
-          "p": "D"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kõik",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": "hästi",
-          "l": "hästi",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
           "f": "“",
           "l": null,
           "p": "Z"
@@ -1379,109 +1215,40 @@
       ]
     }
   ],
-  "newWords": [
-    {
-      "form": "kampsuni",
-      "lemma": "kampsun",
-      "ru": "свитер, кофта",
-      "en": "sweater",
-      "kind": "extra"
-    },
-    {
-      "form": "suurus",
-      "lemma": "suurus",
-      "ru": "размер",
-      "en": "size",
-      "kind": "new"
-    },
-    {
-      "form": "vahetada",
-      "lemma": "vahetama",
-      "ru": "менять, обменивать",
-      "en": "to exchange",
-      "kind": "new"
-    },
-    {
-      "form": "tšekk",
-      "lemma": "tšekk",
-      "ru": "чек",
-      "en": "receipt",
-      "kind": "extra"
-    },
-    {
-      "form": "Nojah",
-      "lemma": "nojah",
-      "ru": "ну да",
-      "en": "well, yeah",
-      "kind": "colloquial"
-    },
-    {
-      "form": "jama",
-      "lemma": "jama",
-      "ru": "ерунда; неприятность",
-      "en": "nonsense; trouble",
-      "kind": "colloquial"
-    },
-    {
-      "form": "materjal",
-      "lemma": "materjal",
-      "ru": "материал",
-      "en": "material",
-      "kind": "new"
-    },
-    {
-      "form": "Praegune",
-      "lemma": "praegune",
-      "ru": "нынешний, текущий",
-      "en": "current, present",
-      "kind": "new"
-    },
-    {
-      "form": "protsenti",
-      "lemma": "protsent",
-      "ru": "процент",
-      "en": "per cent",
-      "kind": "new"
-    }
-  ],
+  "newWords": [],
   "questions": [
     {
       "type": "choice",
       "text": "Miks tuleb Martin poodi tagasi?",
       "options": [
-        "Tema uus kampsun on katki.",
-        "Ta tahab osta teist kampsunit õele.",
-        "Tema uus kampsun on liiga väike."
+        "Kott ei ole ilus.",
+        "Arvuti ei lähe kotti.",
+        "Ta unustas poodi leiva."
       ],
-      "answer": 2,
-      "explanation": "Martin kannab suurust viiskümmend, aga see kampsun on nelikümmend kuus."
+      "answer": 1,
+      "explanation": "Martin ostis eile liiga väikese koti."
     },
     {
       "type": "choice",
-      "text": "Miks võtab Martin rohelise kampsuni?",
+      "text": "Millise koti ta võtab?",
       "options": [
-        "Sinine on talle liiga kallis.",
-        "Sinist õiges suuruses ei ole.",
-        "Roheline on tema lemmikvärv."
+        "Musta.",
+        "Punase.",
+        "Sinise."
       ],
-      "answer": 1,
-      "explanation": "Martin tahab sinist, aga tema suuruses on poes ainult roheline kampsun."
+      "answer": 2,
+      "explanation": "Punane kott talle ei meeldi ja musta ei ole."
     },
     {
       "type": "truefalse",
-      "text": "Martin maksab poes raha juurde.",
+      "text": "Martin saab raha tagasi.",
       "options": [
         "õige",
         "vale"
       ],
-      "answer": 1,
-      "explanation": "Uus kampsun on odavam. Pood annab Martinile kümme eurot tagasi."
+      "answer": 0,
+      "explanation": "Suur kott maksab nelikümmend eurot, väike kott maksis viiskümmend."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0024/story.mp3",
-    "timings": "audio/0024/timings.json",
-    "version": "ae6e6b9b18"
-  }
+  "sources": []
 }

@@ -6,10 +6,10 @@
 import type {
   AsteFile,
   BaseFile,
+  CoreFile,
   KonekeelFile,
   KonekeelWord,
   Level,
-  PlanEntry,
   TextEntry,
   Token,
 } from './types';
@@ -93,9 +93,10 @@ export interface VocabData {
   base: BaseFile;
   aste: AsteFile;
   konekeel: KonekeelFile;
+  core: CoreFile;
 }
 
-/** What a text introduces, from the text itself or, before it is written, from its plan entry. */
+/** What a text introduces. */
 export interface Introduction {
   id: string;
   aste: number;
@@ -110,33 +111,82 @@ export function introductionOf(text: TextEntry): Introduction {
   return { id: text.id, aste: text.aste, newWords: of('new'), borrowed: of('borrowed'), colloquial: of('colloquial') };
 }
 
-export function introductionOfPlan(entry: PlanEntry): Introduction {
-  const lower = (xs: string[]) => xs.map((x) => x.toLowerCase());
-  return {
-    id: entry.id,
-    aste: entry.aste,
-    newWords: lower(entry.newWords),
-    borrowed: lower(entry.borrowed),
-    colloquial: lower(entry.colloquial),
-  };
+/** A word counts as known once the reader has met it in this many texts (DESIGN.md 4.3). */
+export const KNOWN_AFTER = 4;
+
+/** Multiword lemmas ("aru saama") among the glossary lines of the texts. */
+export const phrasesOf = (texts: TextEntry[]): string[] => [
+  ...new Set(texts.flatMap((t) => t.newWords.map((w) => w.lemma.toLowerCase())).filter((l) => l.includes(' '))),
+];
+
+/** Lower-case lemma → in how many texts before `id` (lower ids) the story uses it. */
+export function metBefore(id: string, texts: TextEntry[], konekeel: Map<string, KonekeelWord>): Map<string, number> {
+  const met = new Map<string, number>();
+  const phrases = phrasesOf(texts);
+  for (const text of texts) {
+    if (text.id >= id) continue;
+    const tokens = storyTokens(text);
+    const lemmas = new Set(tokens.filter(isWord).flatMap((t) => [...lemmasOf(t), konekeelOf(t, konekeel)?.lemma ?? '']));
+    for (const p of phrases) if (countOccurrences(p, tokens) > 0) lemmas.add(p);
+    lemmas.delete('');
+    for (const l of lemmas) met.set(l, (met.get(l) ?? 0) + 1);
+  }
+  return met;
 }
 
 /**
- * Lemmas a text of Aste `aste` and id `id` counts as known (DESIGN.md 4.1, 4.4): every A1 lemma, the
- * lemmas of Aste 1 to aste-1, the planned words of earlier texts of Aste up to `aste`, and the borrowed
- * and colloquial words of every earlier text. "Earlier" means a lower id. The text's own glossed words
- * are added by the caller.
+ * Lemmas a text counts as known (DESIGN.md 4.3): the core words, and every word the reader has met in
+ * at least KNOWN_AFTER earlier texts. The Aste of a word does not matter here.
  */
-export function knownLemmas(id: string, aste: number, vocab: VocabData, earlier: Introduction[]): Set<string> {
-  const known = new Set<string>();
-  for (const l of vocab.base.lemmas) if (l.level === 'A1') known.add(l.lemma.toLowerCase());
-  for (const s of vocab.aste.steps) if (s.aste < aste) for (const l of s.lemmas) known.add(l);
-  for (const e of earlier) {
-    if (e.id >= id) continue;
-    if (e.aste <= aste) for (const l of e.newWords) known.add(l);
-    for (const l of [...e.borrowed, ...e.colloquial]) known.add(l);
-  }
+export function knownLemmas(met: Map<string, number>, core: CoreFile): Set<string> {
+  const known = new Set(core.core);
+  for (const [l, n] of met) if (n >= KNOWN_AFTER) known.add(l);
   return known;
+}
+
+/** Words that take no new-word place although they are glossed. An A1 word outside the core does take one. */
+export const isFamiliar = (lemma: string, core: CoreFile): boolean => core.familiar.includes(lemma);
+
+/**
+ * The words of a story that are not known, apart from the text's own glossary lines. `glossed` holds the
+ * lemmas that earlier texts glossed. A word in it is still being learned; the others have no gloss anywhere.
+ * An unknown compound without a line of its own stands for its unknown parts ("toidupood" → "toit").
+ */
+export function unknownWords(
+  text: TextEntry,
+  known: Set<string>,
+  names: Set<string>,
+  glossed: Set<string>,
+  konekeel: Map<string, KonekeelWord>,
+): { learning: { lemma: string; form: string }[]; missing: Token[] } {
+  const tokens = storyTokens(text);
+  const own = new Set(text.newWords.map((w) => w.lemma.toLowerCase()));
+  const inPhrase = (t: Token, lemma: string) => seqOf(lemma).some((x) => lemmasOf(t).includes(x) || t.f.toLowerCase() === x);
+  const phrases = [...own, ...glossed].filter((l) => l.includes(' ') && countOccurrences(l, tokens) > 0);
+  const learning = new Map<string, string>();
+  const missing: Token[] = [];
+  for (const t of tokens) {
+    if (!isWord(t) || names.has(t.f.toLowerCase()) || lemmasOf(t).some((l) => names.has(l)) || isKnown(t, known)) continue;
+    const keys = [...lemmasOf(t), t.f.toLowerCase(), konekeelOf(t, konekeel)?.lemma ?? ''].filter(Boolean);
+    if (keys.some((k) => own.has(k))) continue;
+    const phrase = phrases.find((p) => inPhrase(t, p));
+    if (phrase) {
+      if (!own.has(phrase) && !known.has(phrase) && !learning.has(phrase)) learning.set(phrase, t.f);
+      continue;
+    }
+    const key = keys.find((k) => glossed.has(k));
+    if (key) {
+      if (!learning.has(key)) learning.set(key, t.f);
+      continue;
+    }
+    const parts = (t.parts ?? []).map((p) => p.toLowerCase()).filter((p) => ![known, own].some((set) => set.has(p) || set.has(`${p}d`) || set.has(`${p}ud`)));
+    if (t.parts?.length && parts.every((p) => glossed.has(p))) {
+      for (const p of parts) if (!learning.has(p)) learning.set(p, t.f);
+      continue;
+    }
+    missing.push(t);
+  }
+  return { learning: [...learning].map(([lemma, form]) => ({ lemma, form })), missing };
 }
 
 /**
@@ -202,34 +252,34 @@ export function contentHash(text: TextEntry): string {
 /** True when the text has a review and has not changed since. */
 export const isReviewed = (text: TextEntry): boolean => !!text.review && text.review.hash === contentHash(text);
 
-/** The curve of DESIGN.md 4.2. */
+/** The curve of DESIGN.md 4.2: the same length at every Aste for now, whatever the format. */
 export interface CurveRow {
   length: [number, number];
-  newWords: [number, number];
   grammar: string;
 }
 
 export function curveFor(aste: number): CurveRow {
-  if (aste <= 1) return { length: [120, 200], newWords: [5, 6], grammar: 'present tense, simple sentences' };
-  if (aste <= 3) return { length: [200, 300], newWords: [6, 8], grammar: 'past tense, clauses with et, kui' };
-  if (aste <= 5) return { length: [300, 400], newWords: [7, 8], grammar: 'impersonal -takse/-ti, peab, võib, conditional -ks' };
-  if (aste <= 7) return { length: [400, 500], newWords: [8, 10], grammar: 'complex sentences, -des, -mata' };
-  return { length: [500, 700], newWords: [8, 10], grammar: 'freer' };
+  if (aste <= 0) return { length: [100, 130], grammar: 'present tense, one short main clause a sentence, now and then with sest or kui' };
+  const length: [number, number] = [120, 180];
+  if (aste === 1) return { length, grammar: 'present tense, simple past for facts and memories, short clauses' };
+  if (aste <= 3) return { length, grammar: 'past tense, clauses with et, kui, kes, mis' };
+  if (aste <= 5) return { length, grammar: 'impersonal -takse/-ti, peab, võib, conditional -ks' };
+  if (aste <= 7) return { length, grammar: 'complex sentences, -des, -mata' };
+  return { length, grammar: 'freer' };
 }
 
-/**
- * Length range of a format within its Aste (DESIGN.md 3.2): dialogues take the lower 60% of the
- * range, stories the middle 60%, explainers the upper 60%, so neighbouring formats overlap.
- */
-export function lengthFor(aste: number, format: TextEntry['format']): [number, number] {
-  const [a, b] = curveFor(aste).length;
-  const w = b - a;
-  const r = (x: number) => Math.round(x);
-  if (format === 'dialogue') return [a, r(a + 0.6 * w)];
-  if (format === 'explainer') return [r(a + 0.4 * w), b];
-  return [r(a + 0.2 * w), r(a + 0.8 * w)];
+/** New words of a text: every glossary line except the familiar words (DESIGN.md 4.2). */
+export function newWordLimit(aste: number, words: number): number {
+  if (aste <= 0) return 1;
+  return words <= 150 ? 2 : words <= 200 ? 3 : 4;
 }
+
+/** Every word a reader may have to look up: the text's own glossary and the words still being learned. */
+export const glossLimit = (words: number): number => Math.max(4, Math.floor(words * 0.04));
+
+/** One text in every this many has no new words at all (DESIGN.md 4.2). */
+export const REST_EVERY = 3;
 
 export const MAX_BORROWED = 2;
-export const MAX_COLLOQUIAL = 3;
-export const UNKNOWN_SHARE = 0.02;
+/** A new or borrowed word occurs this often in the story that introduces it; a colloquial one twice. */
+export const MIN_OCCURRENCES = 3;

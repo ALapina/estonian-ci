@@ -1,6 +1,6 @@
 // The Progress page (DESIGN.md 7, 9.4): Tase and words read, the CEFR bars, and the history by day with a
 // tick on the days that reached the daily goal (7.5). The goal bar itself is its own island above this one.
-// Everything is computed from the reader's event log and the per-text lemma counts that the page carries
+// Everything is computed from the reader's event log and the per-text lemma lists that the page carries
 // as JSON (#progress-data), so the page works offline once cached.
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { LOCALES, num, TASE, tr, ui, type Lang } from '../lib/i18n';

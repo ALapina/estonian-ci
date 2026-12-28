@@ -1,32 +1,34 @@
 // Checks for texts (DESIGN.md 6.1).
 //   pnpm check [id...]     blocking checks for the given texts (default: every text); exit 1 on failure
-//   pnpm check --report    course report: how often each Aste's introduced words occur in that Aste
+//   pnpm check --report    course report: the introduced words that have not reached 4 texts yet
+//   pnpm check --learning <id>   the words still being learned before this text, the best ones to repeat
 // Texts must be annotated first: uv run scripts/lemmatize.py --texts <id...>
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import type { AsteFile, BaseFile, Character, KonekeelFile, Plan, Series, TextEntry, Topic } from '../src/lib/types';
+import type { AsteFile, BaseFile, Character, CoreFile, KonekeelFile, Plan, Series, TextEntry, Topic } from '../src/lib/types';
 import { FORMATS } from '../src/lib/types';
 import {
   asteIndex,
   contentHash,
   countOccurrences,
   curveFor,
+  glossLimit,
   introductionOf,
-  introductionOfPlan,
-  isKnown,
-  isWord,
+  isFamiliar,
+  KNOWN_AFTER,
   knownLemmas,
   konekeelIndex,
   konekeelOf,
   lemmasOf,
-  lengthFor,
   levelIndex,
   MAX_BORROWED,
-  MAX_COLLOQUIAL,
+  metBefore,
+  MIN_OCCURRENCES,
+  newWordLimit,
+  REST_EVERY,
   storyTokens,
-  UNKNOWN_SHARE,
+  unknownWords,
   wordCount,
-  type Introduction,
   type VocabData,
 } from '../src/lib/words';
 
@@ -38,6 +40,7 @@ const vocab: VocabData = {
   base: read<BaseFile>('content/vocab/base.json'),
   aste: read<AsteFile>('content/vocab/aste.json'),
   konekeel: read<KonekeelFile>('content/vocab/konekeel.json'),
+  core: read<CoreFile>('content/vocab/core.json'),
 };
 const characters = read<Record<string, Character>>('content/characters.json');
 const topics = new Set(read<Topic[]>('content/topics.json').map((t) => t.id));
@@ -51,13 +54,12 @@ const astes = asteIndex(vocab.aste);
 const levels = levelIndex(vocab.base);
 const kk = konekeelIndex(vocab.konekeel);
 
-/** Introductions of every written text, and of every planned text that is not written yet. */
-const introductions: Introduction[] = [
-  ...texts.map(introductionOf),
-  ...plan.entries.filter((e) => !texts.some((t) => t.id === e.id)).map(introductionOfPlan),
-];
+/** The texts up to this id were rewritten on 28.12.2026 and no longer follow the words of their plan entries (DESIGN.md 14). */
+const REWRITTEN = '0034';
 
-const sameSet = (a: string[], b: string[]) => a.length === b.length && [...a].sort().join('|') === [...b].sort().join('|');
+/** Lemmas glossed by the texts before `id`. */
+const glossedBefore = (id: string): Set<string> =>
+  new Set(texts.filter((t) => t.id < id).flatMap((t) => t.newWords.map((w) => w.lemma.toLowerCase())));
 
 /** Longest run of words a question shares with the story, for the paraphrase warning. */
 function sharedRun(question: string, story: string): number {
@@ -81,7 +83,7 @@ function checkText(text: TextEntry): { errors: string[]; warnings: string[] } {
   // Metadata
   if (!text.title?.trim()) errors.push('no title');
   if (!FORMATS.includes(text.format)) errors.push(`format "${text.format}" is not one of ${FORMATS.join(', ')}`);
-  if (!Number.isInteger(text.aste) || text.aste < 1 || text.aste > 20) errors.push(`aste ${text.aste} is not 1-20`);
+  if (!Number.isInteger(text.aste) || text.aste < 0 || text.aste > 20) errors.push(`aste ${text.aste} is not 0-20`);
   if (!text.topics?.length) errors.push('no topics');
   for (const t of text.topics ?? []) if (!topics.has(t)) errors.push(`unknown topic "${t}" (content/topics.json)`);
   if (text.series && !series.has(text.series.id)) errors.push(`unknown series "${text.series.id}" (content/series.json)`);
@@ -94,10 +96,10 @@ function checkText(text: TextEntry): { errors: string[]; warnings: string[] } {
   }
   const story = storyTokens(text);
 
-  // Length within the curve for its Aste and format
+  // Length within the curve for its Aste
   const words = wordCount(text);
-  const [min, max] = lengthFor(text.aste, text.format);
-  if (words < min || words > max) errors.push(`story has ${words} words; a ${text.format} of Aste ${text.aste} has ${min}-${max}`);
+  const [min, max] = curveFor(text.aste).length;
+  if (words < min || words > max) errors.push(`story has ${words} words; a text of Aste ${text.aste} has ${min}-${max}`);
 
   // Glossary lines
   const glossed = new Map(text.newWords.map((w) => [w.lemma.toLowerCase(), w]));
@@ -107,76 +109,77 @@ function checkText(text: TextEntry): { errors: string[]; warnings: string[] } {
   }
   if (glossed.size !== text.newWords.length) errors.push('a lemma is glossed twice');
 
-  // Planned words: new (own Aste), borrowed (later Aste), colloquial (kõnekeel list)
+  // Words of this text: new (own Aste or an earlier one), borrowed (later Aste), colloquial (kõnekeel list), extra
   const own = introductionOf(text);
-  const [nMin, nMax] = curveFor(text.aste).newWords;
-  const planned = own.newWords.length + own.borrowed.length;
-  if (planned < nMin || planned > nMax) {
-    errors.push(`${own.newWords.length} new + ${own.borrowed.length} borrowed words; Aste ${text.aste} plans ${nMin}-${nMax}`);
-  }
+  const extras = text.newWords.filter((w) => w.kind === 'extra').map((w) => w.lemma.toLowerCase());
+  const planned = [...own.newWords, ...own.borrowed, ...own.colloquial];
+  const met = metBefore(text.id, texts, kk);
+  const known = knownLemmas(met, vocab.core);
+  const pool = Math.max(1, text.aste);
   for (const l of own.newWords) {
     const a = astes.get(l);
-    if (a !== text.aste) errors.push(`new word "${l}" is ${a ? `in Aste ${a}` : levels.get(l) === 'A1' ? 'A1, already known' : 'not in any Aste'}, not Aste ${text.aste}`);
+    if (isFamiliar(l, vocab.core)) errors.push(`"${l}" is a familiar word: gloss it with kind extra, it takes no new-word place`);
+    else if (levels.get(l) === 'A1') continue;
+    else if (!a || a > pool) errors.push(`new word "${l}" is ${a ? `in Aste ${a}` : 'not in any Aste'}, later than Aste ${pool}: kind borrowed`);
   }
   if (own.borrowed.length > MAX_BORROWED) errors.push(`${own.borrowed.length} borrowed words; at most ${MAX_BORROWED}`);
   // A borrowed word comes from a later Aste, or from beyond B1: a topic word etLex does not list ("päkapikk").
   for (const l of own.borrowed) {
     const a = astes.get(l);
-    if (levels.get(l) === 'A1') errors.push(`borrowed word "${l}" is A1, already known`);
-    else if (a && a <= text.aste) errors.push(`borrowed word "${l}" is in Aste ${a}; borrow only from a later Aste than ${text.aste}`);
+    if (levels.get(l) === 'A1') errors.push(`borrowed word "${l}" is A1: kind new`);
+    else if (a && a <= pool) errors.push(`borrowed word "${l}" is in Aste ${a}: kind new`);
   }
-  if (own.colloquial.length > MAX_COLLOQUIAL) errors.push(`${own.colloquial.length} colloquial words; at most ${MAX_COLLOQUIAL}`);
   for (const l of own.colloquial) if (!kk.has(l)) errors.push(`colloquial word "${l}" is not on the kõnekeel list (content/vocab/konekeel.json)`);
-  for (const l of [...own.newWords, ...own.borrowed, ...own.colloquial]) {
+  for (const l of planned) {
     const n = countOccurrences(l, story, kk);
-    if (n < 2) errors.push(`planned word "${l}" occurs ${n} time${n === 1 ? '' : 's'} in the story; at least 2`);
+    const least = own.colloquial.includes(l) ? 2 : MIN_OCCURRENCES;
+    if (n < least) errors.push(`new word "${l}" occurs ${n} time${n === 1 ? '' : 's'} in the story; at least ${least}`);
+  }
+  for (const l of extras) if (countOccurrences(l, story, kk) === 0) errors.push(`glossed word "${l}" does not occur in the story`);
+  for (const l of [...planned, ...extras]) {
+    if (known.has(l)) errors.push(`"${l}" is known here: it needs no glossary line`);
+    else if (glossedBefore(text.id).has(l)) errors.push(`"${l}" was glossed in an earlier text: the page lists it by itself, drop the line`);
   }
 
-  // Already introduced elsewhere: not an error, but the word list wastes a place
-  const known = knownLemmas(text.id, text.aste, vocab, introductions);
-  for (const l of [...own.newWords, ...own.borrowed, ...own.colloquial]) {
-    if (known.has(l)) warnings.push(`"${l}" is already known here (introduced earlier); its place could go to another word`);
+  // The number of new words. Every glossary line takes a place, except the familiar words.
+  const places = [...planned, ...extras.filter((l) => !isFamiliar(l, vocab.core))];
+  const maxPlaces = newWordLimit(text.aste, words);
+  if (places.length > maxPlaces) errors.push(`${places.length} new words (${places.join(', ')}); a text of Aste ${text.aste} with ${words} words has at most ${maxPlaces}`);
+  const before = texts.filter((t) => t.id < text.id).slice(1 - REST_EVERY);
+  const hasNew = (t: TextEntry) =>
+    t.newWords.some((w) => w.kind !== 'extra' || !isFamiliar(w.lemma.toLowerCase(), vocab.core));
+  // The light entry (Aste 0) has one new word at most, so the rule starts after it.
+  if (text.aste > 0 && places.length && before.length === REST_EVERY - 1 && before.every(hasNew)) {
+    errors.push(`${before.map((t) => t.id).join(' and ')} have new words, so this text has none: one text in ${REST_EVERY} only repeats`);
   }
 
-  // Plan entry
+  // Plan entry: its new words are candidates, the text takes some of them
   const entry = plan.entries.find((e) => e.id === text.id);
-  if (entry) {
-    const lower = (xs: string[]) => xs.map((x) => x.toLowerCase());
+  if (entry && text.id > REWRITTEN) {
+    const listed = new Set([...entry.newWords, ...entry.borrowed, ...entry.colloquial].map((x) => x.toLowerCase()));
     if (entry.aste !== text.aste) errors.push(`plan says Aste ${entry.aste}`);
     if (entry.format !== text.format) errors.push(`plan says format ${entry.format}`);
-    if (!sameSet(lower(entry.newWords), own.newWords)) errors.push(`new words differ from the plan: plan ${entry.newWords.join(', ')}; text ${own.newWords.join(', ')}`);
-    if (!sameSet(lower(entry.borrowed), own.borrowed)) errors.push(`borrowed words differ from the plan: plan ${entry.borrowed.join(', ') || '-'}; text ${own.borrowed.join(', ') || '-'}`);
-    if (!sameSet(lower(entry.colloquial), own.colloquial)) errors.push(`colloquial words differ from the plan: plan ${entry.colloquial.join(', ') || '-'}; text ${own.colloquial.join(', ') || '-'}`);
-    for (const l of entry.repeat) if (countOccurrences(l, story, kk) === 0) errors.push(`word to repeat "${l}" does not occur in the story`);
+    for (const l of planned) if (!listed.has(l) && levels.get(l) !== 'A1') errors.push(`new word "${l}" is not among the words of the plan entry: ${[...listed].join(', ')}`);
   }
 
-  // Unplanned unknown words (at most 2% of the story's tokens, each glossed as extra)
-  for (const l of [...own.newWords, ...own.borrowed, ...own.colloquial]) known.add(l);
-  for (const c of [...Object.values(characters), ...Object.values(text.cast ?? {})]) known.add(c.name.toLowerCase());
-  const unknown = story.filter((t) => isWord(t) && !isKnown(t, known));
-  const limit = Math.floor(words * UNKNOWN_SHARE);
-  const extras = new Set(text.newWords.filter((w) => w.kind === 'extra').map((w) => w.lemma.toLowerCase()));
-  const listed = (t: (typeof story)[number]) => [...lemmasOf(t), t.f.toLowerCase()].some((l) => glossed.has(l));
-  for (const t of unknown) {
+  // Every other word is known, or an earlier text glossed it and the page lists it as still being learned
+  const names = new Set([...Object.values(characters), ...Object.values(text.cast ?? {})].map((c) => c.name.toLowerCase()));
+  const { learning, missing } = unknownWords(text, known, names, glossedBefore(text.id), kk);
+  for (const t of missing) {
+    const where = `(${t.l}${t.alt ? `, ${t.alt.join(', ')}` : ''}${levels.get(t.l ?? '') ? `, ${levels.get(t.l ?? '')}` : ''}${astes.get(t.l ?? '') ? `, Aste ${astes.get(t.l ?? '')}` : ''})`;
     const colloquial = konekeelOf(t, kk);
-    if (colloquial) {
-      if (!own.colloquial.includes(colloquial.lemma)) errors.push(`"${t.f}" is colloquial: gloss "${colloquial.lemma}" with kind colloquial`);
-      continue;
-    }
-    if (t.p === 'I') errors.push(`interjection "${t.f}" (${t.l}) is not on the kõnekeel list: add it there or drop it`);
-    if (!listed(t)) errors.push(`unknown word "${t.f}" (${t.l}${t.alt ? `, ${t.alt.join(', ')}` : ''}${astes.get(t.l ?? '') ? `, Aste ${astes.get(t.l ?? '')}` : ''}) has no glossary line`);
+    if (colloquial) errors.push(`"${t.f}" is colloquial: gloss "${colloquial.lemma}" with kind colloquial`);
+    else if (t.p === 'I') errors.push(`interjection "${t.f}" ${where} is not on the kõnekeel list: add it there or drop it`);
+    else if (lemmasOf(t).some((l) => isFamiliar(l, vocab.core))) errors.push(`"${t.f}" ${where} is not known yet: gloss it with kind extra or use a known word`);
+    else errors.push(`unknown word "${t.f}" ${where}: it would take a new-word place`);
   }
-  const unplanned = unknown.filter((t) => !konekeelOf(t, kk));
-  if (unplanned.length > limit) {
+  const load = text.newWords.length + learning.length;
+  const maxLoad = glossLimit(words);
+  if (load > maxLoad) {
     errors.push(
-      `${unplanned.length} unplanned unknown tokens, limit ${limit} (2% of ${words}): ` +
-        [...new Set(unplanned.map((t) => `${t.f} (${t.l})`))].join(', '),
+      `${load} words to look up, at most ${maxLoad} (4 in 100 words): own ${text.newWords.map((w) => w.lemma).join(', ') || '-'}; ` +
+        `still being learned ${learning.map((w) => `${w.lemma} (met in ${met.get(w.lemma) ?? 0})`).join(', ') || '-'}`,
     );
-  }
-  for (const l of extras) {
-    if (!unknown.some((t) => [...lemmasOf(t), t.f.toLowerCase()].includes(l)) && countOccurrences(l, story, kk) > 0) {
-      warnings.push(`"${l}" is glossed as extra but counts as known here`);
-    }
   }
 
   // Allikad
@@ -226,29 +229,34 @@ function checkText(text: TextEntry): { errors: string[]; warnings: string[] } {
   return { errors, warnings };
 }
 
+const introducedIn = (): Map<string, string> => {
+  const by = new Map<string, string>();
+  for (const t of texts) for (const w of t.newWords) if (!by.has(w.lemma.toLowerCase())) by.set(w.lemma.toLowerCase(), t.id);
+  return by;
+};
+
+/** Introduced words met in fewer than KNOWN_AFTER texts before `id`, the ones closest to known first. */
+function learningBefore(id: string): { lemma: string; from: string; texts: number }[] {
+  const met = metBefore(id, texts, kk);
+  const known = knownLemmas(met, vocab.core);
+  return [...introducedIn()]
+    .filter(([l, from]) => from < id && !known.has(l))
+    .map(([lemma, from]) => ({ lemma, from, texts: met.get(lemma) ?? 0 }))
+    .sort((a, b) => b.texts - a.texts || a.from.localeCompare(b.from));
+}
+
 function report(): void {
-  console.log(`Texts: ${texts.length}`);
-  for (const step of vocab.aste.steps) {
-    const inAste = texts.filter((t) => t.aste === step.aste);
-    if (inAste.length === 0) continue;
-    const introduced = new Map<string, string>();
-    for (const t of inAste) for (const w of introductionOf(t).newWords) if (!introduced.has(w)) introduced.set(w, t.id);
-    const rows = [...introduced].map(([lemma, id]) => {
-      const counts = inAste.map((t) => countOccurrences(lemma, storyTokens(t), kk));
-      return { lemma, id, total: counts.reduce((a, b) => a + b, 0), texts: counts.filter((n) => n > 0).length };
-    });
-    const short = rows.filter((r) => r.total < 6 || r.texts < 3);
-    console.log(
-      `\nAste ${step.aste}: ${inAste.length} texts, ${introduced.size} of ${step.lemmas.length} lemmas introduced; ` +
-        `below the target of 6 times in 3 texts: ${short.length}`,
-    );
-    for (const r of short.sort((a, b) => a.total - b.total)) console.log(`  ${r.lemma} (${r.id}): ${r.total} times in ${r.texts} texts`);
-  }
+  const rows = learningBefore('9999');
+  const total = introducedIn().size;
+  console.log(`Texts: ${texts.length}; words glossed: ${total}; met in ${KNOWN_AFTER} texts or more: ${total - rows.length}; still being learned: ${rows.length}`);
+  for (const r of rows) console.log(`  ${r.lemma} (${r.from}): ${r.texts} text${r.texts === 1 ? '' : 's'}`);
 }
 
 const args = process.argv.slice(2);
 if (args.includes('--report')) {
   report();
+} else if (args[0] === '--learning' && args[1]) {
+  for (const r of learningBefore(args[1])) console.log(`${r.lemma} (${r.from}): ${r.texts}`);
 } else {
   const ids = args.length ? args : texts.map((t) => t.id);
   let failed = 0;
@@ -261,7 +269,7 @@ if (args.includes('--report')) {
     }
     const { errors, warnings } = checkText(text);
     if (errors.length) failed++;
-    console.log(`${id} ${errors.length ? 'FAIL' : 'ok'} (${wordCount(text)} words)`);
+    console.log(`${id} ${errors.length ? 'FAIL' : 'ok'} (${wordCount(text)} words, ${text.newWords.length} glossed)`);
     for (const e of errors) console.log(`  - ${e}`);
     for (const w of warnings) console.log(`  ~ ${w}`);
   }

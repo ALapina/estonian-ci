@@ -11,13 +11,13 @@ import Base from '../../layouts/Base.astro';
 import {
   allTexts,
   characters,
+  learningWords,
   makeup,
   paragraphs,
   reviewed,
   seriesById,
   topicLabels,
   words,
-  wordsFromOtherTexts,
 } from '../../lib/content';
 import { FORMAT, LANGS, ui, wordsN } from '../../lib/i18n';
 import type { TextEntry } from '../../lib/types';
@@ -39,7 +39,7 @@ const isReviewed = reviewed(text);
 const count = words(text);
 const mix = makeup(text);
 const levelParts = (['A1', 'A2', 'B1', 'other'] as const).map((key) => ({ key, share: mix[key] }));
-const others = wordsFromOtherTexts(text);
+const learning = learningWords(text);
 const nameOf = (speaker: string) => text.cast?.[speaker]?.name ?? characters[speaker]?.name ?? speaker;
 const date = (iso: string) => iso.split('-').reverse().join('.');
 
@@ -125,19 +125,27 @@ const offlineFiles = [url(`t/${text.id}/`), ...(storyAudio && text.audio ? [audi
     }
 
     {
-      others.length > 0 && (
-        <details class="other-words">
-          <summary><T m={ui.otherWords} a={[others.length]} /></summary>
+      learning.length > 0 && (
+        <section class="new-words" aria-labelledby="learning-h">
+          <h2 id="learning-h"><T m={ui.learningWords} /></h2>
           <ul>
-            {others.map((o) => (
+            {learning.map((o) => (
               <li>
-                <span lang="et">{o.lemma}</span> — <span lang="en" data-tr="en">{o.entry.en}</span>
+                <span class="et" lang="et">{o.form}</span>
+                {o.form.toLowerCase() !== o.lemma && (
+                  <>
+                    {' ← '}
+                    <span lang="et">{o.lemma}</span>
+                  </>
+                )}
+                {' — '}
+                <span lang="en" data-tr="en">{o.entry.en}</span>
                 <span class="sep" data-tr="both"> · </span>
                 <span lang="ru" data-tr="ru">{o.entry.ru}</span>
               </li>
             ))}
           </ul>
-        </details>
+        </section>
       )
     }
 

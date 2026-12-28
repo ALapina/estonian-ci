@@ -1,7 +1,7 @@
 // Content for the pages: texts, series, topics, characters and vocabulary, read at build time.
 
-import asteJson from '../../content/vocab/aste.json';
 import baseJson from '../../content/vocab/base.json';
+import coreJson from '../../content/vocab/core.json';
 import charactersJson from '../../content/characters.json';
 import type { Msg } from './i18n';
 import konekeelJson from '../../content/vocab/konekeel.json';
@@ -9,9 +9,9 @@ import lexiconJson from '../../content/vocab/lexicon.json';
 import seriesJson from '../../content/series.json';
 import topicsJson from '../../content/topics.json';
 import type {
-  AsteFile,
   BaseFile,
   Character,
+  CoreFile,
   Format,
   KonekeelFile,
   LexiconEntry,
@@ -21,13 +21,14 @@ import type {
   Topic,
 } from './types';
 import {
-  asteIndex,
   cefrMakeup,
   isReviewed,
-  isWord,
-  lemmasOf,
+  knownLemmas,
+  konekeelIndex,
   levelIndex,
+  metBefore,
   storyTokens,
+  unknownWords,
   wordCount,
   type Makeup,
 } from './words';
@@ -39,10 +40,9 @@ export const seriesList = seriesJson as Series[];
 export const topics = topicsJson as Topic[];
 export const lexicon = lexiconJson as Record<string, LexiconEntry>;
 const base = baseJson as unknown as BaseFile;
-const aste = asteJson as AsteFile;
 const konekeel = konekeelJson as KonekeelFile;
 const levels = levelIndex(base);
-const astes = asteIndex(aste);
+const kk = konekeelIndex(konekeel);
 
 export function allTexts(): TextEntry[] {
   return Object.values(textModules).sort((a, b) => a.id.localeCompare(b.id));
@@ -73,23 +73,18 @@ export const words = wordCount;
 export const reviewed = isReviewed;
 
 /**
- * Words of this text that other texts introduced and that are not A1: what a reader who starts with
- * this text may not know yet. Shown under the new words, with the lexicon's translations.
+ * Words of this text that earlier texts introduced and the reader has met in fewer than 4 texts so far
+ * (DESIGN.md 4.3). Shown under the new words, with the lexicon's translations.
  */
-export function wordsFromOtherTexts(text: TextEntry): { lemma: string; entry: LexiconEntry; aste: number | null }[] {
-  const own = new Set(text.newWords.map((w) => w.lemma.toLowerCase()));
-  const seen = new Set<string>();
-  const out: { lemma: string; entry: LexiconEntry; aste: number | null }[] = [];
-  for (const t of storyTokens(text)) {
-    if (!isWord(t)) continue;
-    for (const l of lemmasOf(t)) {
-      const entry = lexicon[l];
-      if (!entry || own.has(l) || seen.has(l) || entry.introducedIn === text.id || levels.get(l) === 'A1') continue;
-      seen.add(l);
-      out.push({ lemma: l, entry, aste: astes.get(l) ?? null });
-    }
-  }
-  return out;
+export function learningWords(text: TextEntry): { form: string; lemma: string; entry: LexiconEntry }[] {
+  const all = allTexts();
+  const known = knownLemmas(metBefore(text.id, all, kk), coreJson as CoreFile);
+  const names = new Set([...Object.values(characters), ...Object.values(text.cast ?? {})].map((c) => c.name.toLowerCase()));
+  const glossed = new Set(all.filter((t) => t.id < text.id).flatMap((t) => t.newWords.map((w) => w.lemma.toLowerCase())));
+  return unknownWords(text, known, names, glossed, kk).learning.flatMap(({ form, lemma }) => {
+    const entry = lexicon[lemma];
+    return entry ? [{ form, lemma, entry }] : [];
+  });
 }
 
 export const konekeelWords = konekeel.words;

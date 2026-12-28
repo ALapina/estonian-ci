@@ -6,9 +6,9 @@ Status markers. An inference or an unverified fact is marked "(not verified)" an
 
 ## 1. Goal and method
 
-Build the author's Estonian through comprehensible input, in the spirit of Dreaming Spanish: a library of short graded Estonian texts on many topics, read for meaning, with audio as a support.
+Build the author's Estonian through comprehensible input, in the spirit of Dreaming Spanish: a library of short graded Estonian texts on many topics, read for meaning, with audio as a support (off the site since 28.12 while it is being remade, section 8).
 
-- The author's level is A1-A2 with some B1. The project assumes all A1 words are known and starts teaching A2 words.
+- The author's level is A1-A2 with some B1. The first 34 texts assumed all A1 words and were too hard: she looked up words all the time and lost the wish to read every day (28.12). Since then a text has two or three new words, only the words she has really read often count as known from the start (section 4.3), and the first texts are a light entry.
 - There is no deadline. The aim is to start and keep reading. Progress is measured by the amount of reading (section 7). A soft daily goal in words, which each reader sets or turns off, helps keep the habit; a missed day costs nothing (section 7.5).
 - The text comes first; the audio is a support. The synthesised audio is not good enough for listening-first study. Listening-first and video wait until real voices are available (BACKLOG).
 - The predecessor is `estonian-constitution-ci` (Põhiseadus lugudes), which prepared the author for the citizenship exam on 12.12.2026 with about 30 000 words of stories in 105 texts. Its pipeline (lemmatiser, checks, TTS, player, browser state) carries over; everything about the law and the exam does not.
@@ -31,11 +31,13 @@ A hybrid, as on Dreaming Spanish: a library of standalone texts plus series. Ins
 
 ### 3.2 Formats
 
-| Format | What it is | Length within its Aste |
-|---|---|---|
-| story | a standalone story or an episode of a series, with characters | middle of the range |
-| dialogue | everyday spoken Estonian: short lines, colloquial forms (section 4.4) | lower end |
-| explainer | how something in Estonia works, its culture, history, legends, people; real facts with sources (section 6.3) | upper end |
+| Format | What it is |
+|---|---|
+| story | a standalone story or an episode of a series, with characters |
+| dialogue | everyday spoken Estonian: short lines, colloquial forms (section 4.4) |
+| explainer | how something in Estonia works, its culture, history, legends, people; real facts with sources (section 6.3) |
+
+The length is the same for every format (section 4.2).
 
 Not now: simple news (ERR and others already cover it) and a podcast format (reading a podcast feels odd without good audio). Both are in BACKLOG.
 
@@ -89,13 +91,14 @@ No real politicians or real parties by name and no opinions on current politics,
 
 A lemma is the dictionary form of a word: *majas*, *majast* and *majja* are forms of the lemma *maja*; verbs take the *-ma* form (*läks* → *minema*). Word counts in this document are lemmas.
 
-The A2 lemmas of EKI's etLex list (1057 on 18.11.2026) are sorted by frequency and split into steps of about 150 lemmas: **Aste 1-7**, about 25 texts each at Aste 1. B1 (2841 lemmas) continues the same way: one Aste is about what 25 texts introduce, about 225 lemmas at 8-10 new words a text, so about 13 steps, **Aste 8-20**. The B1 figure is checked when the course reaches B1: part of the B1 list may hardly be needed for our topics.
+The A2 lemmas of EKI's etLex list (1057 on 18.11.2026) are sorted by frequency and split into steps of about 150 lemmas: **Aste 1-7**, B1 (2841 lemmas) continues the same way in steps of about 225 lemmas, **Aste 8-20**. The B1 figure is checked when the course reaches B1: part of the B1 list may hardly be needed for our topics.
 
 Frequency source: EKI's lemma frequency list of the Estonian joint corpus 2021 (Eesti keele ühendkorpus 2021, about 945 million tokens, CC BY; on arhiiv.eki.ee and metashare.ut.ee). etLex itself carries no frequencies. The list's lemmas are not tagged for part of speech, so homonyms share one count. etLex lemmas missing from the list go to the last step of their level (Aste 7 for A2).
 
-- A text of Aste k counts as known: all A1 lemmas, the lemmas of Aste 1 to k-1, and kõnekeel words already introduced.
-- Its new words come from Aste k. Topic borrowing: a text may take 1-2 new words from a later Aste when its topic cannot do without them (*lennujaam* in the Rome series). Such a word is glossed and counts as known from then on.
-- Every text of one Aste draws on the same pool of words, so words repeat across that Aste without a fixed schedule. The check reports the repetition (section 6.1).
+- **Aste 0** is the light entry: the first 18 texts, 100-130 words with one new word or none.
+- The Aste of a text says how far its new words and its grammar may go. It does not say which words the reader knows: that is counted from the texts themselves (section 4.3).
+- New words come from Aste k or an earlier one, or from the A1 words outside the core. Topic borrowing: a text may take 1-2 new words from a later Aste when its topic cannot do without them (*lennujaam* in the Rome series). Such a word is glossed and learned like any other.
+- Two or three new words a text, and none in a third of the texts, is 1.5 to 2 a text on average (1.6 in 0019-0034), so an Aste of 145 words takes 70-95 texts. After the first 34 texts about 1100 words are left before B1 (913 of A2, 185 of A1): 550-730 texts, 26-35 weeks at 21 a week.
 - A series lives inside one Aste or climbs slowly through them.
 
 Aste is the difficulty of a **text**. It is not the reader's level, which is Tase (section 7.3).
@@ -104,54 +107,65 @@ Aste is the difficulty of a **text**. It is not the reader's level, which is Tas
 
 | Aste | Story length (words) | New words per text | Grammar |
 |---|---|---|---|
-| 1 | 120-200 | 5-6 | present tense, simple sentences; in characters' lines and question explanations also a short simple past (*kaotasin*, *tulid*); short *sest* clauses and indirect questions (*keegi ei tea, kus see on*) |
-| 2-3 | 200-300 | 6-8 | past tense, clauses with *et*, *kui* |
-| 4-5 | 300-400 | 7-8 | impersonal *-takse/-ti*, *peab*, *võib*, conditional *-ks* |
-| 6-7 | 400-500 | 8-10 | complex sentences, *-des*, *-mata* |
-| B1 (8-20) | 500-700 | 8-10 | freer |
+| 0 | 100-130 | 0-1 | present tense, one short main clause a sentence, now and then with *sest* or *kui*; a short simple past in a character's line |
+| 1 | 120-180 | 2-3 | present tense; the simple past for facts and memories; short clauses with *sest, kui, et* |
+| 2-3 | 120-180 | 2-3 | past tense, clauses with *et, kui, kes, mis* |
+| 4-5 | 120-180 | 2-3 | impersonal *-takse/-ti*, *peab*, *võib*, conditional *-ks* |
+| 6-7 | 120-180 | 2-3 | complex sentences, *-des*, *-mata* |
+| B1 (8-20) | 120-180 | 2-3 | freer |
 
-Dialogues take the lower end of the length range, explainers the upper end.
+- **The limit counts every line of the glossary**, whatever its kind: new, borrowed, colloquial or unplanned. Up to 150 words: 2; 151-200 words: 3; longer: 4. The only lines that take no place are the familiar words of section 4.3.
+- **Every third text has no new words at all.** It only repeats. The rule starts after the light entry.
+- **Length stays at 120-180 words until the author says it feels easy** (author, 28.12). Only then do the texts grow, first to 200-250 words. The format does not change the length.
+- One thing at a time: a text that brings a new kind of sentence, such as the first past tense, brings fewer new words.
+
+Why so few: readers follow a text without help when they know about 98 of every 100 words, and the first 34 texts had 8 to 11 unknown words in every 100. A new word needs about 8-12 meetings, and with 7-9 new words a text most of them never came back: of the 101 words introduced in the first 14 texts, 29 did not appear again.
 
 ### 4.3 Known and unknown words
 
-- Each planned new word appears in the story at least twice, the first time in a sentence whose situation shows its meaning.
-- Unplanned unknown words: at most 2% of the story's tokens. Each gets a gloss line. Proper names and numbers do not count. A compound counts as known when all its parts are known.
+- **A word counts as known when the reader has met it in 4 different texts.** Until then the page lists it again under every text that uses it, in the block "Still learning". The Aste of a word does not make it known, and neither does the plan.
+- **The core** (`content/vocab/core.json`, 497 words) is known from the first text: the A1 lemmas that at least 3 of the 105 texts of the predecessor use, plus A1 numbers, months, pronouns, international words (*restoran*) and close forms of core words (*väljas*). The other 197 A1 words, such as *kass* or *leib*, are new words like any other.
+- **Familiar words** (the same file, 137 words): A2 and B1 words that at least 8 of those texts use, such as *naaber*. The author has read them often, so they take no new-word place; other readers may not know them, so they are glossed (kind `extra`) and listed until known.
+- Everything else in a story is known, or listed on the page. An unknown word without a gloss line fails the check. Proper names and numbers do not count. A compound counts as known when all its parts are known.
+- All words to look up together, new ones and those still being learned, stay within 4 in 100 words (never fewer than 4 lines allowed).
+- A new or borrowed word appears in the story at least 3 times, a colloquial one twice, the first time in a sentence whose situation shows its meaning.
 - Lemmas come from Vabamorf (EstNLTK), as in the predecessor.
 
 ### 4.4 Kõnekeel
 
 Dialogues use colloquial words that etLex lacks or files higher: *tsau, okei, nojah, mhm, noh, äkki, eks, ju, vist, kuule*. They go on a separate list, `kõnekeel`:
 - a colloquial word is introduced like a new word, glossed with the mark "colloq." / «разг.»;
-- after that it counts as known;
-- at most 2-3 new colloquial words per dialogue.
+- after that it is learned like any other word;
+- it takes one of the places for new words (section 4.2), so a dialogue seldom brings more than one.
 
 ## 5. A text page
 
 1. Title, format, Aste, topics, series, review badge (section 6.4).
-2. Audio player: the predecessor's player with the speed menu.
+2. Audio player with the speed menu, when the text has audio (none since 28.12, section 8).
 3. The story.
-4. New words, one line each: `form ← lemma — translation`, the translation in the interface language (section 2).
+4. New words, one line each: `form ← lemma — translation`, the translation in the interface language (section 2). Under them, in the same form, "Still learning": the words of this text that earlier texts introduced and that the reader has met in fewer than 4 texts so far (section 4.3). The page builds this block by itself.
 5. Two or three comprehension questions in Estonian: multiple choice with three options or õige/vale. They paraphrase the text rather than quote it, so the answer cannot be found by matching words. After an answer, a short explanation in simple Estonian. Answers are stored but do not count toward words read.
 6. Explainers only: the block **Allikad** with links to the sources (section 6.3).
 7. The word-level make-up of the text: the share of story tokens whose lemma is A1, A2, B1 or outside the lists, for example `A1 71% · A2 22% · B1 5% · other 2%`, drawn as a thin bar with the figures in its legend. Names and numbers are left out. etLex has no B2 list, so anything above B1 is "other".
 8. "Read" and, after the first time, "Read again", with the number of times the text was read, and under it today's words against the daily goal (section 7.5); the rating easy / fine / hard.
-9. Footer: the audio credit.
+9. Footer: the audio credit, when there is audio.
 
 ## 6. Quality
 
 ### 6.1 Automatic check
 
 `check` runs per text and blocks a text that fails:
-- length within the curve for its Aste and format;
-- every planned new word is in the word list and appears at least twice;
-- unplanned unknown words at most 2%;
+- length within the curve for its Aste;
+- no more new words than section 4.2 allows, and none in every third text;
+- every new word is in the word list, or is an A1 word outside the core, and appears at least 3 times;
+- every other word is known, or an earlier text glossed it (section 4.3); all words to look up stay within 4 in 100;
 - colloquial words only through the kõnekeel list;
 - every glossed word has a Russian and an English translation;
 - an explainer has a non-empty Allikad block;
 - every speaker is known, and no two speakers of a text share a voice;
 - every question has exactly one correct answer.
 
-A course report does not block. For every Aste it shows how often each of its new words occurs: the target is at least 6 times in at least 3 texts of that Aste. A shortfall goes into the next texts of that Aste.
+A course report does not block. It lists the introduced words that have not reached 4 texts yet: they go into the next texts first.
 
 Dropped from the predecessor: law references, law editions, the exam word list, the local elections rule.
 
@@ -186,7 +200,7 @@ Workflow:
 2. The author uploads it to Google Drive, opens it as a Google Doc and shares it with the reviewer.
 3. The reviewer edits in Suggesting mode and writes "✓" in the heading of every checked text.
 4. The author downloads the document as `.docx`, where the suggestions become tracked changes, and puts it in `reviews/`.
-5. The agent applies the changes, regenerates the audio of the changed segments only, and marks the texts with "✓" as reviewed with the date.
+5. The agent applies the changes, regenerates the audio of the changed segments only (when texts have audio), and marks the texts with "✓" as reviewed with the date.
 
 Publication does not wait for review. An unreviewed text shows a small mark "AI-tekst, ülevaatamata". A reviewed text shows the badge "Kontrollitud" with the date. When a reviewed text changes, the badge goes away until the next review. The library can filter to reviewed texts.
 
@@ -206,7 +220,7 @@ The main measure is **words read**, as in LingQ. Active reading time was rejecte
 
 The progress page shows, for each of A1, A2 and B1, two bars:
 - **met**: lemmas of that list that occur in at least one text the reader marked read;
-- **familiar**: lemmas met at least 5 times in at least 2 different texts. Every reading, rereads included, adds encounters.
+- **familiar**: lemmas met in at least 4 different texts, the rule by which a word counts as known on the text pages (section 4.3). Rereads add words read, not different texts. This is the reader's own reading; the familiar words of section 4.3 are another thing, a fixed list.
 
 For example `A2: met 640 / 1022, familiar 410`. The totals count distinct lemmas, each at its lowest level: 694 A1, 1022 A2 and 2771 B1, fewer than the list entries because homonyms share a lemma and some words are listed on two levels. Familiar for at least 80% of the A2 lemmas is the guide for a confident A2 in reading; the bars mark 80% on every level. It measures vocabulary, not grammar or speaking, and the threshold may move later.
 
@@ -218,15 +232,15 @@ The reader's level by words read. The thresholds roughly double, calibrated to t
 
 | Tase | Words read | Rough guide, reading only |
 |---|---|---|
-| 1 | 0 | start: A1 known |
-| 2 | 10 000 | Aste 1 done, early A2 |
-| 3 | 30 000 | middle of A2 |
-| 4 | 75 000 | A2 vocabulary covered, confident A2 |
-| 5 | 150 000 | middle of B1 |
-| 6 | 300 000 | B1 vocabulary covered, confident B1 |
+| 1 | 0 | start: the most common A1 words |
+| 2 | 10 000 | early A2 |
+| 3 | 30 000 | about a third of the A2 vocabulary |
+| 4 | 75 000 | most of the A2 vocabulary |
+| 5 | 150 000 | A2 vocabulary covered, early B1 |
+| 6 | 300 000 | most of the B1 vocabulary |
 | 7 | 600 000 | reading at B2 |
 
-How the guide was estimated: a word sticks after about 8-12 encounters in context. Reading all of Aste 1-7 once is about 55-60 thousand words (about 175 texts), about 75 thousand with rereading. B1 is about 350 more texts of 500-700 words, about 200-250 thousand words. The site shows the guide next to Tase, marked "approximate, reading only". The thresholds may be recalibrated on real data.
+How the guide was estimated: a word sticks after about 8-12 encounters in context. With the curve of 28.12 all of Aste 0-7 is about 600-750 texts of about 150 words, 85-110 thousand words, and Aste 1 ends at about 13-17 thousand. B1 (2771 lemmas) at the same pace is another 210-280 thousand words, fewer if the texts grow by then. The thresholds stay as the author chose them; the guide beside them was reworded on 28.12 to fit these figures. The site shows the guide next to Tase, marked "approximate, reading only". The thresholds may be recalibrated on real data.
 
 ### 7.4 What to read next
 
@@ -237,7 +251,7 @@ The library's "Read next" block recommends texts from the lowest Aste in which t
 A bar of today's words read against a goal in words that each reader sets. It supports the habit of reading at least one text a day without pressure.
 
 - **Unit: words**, the measure the site already counts. Minutes would depend on each reader's speed. The presets show approximate minutes.
-- **Presets**: 100 words (one text: every text of the library is longer), 500 (≈ 5 min), 1 500 (≈ 15 min), 3 000 (≈ 30 min); the reader's own number from 10 to 20 000; or no goal. **Default: 100 words**, so any one text reaches it, at every Aste.
+- **Presets**: 100 words (one text: no text of the library is shorter), 500 (≈ 5 min), 1 500 (≈ 15 min), 3 000 (≈ 30 min); the reader's own number from 10 to 20 000; or no goal. **Default: 100 words**, so any one text reaches it, at every Aste.
 - **What counts**: the words of the texts marked read today, by the rule of section 7.1: a reread counts in full, at most once per text per day. Listening without "Read" does not count.
 - **Day**: the local calendar day, as in 7.1. The bar starts again at midnight, also in a page left open overnight.
 - **Where**: a bar on top of the Library and of the Progress page, and a line "Today: N / goal" under "Read" on the text page. The goal is changed from the bar ("change") and in Settings. With no goal, the Library and the text page show nothing and Progress offers to set one.
@@ -249,11 +263,13 @@ How the minutes were estimated (21.12.2026):
 - Our audio, measured on the 16 texts of Aste 1: 136 words a minute at 1× (115-159 per text; dialogues 120, stories 139, explainers 142), 164 without the pauses between phrases. So 5 / 15 / 30 minutes of listening are about 680 / 2 040 / 4 090 words at 1× and 510 / 1 530 / 3 070 at 0.75×. The voices speak at about 5 syllables a second (a rough count), close to Estonian adults reading aloud: 4.4 syllables a second in Lippus et al. 2023, 4.9-5.3 in Meister & Meister 2022.
 - Reading: native readers of English read 238-260 words a minute silently (Brysbaert 2019, a meta-analysis). The same text translated is read at 228 words a minute in English and 161 in Finnish, whose long, case-marked words are like Estonian ones (IReST, Trauzettel-Klosinski & Dietz 2012). Readers in a second language are much slower: below 100 words a minute is common, for example 139 with good comprehension and 61 without (Hirai 1999, cited by Brysbaert). No study of learners of Estonian was found, so the speed of an A2 reader of our Aste 1 texts is an estimate: 60-100 words a minute (not verified).
 - Rule of thumb: about **100 words a minute** of reading or listening at A2. Aste 1 words are short (4.7 letters, like English); longer words at higher Aste will lower the figure, so the hints may be recalibrated on real data.
-- One Aste 1 text, about 165 words, is about 1.2 minutes of audio and 2 minutes of silent reading, and about 5 minutes with the audio, the glossary and the questions (an estimate).
+- One Aste 1 text of the old curve, about 165 words, is about 1.2 minutes of audio and 2 minutes of silent reading, and about 5 minutes with the audio, the glossary and the questions (an estimate).
 
 ## 8. Audio
 
-As in the predecessor: Neurokõne by TartuNLP, synthesised in advance per segment, joined, encoded as MP3 48 kbit/s mono and served as static files with `timings.json`. The audio of a text is committed with its batch, and only changed texts are regenerated. A comparison with other Estonian TTS is in BACKLOG.
+**The site has no audio since 28.12** (author): a better way of making it is being looked for, and all audio will be made anew. The MP3 files and `timings.json` of the first 34 texts were removed with the Voices page (`src/pages/_voices.astro`; the underscore keeps it out of the build). The player, the scripts (`pnpm tts`) and the voices in `content/characters.json` stay: when `public/audio/<id>/` has files again, `pnpm sync` sets the `audio` field and the page shows the player. New texts are written without audio until the author chooses the method.
+
+How it was made before, as in the predecessor: Neurokõne by TartuNLP, synthesised in advance per segment, joined, encoded as MP3 48 kbit/s mono and served as static files with `timings.json`. The audio of a text is committed with its batch, and only changed texts are regenerated. A comparison with other Estonian TTS is in BACKLOG.
 
 Neurokõne terms: commercial use only with TartuNLP's written consent; no political purposes; the voice model is CC BY-NC-SA 4.0. Every page with audio credits "Heli: Neurokõne (TartuNLP)".
 
@@ -272,7 +288,7 @@ New public repository `github.com/ALapina/estonian-ci` (created by the author on
 The site is a Progressive Web App, used on iPhone, Android and a computer without an app store:
 - iPhone: Safari → Share → Add to Home Screen. Android: Chrome → Install app;
 - its own icon, full screen without the address bar;
-- offline reading of texts and audio already downloaded, through a service worker.
+- offline reading of the texts already opened or saved (with their audio, when they have it), through a service worker.
 
 On iOS a Home Screen app keeps its storage apart from Safari: progress made in Safari does not appear in the installed app, and the other way round. Safari may also delete the data of a site unused for 7 days; Home Screen apps are reported to be exempt, but Apple does not document it (not verified). So the backup export is required (section 9.6).
 
@@ -284,7 +300,7 @@ The layout is minimal and works on phones and computers alike.
 - **Series**: description and episodes in order.
 - **Text**: section 5.
 - **Progress**: the daily goal bar; Tase with the way to the next threshold and its guide, words read, texts read, rereads and reading days, the Tase scale, the CEFR bars, history by day (words and texts per day, the last 14 reading days first, ✓ on the days that reached the goal).
-- **Settings**: interface language, audio speed, daily goal, export and import, later the account.
+- **Settings**: interface language, audio speed (only when a text has audio), daily goal, export and import, later the account.
 - **About and Privacy**.
 
 ### 9.5 Interface languages
@@ -335,13 +351,13 @@ Phase 2, decided so far:
 
 ## 12. How a batch is made
 
-Texts come in two ways. A scheduled task on the author's Mac writes 3 texts a day, about 20 a week, from a plan she approves a week ahead; it commits to the local `main`, and she reads, listens and pushes, which publishes. The rules of such a run are in `docs/batch.md`, "Daily run". The author can also start a batch of 5-10 texts by hand with "next batch" and short feedback. Outline, detailed later in `docs/batch.md` as in the predecessor:
+Texts come in two ways. A scheduled task on the author's Mac writes 3 texts a day, about 20 a week, from a plan she approves a week ahead; it commits to the local `main`, and she reads and pushes, which publishes. The rules of such a run are in `docs/batch.md`, "Daily run". The author can also start a batch of 5-10 texts by hand with "next batch" and short feedback. Outline, detailed later in `docs/batch.md` as in the predecessor:
 1. Feedback: adjust new words within the curve; add the author's difficult words to the next texts.
 2. Plan the texts: Aste, format, topics, series, new words.
 3. Writers in parallel; a series episode reads `series/<id>.md` first; an explainer reads its sources first.
 4. Lemmatise and `check`; a failing text goes back to its writer.
 5. AI review (section 6.2); fix and recheck.
-6. Audio.
+6. Audio: skipped until the new method is chosen (section 8).
 7. Update the lexicon and the series memory; build; report to the author in Russian.
 8. Write the batch's lessons into the files, because the next batch starts in a new session.
 9. When the author asks: the review export, and commit and push.
@@ -450,3 +466,14 @@ Texts come in two ways. A scheduled task on the author's Mac writes 3 texts a da
 | 22.12 | author | About 20 texts a week: a scheduled task writes 3 a day. The topics of a week are approved in advance; a run may commit to the local `main`, and only the author pushes |
 | 22.12 | author | The first week is approved (0017-0037): the end of the Rome series, the last texts of Aste 1, the first of Aste 2, and a second series, Vana kiri, in four episodes with Kadri, Helgi, Martin and Toomas |
 | 22.12 | agent | A daily run writes its texts one after another in a new session on Opus 5.6 at high effort, without a worktree, because the next run needs the words and episodes of the last one. It stops while 6 or more texts wait for a push, so unread texts do not pile up |
+| 28.12 | author | The texts are too hard: she looks words up all the time and loses the wish to read every day. A text has two or three new words, counting every line of the glossary; a word stays in the glossary until it was met in 4 different texts; every third text has no new words. A light entry comes first: 15-20 texts of 100-120 words with one new word or none (sections 4.2, 4.3; replaces the curve of 17.12 and "all A1 words count as known" of 16.12) |
+| 28.12 | author | Length stays at 120-180 words until she says it feels easy |
+| 28.12 | author | The 34 existing texts are rewritten to the new difficulty; no texts are added for the light entry. The plan 0035-0058 stays as it is, and the daily task is changed so that new texts follow the new difficulty |
+| 28.12 | author | All audio is taken off the site; it will be made anew with a better method |
+| 28.12 | agent | Aste 0 for the light entry, texts 0001-0018, 100-130 words. 0019-0028 are Aste 1, 0029-0034 Aste 2. The plan entries of 0001-0034 keep their old words, and the check no longer compares those texts with them |
+| 28.12 | agent | The core and the familiar words come from the predecessor's 105 texts, the only record of what the author has read: A1 words in at least 3 of them are known, A2 and B1 words in at least 8 are familiar (`content/vocab/core.json`, made once) |
+| 28.12 | agent | The words of a plan entry are candidates: a text takes two or three of them, or none when it is a text without new words, and the rest are free again. So the plan stays while the number of new words falls |
+| 28.12 | agent | "Still learning" replaces "Words from other texts" on the text page; a word is known or not by the texts with a lower id, not by the reader's own log, so the page stays static |
+| 28.12 | agent | A new word occurs at least 3 times in the text that introduces it (was 2), and all words to look up stay within 4 in 100 |
+| 28.12 | agent | These rules replace the agent rows of 17.12 on known words inside an Aste, lengths by format, and colloquial words on top of the new ones |
+| 28.12 | agent | The Progress page follows the author's rule of 4 different texts: "familiar" was 5 meetings in 2 texts, rereads included, so a word could be familiar there and "Still learning" under a text. The rough guide next to Tase is reworded to the pace of the new curve; the thresholds of 17.12 do not change |

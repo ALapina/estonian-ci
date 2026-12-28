@@ -2,7 +2,7 @@
   "id": "0002",
   "title": "Hotell Roomas",
   "format": "story",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "travel",
     "italy",
@@ -16,7 +16,7 @@
   "segments": [
     {
       "speaker": "narrator",
-      "text": "On laupäev.",
+      "text": "On laupäeva hommik.",
       "para": 0,
       "tokens": [
         {
@@ -25,13 +25,18 @@
           "p": "V"
         },
         {
-          "f": "laupäev",
+          "f": "laupäeva",
           "l": "laupäev",
           "p": "S",
           "parts": [
             "laug",
             "päev"
           ]
+        },
+        {
+          "f": "hommik",
+          "l": "hommik",
+          "p": "S"
         },
         {
           "f": ".",
@@ -42,7 +47,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Vika tuleb hommikul Liisi ja Taneli juurde.",
+      "text": "Vika tuleb Liisi ja Taneli juurde.",
       "para": 0,
       "tokens": [
         {
@@ -56,17 +61,9 @@
           "p": "V"
         },
         {
-          "f": "hommikul",
-          "l": "hommik",
-          "p": "S"
-        },
-        {
           "f": "Liisi",
           "l": "Liis",
-          "p": "H",
-          "alt": [
-            "Liisi"
-          ]
+          "p": "H"
         },
         {
           "f": "ja",
@@ -92,7 +89,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nad joovad köögis kohvi ja vaatavad arvutis pileteid.",
+      "text": "Nad joovad kohvi ja ostavad internetist kolm piletit Rooma.",
       "para": 0,
       "tokens": [
         {
@@ -106,11 +103,6 @@
           "p": "V"
         },
         {
-          "f": "köögis",
-          "l": "köök",
-          "p": "S"
-        },
-        {
           "f": "kohvi",
           "l": "kohv",
           "p": "S"
@@ -121,164 +113,14 @@
           "p": "J"
         },
         {
-          "f": "vaatavad",
-          "l": "vaatama",
-          "p": "V"
-        },
-        {
-          "f": "arvutis",
-          "l": "arvuti",
-          "p": "S"
-        },
-        {
-          "f": "pileteid",
-          "l": "pilet",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Üks pilet Rooma maksab umbes sada viiskümmend eurot.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "pilet",
-          "l": "pilet",
-          "p": "S"
-        },
-        {
-          "f": "Rooma",
-          "l": "Rooma",
-          "p": "H"
-        },
-        {
-          "f": "maksab",
-          "l": "maksma",
-          "p": "V"
-        },
-        {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "sada",
-          "l": "sada",
-          "p": "N"
-        },
-        {
-          "f": "viiskümmend",
-          "l": "viiskümmend",
-          "p": "N",
-          "parts": [
-            "viis",
-            "kümmend"
-          ]
-        },
-        {
-          "f": "eurot",
-          "l": "euro",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "See ei ole väga odav, aga ka mitte väga kallis.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "odav",
-          "l": "odav",
-          "p": "A"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "mitte",
-          "l": "mitte",
-          "p": "D"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "kallis",
-          "l": "kallis",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Nad ostavad kolm piletit.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Nad",
-          "l": "tema",
-          "p": "P"
-        },
-        {
           "f": "ostavad",
           "l": "ostma",
           "p": "V"
+        },
+        {
+          "f": "internetist",
+          "l": "internet",
+          "p": "S"
         },
         {
           "f": "kolm",
@@ -291,6 +133,11 @@
           "p": "S"
         },
         {
+          "f": "Rooma",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -299,8 +146,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nüüd on vaja hotelli.",
-      "para": 1,
+      "text": "Nüüd on hotelli vaja.",
+      "para": 0,
       "tokens": [
         {
           "f": "Nüüd",
@@ -313,71 +160,14 @@
           "p": "V"
         },
         {
-          "f": "vaja",
-          "l": "vaja",
-          "p": "D"
-        },
-        {
           "f": "hotelli",
           "l": "hotell",
           "p": "S"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Roomas on palju hotelle ja valik on väga suur.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Roomas",
-          "l": "Rooma",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
+          "f": "vaja",
+          "l": "vaja",
           "p": "D"
-        },
-        {
-          "f": "hotelle",
-          "l": "hotell",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "valik",
-          "l": "valik",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "suur",
-          "l": "suur",
-          "p": "A"
         },
         {
           "f": ".",
@@ -388,8 +178,8 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Siin on kaks hotelli. Võrdleme neid.“",
-      "para": 2,
+      "text": "„Siin on kaks hotelli. Esimene hotell ei ole kallis, aga see on linnast väljas.“",
+      "para": 1,
       "tokens": [
         {
           "f": "„",
@@ -422,33 +212,6 @@
           "p": "Z"
         },
         {
-          "f": "Võrdleme",
-          "l": "võrdlema",
-          "p": "V"
-        },
-        {
-          "f": "neid",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Esimene hotell on odav, aga see ei ole linna keskuses.",
-      "para": 3,
-      "tokens": [
-        {
           "f": "Esimene",
           "l": "esimene",
           "p": "O"
@@ -459,13 +222,18 @@
           "p": "S"
         },
         {
-          "f": "on",
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "odav",
-          "l": "odav",
+          "f": "kallis",
+          "l": "kallis",
           "p": "A"
         },
         {
@@ -484,37 +252,74 @@
           "p": "P"
         },
         {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
+          "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "linna",
+          "f": "linnast",
           "l": "linn",
           "p": "S"
         },
         {
-          "f": "keskuses",
-          "l": "keskus",
-          "p": "S"
+          "f": "väljas",
+          "l": "väljas",
+          "p": "D"
         },
         {
           "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
           "l": null,
           "p": "Z"
         }
       ]
     },
     {
-      "speaker": "narrator",
-      "text": "Teine hotell on Rooma keskuses, aga see maksab umbes kaks korda rohkem.",
+      "speaker": "liis",
+      "text": "„Ja teine?“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "teine",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Teine hotell on suur ja ilus. Aga see on väga kallis.“",
       "para": 3,
       "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
         {
           "f": "Teine",
           "l": "teine",
@@ -531,22 +336,27 @@
           "p": "V"
         },
         {
-          "f": "Rooma",
-          "l": "Rooma",
-          "p": "H"
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
         },
         {
-          "f": "keskuses",
-          "l": "keskus",
-          "p": "S"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": ",",
+          "f": "ilus",
+          "l": "ilus",
+          "p": "A"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "aga",
+          "f": "Aga",
           "l": "aga",
           "p": "J"
         },
@@ -556,32 +366,27 @@
           "p": "P"
         },
         {
-          "f": "maksab",
-          "l": "maksma",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "umbes",
-          "l": "umbes",
+          "f": "väga",
+          "l": "väga",
           "p": "D"
         },
         {
-          "f": "kaks",
-          "l": "kaks",
-          "p": "N"
-        },
-        {
-          "f": "korda",
-          "l": "kord",
-          "p": "S"
-        },
-        {
-          "f": "rohkem",
-          "l": "rohkem",
-          "p": "D"
+          "f": "kallis",
+          "l": "kallis",
+          "p": "A"
         },
         {
           "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
           "l": null,
           "p": "Z"
         }
@@ -589,31 +394,16 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tanel võrdleb hindu ja mõtleb.",
-      "para": 3,
+      "text": "Nad mõtlevad.",
+      "para": 4,
       "tokens": [
         {
-          "f": "Tanel",
-          "l": "Tanel",
-          "p": "H"
+          "f": "Nad",
+          "l": "tema",
+          "p": "P"
         },
         {
-          "f": "võrdleb",
-          "l": "võrdlema",
-          "p": "V"
-        },
-        {
-          "f": "hindu",
-          "l": "hind",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "mõtleb",
+          "f": "mõtlevad",
           "l": "mõtlema",
           "p": "V"
         },
@@ -626,31 +416,11 @@
     },
     {
       "speaker": "vika",
-      "text": "„Mul on idee! Minu sõber teab Roomas üht väikest hotelli. Ta ütleb: see on väga hea hotell.“",
-      "para": 4,
+      "text": "„Minu sõber teab üht väikest hotelli. Ta oli seal eelmisel aastal.“",
+      "para": 5,
       "tokens": [
         {
           "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mul",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "idee",
-          "l": "idee",
-          "p": "S"
-        },
-        {
-          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -668,11 +438,6 @@
           "f": "teab",
           "l": "teadma",
           "p": "V"
-        },
-        {
-          "f": "Roomas",
-          "l": "Rooma",
-          "p": "H"
         },
         {
           "f": "üht",
@@ -703,38 +468,23 @@
           "p": "P"
         },
         {
-          "f": "ütleb",
-          "l": "ütlema",
-          "p": "V"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
+          "f": "oli",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "väga",
-          "l": "väga",
+          "f": "seal",
+          "l": "seal",
           "p": "D"
         },
         {
-          "f": "hea",
-          "l": "hea",
+          "f": "eelmisel",
+          "l": "eelmine",
           "p": "A"
         },
         {
-          "f": "hotell",
-          "l": "hotell",
+          "f": "aastal",
+          "l": "aasta",
           "p": "S"
         },
         {
@@ -751,8 +501,8 @@
     },
     {
       "speaker": "liis",
-      "text": "„Sinu sõber soovitab seda hotelli.“",
-      "para": 5,
+      "text": "„Kas see on hea hotell?“",
+      "para": 6,
       "tokens": [
         {
           "f": "„",
@@ -760,32 +510,32 @@
           "p": "Z"
         },
         {
-          "f": "Sinu",
-          "l": "sina",
-          "p": "P"
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
         },
         {
-          "f": "sõber",
-          "l": "sõber",
-          "p": "S"
-        },
-        {
-          "f": "soovitab",
-          "l": "soovitama",
-          "p": "V"
-        },
-        {
-          "f": "seda",
+          "f": "see",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "hotelli",
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "hotell",
           "l": "hotell",
           "p": "S"
         },
         {
-          "f": ".",
+          "f": "?",
           "l": null,
           "p": "Z"
         },
@@ -798,8 +548,8 @@
     },
     {
       "speaker": "vika",
-      "text": "„Jah, soovitab! Hotell on keskuses, aga ei ole kallis.“",
-      "para": 6,
+      "text": "„Jah. Ja see ei ole kallis.“",
+      "para": 7,
       "tokens": [
         {
           "f": "„",
@@ -812,44 +562,19 @@
           "p": "D"
         },
         {
-          "f": ",",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "soovitab",
-          "l": "soovitama",
-          "p": "V"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Hotell",
-          "l": "hotell",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "keskuses",
-          "l": "keskus",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
+          "f": "Ja",
+          "l": "ja",
           "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
         },
         {
           "f": "ei",
@@ -880,23 +605,18 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tanel vaatab arvutis hotelli pilte.",
-      "para": 7,
+      "text": "Nad vaatavad hotelli pilte.",
+      "para": 8,
       "tokens": [
         {
-          "f": "Tanel",
-          "l": "Tanel",
-          "p": "H"
+          "f": "Nad",
+          "l": "tema",
+          "p": "P"
         },
         {
-          "f": "vaatab",
+          "f": "vaatavad",
           "l": "vaatama",
           "p": "V"
-        },
-        {
-          "f": "arvutis",
-          "l": "arvuti",
-          "p": "S"
         },
         {
           "f": "hotelli",
@@ -917,11 +637,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tuba on väike, aga puhas ja ilus.",
-      "para": 7,
+      "text": "Toad on väikesed, aga ilusad.",
+      "para": 8,
       "tokens": [
         {
-          "f": "Tuba",
+          "f": "Toad",
           "l": "tuba",
           "p": "S"
         },
@@ -931,9 +651,12 @@
           "p": "V"
         },
         {
-          "f": "väike",
+          "f": "väikesed",
           "l": "väike",
-          "p": "A"
+          "p": "A",
+          "alt": [
+            "väikene"
+          ]
         },
         {
           "f": ",",
@@ -946,17 +669,7 @@
           "p": "J"
         },
         {
-          "f": "puhas",
-          "l": "puhas",
-          "p": "A"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "ilus",
+          "f": "ilusad",
           "l": "ilus",
           "p": "A"
         },
@@ -970,7 +683,7 @@
     {
       "speaker": "narrator",
       "text": "Aknast on näha vanu maju.",
-      "para": 7,
+      "para": 8,
       "tokens": [
         {
           "f": "Aknast",
@@ -1005,36 +718,9 @@
       ]
     },
     {
-      "speaker": "narrator",
-      "text": "Hind on hea.",
-      "para": 7,
-      "tokens": [
-        {
-          "f": "Hind",
-          "l": "hind",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "hea",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
       "speaker": "liis",
-      "text": "„Mulle meeldib.“",
-      "para": 8,
+      "text": "„Mulle meeldib!“",
+      "para": 9,
       "tokens": [
         {
           "f": "„",
@@ -1052,7 +738,7 @@
           "p": "V"
         },
         {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1066,7 +752,7 @@
     {
       "speaker": "tanel",
       "text": "„Mulle ka.“",
-      "para": 9,
+      "para": 10,
       "tokens": [
         {
           "f": "„",
@@ -1097,60 +783,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nad otsustavad koos: see on nende hotell.",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "Nad",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "otsustavad",
-          "l": "otsustama",
-          "p": "V"
-        },
-        {
-          "f": "koos",
-          "l": "koos",
-          "p": "K"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "nende",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "hotell",
-          "l": "hotell",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
       "text": "Tanel maksab kohe.",
-      "para": 10,
+      "para": 11,
       "tokens": [
         {
           "f": "Tanel",
@@ -1175,9 +809,9 @@
       ]
     },
     {
-      "speaker": "vika",
-      "text": "„Hea valik! Ma ütlen sõbrale aitäh.“",
-      "para": 11,
+      "speaker": "tanel",
+      "text": "„Nüüd on meil piletid ja hotell.“",
+      "para": 12,
       "tokens": [
         {
           "f": "„",
@@ -1185,42 +819,79 @@
           "p": "Z"
         },
         {
-          "f": "Hea",
-          "l": "hea",
-          "p": "A"
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
         },
         {
-          "f": "valik",
-          "l": "valik",
-          "p": "S"
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
+          "f": "meil",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "ütlen",
-          "l": "ütlema",
-          "p": "V"
-        },
-        {
-          "f": "sõbrale",
-          "l": "sõber",
+          "f": "piletid",
+          "l": "pilet",
           "p": "S"
         },
         {
-          "f": "aitäh",
-          "l": "aitäh",
-          "p": "I"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "hotell",
+          "l": "hotell",
+          "p": "S"
         },
         {
           "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Ja jaanuaris on puhkus!“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "jaanuaris",
+          "l": "jaanuar",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "puhkus",
+          "l": "puhkus",
+          "p": "S"
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1234,75 +905,35 @@
   ],
   "newWords": [
     {
-      "form": "umbes",
-      "lemma": "umbes",
-      "ru": "примерно, около",
-      "en": "about, around",
-      "kind": "new"
-    },
-    {
       "form": "hotelli",
       "lemma": "hotell",
-      "ru": "гостиница, отель",
+      "ru": "гостиница",
       "en": "hotel",
-      "kind": "new"
-    },
-    {
-      "form": "valik",
-      "lemma": "valik",
-      "ru": "выбор",
-      "en": "choice",
-      "kind": "new"
-    },
-    {
-      "form": "Võrdleme",
-      "lemma": "võrdlema",
-      "ru": "сравнивать",
-      "en": "to compare",
-      "kind": "new"
-    },
-    {
-      "form": "keskuses",
-      "lemma": "keskus",
-      "ru": "центр",
-      "en": "centre",
-      "kind": "new"
-    },
-    {
-      "form": "soovitab",
-      "lemma": "soovitama",
-      "ru": "советовать, рекомендовать",
-      "en": "to recommend",
       "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks ei ole esimene hotell hea?",
+      "text": "Millise hotelli nad võtavad?",
       "options": [
-        "Sealt on keskusesse pikk maa.",
-        "See on väga kallis.",
-        "Seal on ainult suured toad."
+        "Väikese.",
+        "Kõige kallima.",
+        "Suure ja ilusa."
       ],
       "answer": 0,
-      "explanation": "Esimene hotell on odav, aga see ei ole linna keskuses."
+      "explanation": "Vika sõber teab üht väikest hotelli. See meeldib neile kõigile."
     },
     {
       "type": "truefalse",
-      "text": "Vika sõbrale meeldib see väike hotell.",
+      "text": "Vika oli eelmisel aastal Roomas.",
       "options": [
         "õige",
         "vale"
       ],
-      "answer": 0,
-      "explanation": "Vika sõber teab Roomas üht väikest hotelli ja soovitab seda."
+      "answer": 1,
+      "explanation": "Roomas oli Vika sõber."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0002/story.mp3",
-    "timings": "audio/0002/timings.json",
-    "version": "3b34b558dd"
-  }
+  "sources": []
 }

@@ -10,7 +10,7 @@
   "segments": [
     {
       "speaker": "narrator",
-      "text": "Eesti metsades elab palju erinevaid loomi.",
+      "text": "Eesti metsades elab palju loomi.",
       "para": 0,
       "tokens": [
         {
@@ -34,11 +34,6 @@
           "p": "D"
         },
         {
-          "f": "erinevaid",
-          "l": "erinev",
-          "p": "A"
-        },
-        {
           "f": "loomi",
           "l": "loom",
           "p": "S"
@@ -52,88 +47,16 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nende seas on ka mõned väga suured.",
+      "text": "Paljud neist on väikesed, aga siin räägime suurtest loomadest.",
       "para": 0,
       "tokens": [
         {
-          "f": "Nende",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "seas",
-          "l": "seas",
-          "p": "K"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "mõned",
-          "l": "mõni",
-          "p": "P"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "suured",
-          "l": "suur",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Kes nad on ja kui palju neid on?",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Kes",
-          "l": "kes",
-          "p": "P"
-        },
-        {
-          "f": "nad",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "palju",
+          "f": "Paljud",
           "l": "palju",
-          "p": "D"
+          "p": "P"
         },
         {
-          "f": "neid",
+          "f": "neist",
           "l": "see",
           "p": "P"
         },
@@ -143,30 +66,41 @@
           "p": "V"
         },
         {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Esimene on karu.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Esimene",
-          "l": "esimene",
-          "p": "O"
+          "f": "väikesed",
+          "l": "väike",
+          "p": "A",
+          "alt": [
+            "väikene"
+          ]
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "räägime",
+          "l": "rääkima",
           "p": "V"
         },
         {
-          "f": "karu",
-          "l": "karu",
+          "f": "suurtest",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "loomadest",
+          "l": "loom",
           "p": "S"
         },
         {
@@ -178,7 +112,49 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta sööb peaaegu kõike: seeni, kalu ja puude lehti.",
+      "text": "Karu on suur ja raske loom.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Karu",
+          "l": "Karu",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "raske",
+          "l": "raske",
+          "p": "A"
+        },
+        {
+          "f": "loom",
+          "l": "loom",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta sööb palju: ka kala ja puude lehti. 2009. aastal oli Eestis umbes 700 karu, aga 2025. aastal juba umbes 1100.",
       "para": 1,
       "tokens": [
         {
@@ -192,18 +168,9 @@
           "p": "V"
         },
         {
-          "f": "peaaegu",
-          "l": "peaaegu",
-          "p": "D",
-          "parts": [
-            "pea",
-            "aegu"
-          ]
-        },
-        {
-          "f": "kõike",
-          "l": "kõik",
-          "p": "P"
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
         },
         {
           "f": ":",
@@ -211,22 +178,14 @@
           "p": "Z"
         },
         {
-          "f": "seeni",
-          "l": "seen",
-          "p": "S"
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kalu",
+          "f": "kala",
           "l": "kala",
-          "p": "S",
-          "alt": [
-            "kalu"
-          ]
+          "p": "S"
         },
         {
           "f": "ja",
@@ -250,86 +209,7 @@
           "f": ".",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Talvel ta magab.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Talvel",
-          "l": "talv",
-          "p": "S",
-          "alt": [
-            "tali"
-          ]
         },
-        {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "magab",
-          "l": "magama",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Praegu kasvab nende hulk Eestis pidevalt.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Praegu",
-          "l": "praegu",
-          "p": "D"
-        },
-        {
-          "f": "kasvab",
-          "l": "kasvama",
-          "p": "V"
-        },
-        {
-          "f": "nende",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "hulk",
-          "l": "hulk",
-          "p": "S"
-        },
-        {
-          "f": "Eestis",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "pidevalt",
-          "l": "pidevalt",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "2009. aastal oli neid vähemalt 700, aga 2025. aasta sügisel juba umbes 1100.",
-      "para": 1,
-      "tokens": [
         {
           "f": "2009.",
           "l": "2009.",
@@ -346,19 +226,24 @@
           "p": "V"
         },
         {
-          "f": "neid",
-          "l": "tema",
-          "p": "P"
+          "f": "Eestis",
+          "l": "Eesti",
+          "p": "H"
         },
         {
-          "f": "vähemalt",
-          "l": "vähemalt",
+          "f": "umbes",
+          "l": "umbes",
           "p": "D"
         },
         {
           "f": "700",
           "l": "700",
           "p": "N"
+        },
+        {
+          "f": "karu",
+          "l": "karu",
+          "p": "S"
         },
         {
           "f": ",",
@@ -376,13 +261,8 @@
           "p": "O"
         },
         {
-          "f": "aasta",
+          "f": "aastal",
           "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "sügisel",
-          "l": "sügis",
           "p": "S"
         },
         {
@@ -404,7 +284,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Hunt elab peaaegu igal pool Eestis.",
+      "text": "Hunt on väiksem kui karu.",
       "para": 2,
       "tokens": [
         {
@@ -413,33 +293,27 @@
           "p": "S"
         },
         {
-          "f": "elab",
-          "l": "elama",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "peaaegu",
-          "l": "peaaegu",
-          "p": "D",
-          "parts": [
-            "pea",
-            "aegu"
+          "f": "väiksem",
+          "l": "väiksem",
+          "p": "C",
+          "alt": [
+            "väike"
           ]
         },
         {
-          "f": "igal",
-          "l": "iga",
-          "p": "P"
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
         },
         {
-          "f": "pool",
-          "l": "pool",
-          "p": "K"
-        },
-        {
-          "f": "Eestis",
-          "l": "Eesti",
-          "p": "H"
+          "f": "karu",
+          "l": "karu",
+          "p": "S"
         },
         {
           "f": ".",
@@ -450,13 +324,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tavaliselt elavad hundid koos: ühes grupis on kaks kuni üksteist looma.",
+      "text": "Hundid elavad koos nagu pere: isa, ema ja lapsed.",
       "para": 2,
       "tokens": [
         {
-          "f": "Tavaliselt",
-          "l": "tavaliselt",
-          "p": "D"
+          "f": "Hundid",
+          "l": "hunt",
+          "p": "S"
         },
         {
           "f": "elavad",
@@ -464,14 +338,19 @@
           "p": "V"
         },
         {
-          "f": "hundid",
-          "l": "hunt",
-          "p": "S"
-        },
-        {
           "f": "koos",
           "l": "koos",
-          "p": "K"
+          "p": "D"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "pere",
+          "l": "pere",
+          "p": "S"
         },
         {
           "f": ":",
@@ -479,42 +358,28 @@
           "p": "Z"
         },
         {
-          "f": "ühes",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "grupis",
-          "l": "grupp",
+          "f": "isa",
+          "l": "isa",
           "p": "S"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
+          "f": ",",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "kaks",
-          "l": "kaks",
-          "p": "N"
+          "f": "ema",
+          "l": "ema",
+          "p": "S"
         },
         {
-          "f": "kuni",
-          "l": "kuni",
+          "f": "ja",
+          "l": "ja",
           "p": "J"
         },
         {
-          "f": "üksteist",
-          "l": "üksteist",
-          "p": "N",
-          "parts": [
-            "üks",
-            "teist"
-          ]
-        },
-        {
-          "f": "looma",
-          "l": "loom",
+          "f": "lapsed",
+          "l": "laps",
           "p": "S"
         },
         {
@@ -526,18 +391,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Metsa jaoks on hunt tähtis, sest ta sööb ka haigeid loomi.",
+      "text": "Hunt on metsale vajalik, sest ta sööb haigeid loomi. 2025. aastal oli Eestis 300 kuni 350 hunti.",
       "para": 2,
       "tokens": [
         {
-          "f": "Metsa",
-          "l": "mets",
+          "f": "Hunt",
+          "l": "hunt",
           "p": "S"
-        },
-        {
-          "f": "jaoks",
-          "l": "jaoks",
-          "p": "K"
         },
         {
           "f": "on",
@@ -545,13 +405,13 @@
           "p": "V"
         },
         {
-          "f": "hunt",
-          "l": "hunt",
+          "f": "metsale",
+          "l": "mets",
           "p": "S"
         },
         {
-          "f": "tähtis",
-          "l": "tähtis",
+          "f": "vajalik",
+          "l": "vajalik",
           "p": "A"
         },
         {
@@ -575,11 +435,6 @@
           "p": "V"
         },
         {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
           "f": "haigeid",
           "l": "haige",
           "p": "A"
@@ -593,59 +448,15 @@
           "f": ".",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Huntide hulk muutub pidevalt.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Huntide",
-          "l": "hunt",
-          "p": "S"
         },
-        {
-          "f": "hulk",
-          "l": "hulk",
-          "p": "S"
-        },
-        {
-          "f": "muutub",
-          "l": "muutuma",
-          "p": "V"
-        },
-        {
-          "f": "pidevalt",
-          "l": "pidevalt",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "2025. aasta sügisel oli Eestis 300 kuni 350 hunti.",
-      "para": 2,
-      "tokens": [
         {
           "f": "2025.",
           "l": "2025.",
           "p": "O"
         },
         {
-          "f": "aasta",
+          "f": "aastal",
           "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "sügisel",
-          "l": "sügis",
           "p": "S"
         },
         {
@@ -687,436 +498,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Talvel langes nende arv: 2026. aasta kevadel oli neid 130 kuni 150.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Talvel",
-          "l": "talv",
-          "p": "S",
-          "alt": [
-            "tali"
-          ]
-        },
-        {
-          "f": "langes",
-          "l": "langema",
-          "p": "V"
-        },
-        {
-          "f": "nende",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "arv",
-          "l": "arv",
-          "p": "S"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "2026.",
-          "l": "2026.",
-          "p": "O"
-        },
-        {
-          "f": "aasta",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "kevadel",
-          "l": "kevad",
-          "p": "S",
-          "alt": [
-            "kevade"
-          ]
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "neid",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "130",
-          "l": "130",
-          "p": "N"
-        },
-        {
-          "f": "kuni",
-          "l": "kuni",
-          "p": "K"
-        },
-        {
-          "f": "150.",
-          "l": "150.",
-          "p": "O"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ilves on kassi sugulane, aga palju suurem.",
+      "text": "Riik kaitseb karusid.",
       "para": 3,
-      "tokens": [
-        {
-          "f": "Ilves",
-          "l": "Ilves",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kassi",
-          "l": "kass",
-          "p": "S"
-        },
-        {
-          "f": "sugulane",
-          "l": "sugulane",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": "suurem",
-          "l": "suurem",
-          "p": "C",
-          "alt": [
-            "suur"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ta on Eesti vana elanik: ilvesed elavad siin juba umbes 8000 aastat.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "vana",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "elanik",
-          "l": "elanik",
-          "p": "S"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ilvesed",
-          "l": "ilves",
-          "p": "S"
-        },
-        {
-          "f": "elavad",
-          "l": "elama",
-          "p": "V"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": "juba",
-          "l": "juba",
-          "p": "D"
-        },
-        {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "8000",
-          "l": "8000",
-          "p": "N"
-        },
-        {
-          "f": "aastat",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Eelmise sajandi esimesel poolel langes nende arv umbes viiekümneni.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Eelmise",
-          "l": "eelmine",
-          "p": "A"
-        },
-        {
-          "f": "sajandi",
-          "l": "sajand",
-          "p": "S"
-        },
-        {
-          "f": "esimesel",
-          "l": "esimene",
-          "p": "O"
-        },
-        {
-          "f": "poolel",
-          "l": "pool",
-          "p": "N"
-        },
-        {
-          "f": "langes",
-          "l": "langema",
-          "p": "V"
-        },
-        {
-          "f": "nende",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "arv",
-          "l": "arv",
-          "p": "S"
-        },
-        {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "viiekümneni",
-          "l": "viiskümmend",
-          "p": "N",
-          "parts": [
-            "viis",
-            "kümmend"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Aga ilves ei kadunud Eestist: 2025. aasta sügisel oli neid jälle 650 kuni 800.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "ilves",
-          "l": "ilves",
-          "p": "S"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "kadunud",
-          "l": "kaduma",
-          "p": "V",
-          "alt": [
-            "kadunud"
-          ]
-        },
-        {
-          "f": "Eestist",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "2025.",
-          "l": "2025.",
-          "p": "O"
-        },
-        {
-          "f": "aasta",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "sügisel",
-          "l": "sügis",
-          "p": "S"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "neid",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "jälle",
-          "l": "jälle",
-          "p": "D"
-        },
-        {
-          "f": "650",
-          "l": "650",
-          "p": "N"
-        },
-        {
-          "f": "kuni",
-          "l": "kuni",
-          "p": "K"
-        },
-        {
-          "f": "800.",
-          "l": "800.",
-          "p": "O"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Eesti on üks neist kohtadest Euroopas, kus ilveseid on eriti palju.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "neist",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "kohtadest",
-          "l": "koht",
-          "p": "S"
-        },
-        {
-          "f": "Euroopas",
-          "l": "Euroopa",
-          "p": "H"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kus",
-          "l": "kus",
-          "p": "D"
-        },
-        {
-          "f": "ilveseid",
-          "l": "ilves",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "eriti",
-          "l": "eriti",
-          "p": "D"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Riik kaitseb neid kolme looma.",
-      "para": 4,
       "tokens": [
         {
           "f": "Riik",
@@ -1132,18 +515,8 @@
           ]
         },
         {
-          "f": "neid",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "kolme",
-          "l": "kolm",
-          "p": "N"
-        },
-        {
-          "f": "looma",
-          "l": "loom",
+          "f": "karusid",
+          "l": "karu",
           "p": "S"
         },
         {
@@ -1155,93 +528,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Inimene tohib neid tappa ainult siis, kui riik seda lubab.",
-      "para": 4,
+      "text": "Igal aastal loeb riik kokku karude ja huntide pered.",
+      "para": 3,
       "tokens": [
         {
-          "f": "Inimene",
-          "l": "inimene",
-          "p": "S"
-        },
-        {
-          "f": "tohib",
-          "l": "tohtima",
-          "p": "V"
-        },
-        {
-          "f": "neid",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "tappa",
-          "l": "tapma",
-          "p": "V"
-        },
-        {
-          "f": "ainult",
-          "l": "ainult",
-          "p": "D"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "riik",
-          "l": "riik",
-          "p": "S"
-        },
-        {
-          "f": "seda",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "lubab",
-          "l": "lubama",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Riik loeb neid igal aastal kokku, aga kõiki loomi leida on väga raske.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Riik",
-          "l": "riik",
-          "p": "S"
-        },
-        {
-          "f": "loeb",
-          "l": "lugema",
-          "p": "V"
-        },
-        {
-          "f": "neid",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "igal",
+          "f": "Igal",
           "l": "iga",
           "p": "P"
         },
@@ -1251,80 +542,14 @@
           "p": "S"
         },
         {
-          "f": "kokku",
-          "l": "kokku",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "kõiki",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": "loomi",
-          "l": "loom",
-          "p": "S"
-        },
-        {
-          "f": "leida",
-          "l": "leidma",
-          "p": "V"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "raske",
-          "l": "raske",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Sellepärast loeb ta kokku ainult emad, kellel on sel aastal pojad.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Sellepärast",
-          "l": "sellepärast",
-          "p": "D",
-          "parts": [
-            "see",
-            "pärast"
-          ]
-        },
-        {
           "f": "loeb",
           "l": "lugema",
           "p": "V"
         },
         {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
+          "f": "riik",
+          "l": "riik",
+          "p": "S"
         },
         {
           "f": "kokku",
@@ -1332,215 +557,8 @@
           "p": "D"
         },
         {
-          "f": "ainult",
-          "l": "ainult",
-          "p": "D"
-        },
-        {
-          "f": "emad",
-          "l": "ema",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kellel",
-          "l": "kes",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "sel",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "aastal",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "pojad",
-          "l": "poeg",
-          "p": "S",
-          "alt": [
-            "poja"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Nii saab ta nende arvu teada.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Nii",
-          "l": "nii",
-          "p": "D"
-        },
-        {
-          "f": "saab",
-          "l": "saama",
-          "p": "V"
-        },
-        {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "nende",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "arvu",
-          "l": "arv",
-          "p": "S"
-        },
-        {
-          "f": "teada",
-          "l": "teadma",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Eesti metsa loomade seas on kõige suurem põder.",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "metsa",
-          "l": "mets",
-          "p": "S"
-        },
-        {
-          "f": "loomade",
-          "l": "loom",
-          "p": "S"
-        },
-        {
-          "f": "seas",
-          "l": "seas",
-          "p": "K"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kõige",
-          "l": "kõige",
-          "p": "D"
-        },
-        {
-          "f": "suurem",
-          "l": "suurem",
-          "p": "C",
-          "alt": [
-            "suur"
-          ]
-        },
-        {
-          "f": "põder",
-          "l": "põder",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "2025. aastal oli neid siin umbes 10 000, palju rohkem kui hunte ja ilveseid.",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "2025.",
-          "l": "2025.",
-          "p": "O"
-        },
-        {
-          "f": "aastal",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "neid",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "10 000",
-          "l": "10000",
-          "p": "N"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": "rohkem",
-          "l": "rohkem",
-          "p": "D"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "hunte",
-          "l": "hunt",
+          "f": "karude",
+          "l": "karu",
           "p": "S"
         },
         {
@@ -1549,8 +567,13 @@
           "p": "J"
         },
         {
-          "f": "ilveseid",
-          "l": "ilves",
+          "f": "huntide",
+          "l": "hunt",
+          "p": "S"
+        },
+        {
+          "f": "pered",
+          "l": "pere",
           "p": "S"
         },
         {
@@ -1562,28 +585,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Aga kas suured loomad on inimesele oht?",
-      "para": 6,
+      "text": "See on raske töö, sest loomad liiguvad palju.",
+      "para": 3,
       "tokens": [
         {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "suured",
-          "l": "suur",
-          "p": "A"
-        },
-        {
-          "f": "loomad",
-          "l": "loom",
-          "p": "S"
+          "f": "See",
+          "l": "see",
+          "p": "P"
         },
         {
           "f": "on",
@@ -1591,14 +599,76 @@
           "p": "V"
         },
         {
-          "f": "inimesele",
+          "f": "raske",
+          "l": "raske",
+          "p": "A"
+        },
+        {
+          "f": "töö",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sest",
+          "l": "sest",
+          "p": "J"
+        },
+        {
+          "f": "loomad",
+          "l": "loom",
+          "p": "S"
+        },
+        {
+          "f": "liiguvad",
+          "l": "liikuma",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kas karu tahab inimest näha?",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "karu",
+          "l": "karu",
+          "p": "S"
+        },
+        {
+          "f": "tahab",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "inimest",
           "l": "inimene",
           "p": "S"
         },
         {
-          "f": "oht",
-          "l": "oht",
-          "p": "S"
+          "f": "näha",
+          "l": "nägema",
+          "p": "V"
         },
         {
           "f": "?",
@@ -1609,18 +679,18 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tavaliselt mitte.",
-      "para": 6,
+      "text": "Ei taha.",
+      "para": 4,
       "tokens": [
         {
-          "f": "Tavaliselt",
-          "l": "tavaliselt",
-          "p": "D"
+          "f": "Ei",
+          "l": "ei",
+          "p": "V"
         },
         {
-          "f": "mitte",
-          "l": "mitte",
-          "p": "D"
+          "f": "taha",
+          "l": "tahtma",
+          "p": "V"
         },
         {
           "f": ".",
@@ -1631,22 +701,12 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kui sa teed metsas häält, siis karu kuuleb sind ja tal on aega ära minna.",
-      "para": 6,
+      "text": "Räägi metsas või laula!",
+      "para": 4,
       "tokens": [
         {
-          "f": "Kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "sa",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "teed",
-          "l": "tegema",
+          "f": "Räägi",
+          "l": "rääkima",
           "p": "V"
         },
         {
@@ -1655,29 +715,41 @@
           "p": "S"
         },
         {
-          "f": "häält",
-          "l": "hääl",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
+          "f": "või",
+          "l": "või",
           "p": "J"
         },
         {
-          "f": "karu",
-          "l": "karu",
-          "p": "S"
+          "f": "laula",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis kuuleb karu sind ja tal on aega ära minna.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
         },
         {
           "f": "kuuleb",
           "l": "kuulma",
           "p": "V"
+        },
+        {
+          "f": "karu",
+          "l": "karu",
+          "p": "S"
         },
         {
           "f": "sind",
@@ -1723,106 +795,16 @@
     },
     {
       "speaker": "narrator",
-      "text": "Aga kui sa näed tema poega, siis on oht suur, sest ema kaitseb teda.",
-      "para": 6,
+      "text": "Ja mida teha, kui karu on juba sinu ees?",
+      "para": 5,
       "tokens": [
         {
-          "f": "Aga",
-          "l": "aga",
+          "f": "Ja",
+          "l": "ja",
           "p": "J"
         },
         {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "sa",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "näed",
-          "l": "nägema",
-          "p": "V"
-        },
-        {
-          "f": "tema",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "poega",
-          "l": "poeg",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "J"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "oht",
-          "l": "oht",
-          "p": "S"
-        },
-        {
-          "f": "suur",
-          "l": "suur",
-          "p": "A"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "sest",
-          "l": "sest",
-          "p": "J"
-        },
-        {
-          "f": "ema",
-          "l": "ema",
-          "p": "S"
-        },
-        {
-          "f": "kaitseb",
-          "l": "kaitsma",
-          "p": "V",
-          "alt": [
-            "kaitsema"
-          ]
-        },
-        {
-          "f": "teda",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Mida teha, kui ema on juba sinu ees?",
-      "para": 6,
-      "tokens": [
-        {
-          "f": "Mida",
+          "f": "mida",
           "l": "mis",
           "p": "P"
         },
@@ -1842,8 +824,8 @@
           "p": "J"
         },
         {
-          "f": "ema",
-          "l": "ema",
+          "f": "karu",
+          "l": "karu",
           "p": "S"
         },
         {
@@ -1875,8 +857,40 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ära jookse, sest tema on sinust kiirem.",
-      "para": 6,
+      "text": "Nüüd ära enam laula!",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "ära",
+          "l": "ära",
+          "p": "V"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "laula",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ära jookse, sest karu jookseb väga kiiresti.",
+      "para": 5,
       "tokens": [
         {
           "f": "Ära",
@@ -1899,27 +913,24 @@
           "p": "J"
         },
         {
-          "f": "tema",
-          "l": "tema",
-          "p": "P"
+          "f": "karu",
+          "l": "karu",
+          "p": "S"
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": "jookseb",
+          "l": "jooksma",
           "p": "V"
         },
         {
-          "f": "sinust",
-          "l": "sina",
-          "p": "P"
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
         },
         {
-          "f": "kiirem",
-          "l": "kiirem",
-          "p": "C",
-          "alt": [
-            "kiire"
-          ]
+          "f": "kiiresti",
+          "l": "kiiresti",
+          "p": "D"
         },
         {
           "f": ".",
@@ -1931,7 +942,7 @@
     {
       "speaker": "narrator",
       "text": "Ära vaata talle silma.",
-      "para": 6,
+      "para": 5,
       "tokens": [
         {
           "f": "Ära",
@@ -1962,31 +973,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Räägi temaga vaikselt ja mine tagasi, aga mitte kiiresti.",
-      "para": 6,
+      "text": "Mine tagasi, aga mitte kiiresti.",
+      "para": 5,
       "tokens": [
         {
-          "f": "Räägi",
-          "l": "rääkima",
-          "p": "V"
-        },
-        {
-          "f": "temaga",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "vaikselt",
-          "l": "vaikselt",
-          "p": "D"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "mine",
+          "f": "Mine",
           "l": "minema",
           "p": "V"
         },
@@ -2024,7 +1015,129 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ja ära tee temast pilti!",
+      "text": "Kui sa näed karu lapsi, siis mine kohe sama teed tagasi.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "näed",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "karu",
+          "l": "karu",
+          "p": "S"
+        },
+        {
+          "f": "lapsi",
+          "l": "laps",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "J"
+        },
+        {
+          "f": "mine",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "kohe",
+          "l": "kohe",
+          "p": "D"
+        },
+        {
+          "f": "sama",
+          "l": "sama",
+          "p": "P"
+        },
+        {
+          "f": "teed",
+          "l": "tee",
+          "p": "S"
+        },
+        {
+          "f": "tagasi",
+          "l": "tagasi",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nende ema on seal ja kaitseb neid.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Nende",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kaitseb",
+          "l": "kaitsma",
+          "p": "V",
+          "alt": [
+            "kaitsema"
+          ]
+        },
+        {
+          "f": "neid",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ja pilti ära tee!",
       "para": 6,
       "tokens": [
         {
@@ -2033,24 +1146,19 @@
           "p": "J"
         },
         {
+          "f": "pilti",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
           "f": "ära",
           "l": "ära",
           "p": "D"
         },
         {
           "f": "tee",
-          "l": "tee",
-          "p": "S"
-        },
-        {
-          "f": "temast",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "pilti",
-          "l": "pilt",
-          "p": "S"
+          "l": "tegema",
+          "p": "V"
         },
         {
           "f": "!",
@@ -2062,39 +1170,18 @@
   ],
   "newWords": [
     {
-      "form": "seas",
-      "lemma": "seas",
-      "ru": "среди",
-      "en": "among",
+      "form": "loomi",
+      "lemma": "loom",
+      "ru": "животное, зверь",
+      "en": "animal",
       "kind": "new"
     },
     {
-      "form": "oht",
-      "lemma": "oht",
-      "ru": "опасность",
-      "en": "danger",
-      "kind": "new"
-    },
-    {
-      "form": "karu",
+      "form": "Karu",
       "lemma": "karu",
       "ru": "медведь",
       "en": "bear",
-      "kind": "extra"
-    },
-    {
-      "form": "hulk",
-      "lemma": "hulk",
-      "ru": "количество",
-      "en": "number, amount",
-      "kind": "new"
-    },
-    {
-      "form": "pidevalt",
-      "lemma": "pidevalt",
-      "ru": "постоянно",
-      "en": "constantly",
-      "kind": "new"
+      "kind": "borrowed"
     },
     {
       "form": "Hunt",
@@ -2102,82 +1189,40 @@
       "ru": "волк",
       "en": "wolf",
       "kind": "borrowed"
-    },
-    {
-      "form": "langes",
-      "lemma": "langema",
-      "ru": "снижаться, падать",
-      "en": "to fall, to drop",
-      "kind": "new"
-    },
-    {
-      "form": "Ilves",
-      "lemma": "ilves",
-      "ru": "рысь",
-      "en": "lynx",
-      "kind": "borrowed"
-    },
-    {
-      "form": "kaitseb",
-      "lemma": "kaitsma",
-      "ru": "защищать, охранять",
-      "en": "to protect",
-      "kind": "new"
-    },
-    {
-      "form": "tappa",
-      "lemma": "tapma",
-      "ru": "убивать",
-      "en": "to kill",
-      "kind": "extra"
-    },
-    {
-      "form": "põder",
-      "lemma": "põder",
-      "ru": "лось",
-      "en": "elk, moose",
-      "kind": "extra"
-    },
-    {
-      "form": "vaikselt",
-      "lemma": "vaikselt",
-      "ru": "тихо",
-      "en": "quietly",
-      "kind": "extra"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Milliseid loomi oli Eestis kevadel vähem kui sügisel?",
+      "text": "Miks on hunt metsale vajalik?",
       "options": [
-        "põtru",
-        "hunte",
-        "ilveseid"
+        "Ta sööb puude lehti.",
+        "Ta kaitseb karusid.",
+        "Ta sööb haigeid loomi."
       ],
-      "answer": 1,
-      "explanation": "Sügisel oli Eestis 300 kuni 350 hunti, aga kevadel 130 kuni 150."
-    },
-    {
-      "type": "truefalse",
-      "text": "Ilveseid oli Eestis alati palju.",
-      "options": [
-        "õige",
-        "vale"
-      ],
-      "answer": 1,
-      "explanation": "Eelmisel sajandil oli aeg, kui siin elas ainult umbes viiskümmend ilvest."
+      "answer": 2,
+      "explanation": "Hunt sööb haigeid loomi ja see on metsale hea."
     },
     {
       "type": "choice",
       "text": "Sa näed metsas karu. Mida sa teed?",
       "options": [
-        "Jooksen kiiresti koju.",
-        "Teen temast pildi.",
-        "Räägin vaikselt ja lähen tagasi."
+        "Ma lähen tagasi, aga mitte kiiresti.",
+        "Ma jooksen koju.",
+        "Ma teen temast pildi."
       ],
-      "answer": 2,
-      "explanation": "Karu on inimesest kiirem. Pilti teha ei ole ka hea mõte."
+      "answer": 0,
+      "explanation": "Karu jookseb väga kiiresti, sellepärast ära jookse."
+    },
+    {
+      "type": "truefalse",
+      "text": "Karusid on Eestis nüüd vähem kui 2009. aastal.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "Siis oli neid umbes 700, 2025. aastal umbes 1100."
     }
   ],
   "sources": [
@@ -2189,11 +1234,6 @@
     {
       "title": "Ulukiekspert: karude arvu suurenemise tõttu kasvab inimrünnakute tõenäosus",
       "url": "https://www.err.ee/1610109235/ulukiekspert-karude-arvu-suurenemise-tottu-kasvab-inimrunnakute-toenaosus",
-      "site": "ERR"
-    },
-    {
-      "title": "Keskkonnaamet suurendas taas huntide küttimismahtu",
-      "url": "https://www.err.ee/1609901287/keskkonnaamet-suurendas-taas-huntide-kuttimismahtu",
       "site": "ERR"
     },
     {
@@ -2215,21 +1255,6 @@
       "title": "Hunt",
       "url": "https://et.wikipedia.org/wiki/Hunt",
       "site": "Vikipeedia"
-    },
-    {
-      "title": "Ilves",
-      "url": "https://et.wikipedia.org/wiki/Ilves",
-      "site": "Vikipeedia"
-    },
-    {
-      "title": "Põder",
-      "url": "https://et.wikipedia.org/wiki/P%C3%B5der",
-      "site": "Vikipeedia"
     }
-  ],
-  "audio": {
-    "story": "audio/0031/story.mp3",
-    "timings": "audio/0031/timings.json",
-    "version": "a8ccdcdddf"
-  }
+  ]
 }

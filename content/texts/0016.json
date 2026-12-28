@@ -2,7 +2,7 @@
   "id": "0016",
   "title": "Trepil",
   "format": "dialogue",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "weather",
     "everyday"
@@ -73,7 +73,7 @@
     },
     {
       "speaker": "helgi",
-      "text": "„Tere, Toomas! Oi, kui palju lund! Kogu öö sadas.“",
+      "text": "„Tere, Toomas! Mitte väga hästi. Mu jalad on haiged ja see trepp on nii pikk.“",
       "para": 1,
       "tokens": [
         {
@@ -102,49 +102,74 @@
           "p": "Z"
         },
         {
-          "f": "Oi",
-          "l": "oi",
-          "p": "I"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
+          "f": "Mitte",
+          "l": "mitte",
           "p": "D"
         },
         {
-          "f": "lund",
-          "l": "lumi",
-          "p": "S"
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
         },
         {
-          "f": "!",
+          "f": "hästi",
+          "l": "hästi",
+          "p": "D"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Kogu",
-          "l": "kogu",
-          "p": "A"
+          "f": "Mu",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": "öö",
-          "l": "öö",
+          "f": "jalad",
+          "l": "jalg",
           "p": "S"
         },
         {
-          "f": "sadas",
-          "l": "sadama",
+          "f": "on",
+          "l": "olema",
           "p": "V"
+        },
+        {
+          "f": "haiged",
+          "l": "haige",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "trepp",
+          "l": "trepp",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "pikk",
+          "l": "pikk",
+          "p": "A"
         },
         {
           "f": ".",
@@ -160,7 +185,7 @@
     },
     {
       "speaker": "toomas",
-      "text": "„Jah, ja jube külm ka. Väljas on umbes kümme kraadi külma.“",
+      "text": "„Kas teil on abi vaja?“",
       "para": 2,
       "tokens": [
         {
@@ -169,8 +194,55 @@
           "p": "Z"
         },
         {
-          "f": "Jah",
-          "l": "jah",
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "teil",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "abi",
+          "l": "abi",
+          "p": "S"
+        },
+        {
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "helgi",
+      "text": "„Ei, aitäh. Ma seisan siin natuke. Kas väljas on külm?“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ei",
+          "l": "ei",
           "p": "D"
         },
         {
@@ -179,23 +251,33 @@
           "p": "Z"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": "aitäh",
+          "l": "aitäh",
+          "p": "I"
         },
         {
-          "f": "jube",
-          "l": "jube",
-          "p": "A"
+          "f": ".",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "külm",
-          "l": "külm",
-          "p": "A"
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": "ka",
-          "l": "ka",
+          "f": "seisan",
+          "l": "seisma",
+          "p": "V"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "natuke",
+          "l": "natuke",
           "p": "D"
         },
         {
@@ -204,7 +286,12 @@
           "p": "Z"
         },
         {
-          "f": "Väljas",
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "väljas",
           "l": "väljas",
           "p": "D"
         },
@@ -214,279 +301,9 @@
           "p": "V"
         },
         {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "kümme",
-          "l": "kümme",
-          "p": "N"
-        },
-        {
-          "f": "kraadi",
-          "l": "kraad",
-          "p": "S"
-        },
-        {
-          "f": "külma",
+          "f": "külm",
           "l": "külm",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "helgi",
-      "text": "„Oi! Ja tuult on ka. Tuule tõttu on tunne nagu miinus kakskümmend.“",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Oi",
-          "l": "oi",
-          "p": "I"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "tuult",
-          "l": "tuul",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Tuule",
-          "l": "tuul",
-          "p": "S"
-        },
-        {
-          "f": "tõttu",
-          "l": "tõttu",
-          "p": "K"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "tunne",
-          "l": "tunne",
-          "p": "S"
-        },
-        {
-          "f": "nagu",
-          "l": "nagu",
-          "p": "J"
-        },
-        {
-          "f": "miinus",
-          "l": "miinus",
-          "p": "S"
-        },
-        {
-          "f": "kakskümmend",
-          "l": "kakskümmend",
-          "p": "N",
-          "parts": [
-            "kaks",
-            "kümmend"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "toomas",
-      "text": "„Noh, talv on talv. Aga bussid! Eile tuli minu buss lume tõttu pool tundi hiljem.“",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Noh",
-          "l": "noh",
-          "p": "I"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "talv",
-          "l": "talv",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "talv",
-          "l": "talv",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "bussid",
-          "l": "buss",
-          "p": "S"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Eile",
-          "l": "eile",
-          "p": "D"
-        },
-        {
-          "f": "tuli",
-          "l": "tulema",
-          "p": "V"
-        },
-        {
-          "f": "minu",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "buss",
-          "l": "buss",
-          "p": "S"
-        },
-        {
-          "f": "lume",
-          "l": "lumi",
-          "p": "S"
-        },
-        {
-          "f": "tõttu",
-          "l": "tõttu",
-          "p": "K"
-        },
-        {
-          "f": "pool",
-          "l": "pool",
-          "p": "N"
-        },
-        {
-          "f": "tundi",
-          "l": "tund",
-          "p": "S"
-        },
-        {
-          "f": "hiljem",
-          "l": "hiljem",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "helgi",
-      "text": "„Aga mis ilm homme tuleb?“",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "ilm",
-          "l": "ilm",
-          "p": "S"
-        },
-        {
-          "f": "homme",
-          "l": "homme",
-          "p": "D"
-        },
-        {
-          "f": "tuleb",
-          "l": "tulema",
-          "p": "V"
+          "p": "A"
         },
         {
           "f": "?",
@@ -502,8 +319,8 @@
     },
     {
       "speaker": "toomas",
-      "text": "„Vaatasin telefonis: homme sajab jälle lund ja on veidi külmem.“",
-      "para": 6,
+      "text": "„Väga külm! Lund sajab juba kolm päeva.“",
+      "para": 4,
       "tokens": [
         {
           "f": "„",
@@ -511,24 +328,24 @@
           "p": "Z"
         },
         {
-          "f": "Vaatasin",
-          "l": "vaatama",
-          "p": "V"
+          "f": "Väga",
+          "l": "väga",
+          "p": "D"
         },
         {
-          "f": "telefonis",
-          "l": "telefon",
-          "p": "S"
+          "f": "külm",
+          "l": "külm",
+          "p": "A"
         },
         {
-          "f": ":",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "homme",
-          "l": "homme",
-          "p": "D"
+          "f": "Lund",
+          "l": "lumi",
+          "p": "S"
         },
         {
           "f": "sajab",
@@ -536,37 +353,19 @@
           "p": "V"
         },
         {
-          "f": "jälle",
-          "l": "jälle",
+          "f": "juba",
+          "l": "juba",
           "p": "D"
         },
         {
-          "f": "lund",
-          "l": "lumi",
+          "f": "kolm",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "päeva",
+          "l": "päev",
           "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "veidi",
-          "l": "veidi",
-          "p": "D"
-        },
-        {
-          "f": "külmem",
-          "l": "külmem",
-          "p": "C",
-          "alt": [
-            "külm"
-          ]
         },
         {
           "f": ".",
@@ -582,21 +381,11 @@
     },
     {
       "speaker": "helgi",
-      "text": "„Jube! Ma tunnen seda juba põlvedes. Talvel valutavad nad alati.“",
-      "para": 7,
+      "text": "„Ma näen. Te olete ju ise ka valge!“",
+      "para": 5,
       "tokens": [
         {
           "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Jube",
-          "l": "jube",
-          "p": "A"
-        },
-        {
-          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -606,27 +395,138 @@
           "p": "P"
         },
         {
-          "f": "tunnen",
-          "l": "tundma",
+          "f": "näen",
+          "l": "nägema",
           "p": "V"
         },
         {
-          "f": "seda",
-          "l": "see",
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Te",
+          "l": "sina",
           "p": "P"
         },
         {
-          "f": "juba",
-          "l": "juba",
+          "f": "olete",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ju",
+          "l": "ju",
           "p": "D"
         },
         {
-          "f": "põlvedes",
-          "l": "põli",
-          "p": "S",
-          "alt": [
-            "põlv"
-          ]
+          "f": "ise",
+          "l": "ise",
+          "p": "P"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "valge",
+          "l": "valge",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "toomas",
+      "text": "„Jah. Ma ootasin bussi pool tundi.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ootasin",
+          "l": "ootama",
+          "p": "V"
+        },
+        {
+          "f": "bussi",
+          "l": "buss",
+          "p": "S"
+        },
+        {
+          "f": "pool",
+          "l": "pool",
+          "p": "N"
+        },
+        {
+          "f": "tundi",
+          "l": "tund",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "helgi",
+      "text": "„Talv on talv. Talvel on mu jalad alati haiged.“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Talv",
+          "l": "Talv",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "talv",
+          "l": "talv",
+          "p": "S"
         },
         {
           "f": ".",
@@ -642,19 +542,29 @@
           ]
         },
         {
-          "f": "valutavad",
-          "l": "valutama",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "nad",
-          "l": "tema",
+          "f": "mu",
+          "l": "mina",
           "p": "P"
+        },
+        {
+          "f": "jalad",
+          "l": "jalg",
+          "p": "S"
         },
         {
           "f": "alati",
           "l": "alati",
           "p": "D"
+        },
+        {
+          "f": "haiged",
+          "l": "haige",
+          "p": "A"
         },
         {
           "f": ".",
@@ -670,7 +580,7 @@
     },
     {
       "speaker": "toomas",
-      "text": "„Ja suvel? Kas siis tunnete ennast paremini?“",
+      "text": "„Ja suvel?“",
       "para": 8,
       "tokens": [
         {
@@ -694,36 +604,6 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "tunnete",
-          "l": "tundma",
-          "p": "V"
-        },
-        {
-          "f": "ennast",
-          "l": "ise",
-          "p": "P"
-        },
-        {
-          "f": "paremini",
-          "l": "paremini",
-          "p": "D"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
           "f": "“",
           "l": null,
           "p": "Z"
@@ -732,7 +612,7 @@
     },
     {
       "speaker": "helgi",
-      "text": "„Jah, suvel palju paremini. Siis käin ma iga päev väljas. Talvel enam mitte. Täna jään ma koju.“",
+      "text": "„Suvel on kõik hästi. Siis käin ma iga päev pargis. Mu jalad armastavad suve!“",
       "para": 9,
       "tokens": [
         {
@@ -741,28 +621,23 @@
           "p": "Z"
         },
         {
-          "f": "Jah",
-          "l": "jah",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "suvel",
+          "f": "Suvel",
           "l": "suvi",
           "p": "S"
         },
         {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
-          "f": "paremini",
-          "l": "paremini",
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "hästi",
+          "l": "hästi",
           "p": "D"
         },
         {
@@ -796,60 +671,37 @@
           "p": "S"
         },
         {
-          "f": "väljas",
-          "l": "väljas",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Talvel",
-          "l": "talv",
-          "p": "S",
-          "alt": [
-            "tali"
-          ]
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
-          "f": "mitte",
-          "l": "mitte",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Täna",
-          "l": "täna",
-          "p": "D"
-        },
-        {
-          "f": "jään",
-          "l": "jääma",
-          "p": "V"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "koju",
-          "l": "kodu",
+          "f": "pargis",
+          "l": "park",
           "p": "S"
         },
         {
           "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "jalad",
+          "l": "jalg",
+          "p": "S"
+        },
+        {
+          "f": "armastavad",
+          "l": "armastama",
+          "p": "V"
+        },
+        {
+          "f": "suve",
+          "l": "suvi",
+          "p": "S"
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -862,7 +714,7 @@
     },
     {
       "speaker": "toomas",
-      "text": "„Vabandust, Helgi, mul on kiire. Ma jään bussist maha!“",
+      "text": "„Suvi tuleb varsti, Helgi.“",
       "para": 10,
       "tokens": [
         {
@@ -871,9 +723,19 @@
           "p": "Z"
         },
         {
-          "f": "Vabandust",
-          "l": "vabandust",
-          "p": "I"
+          "f": "Suvi",
+          "l": "suvi",
+          "p": "S"
+        },
+        {
+          "f": "tuleb",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "varsti",
+          "l": "varsti",
+          "p": "D"
         },
         {
           "f": ",",
@@ -886,52 +748,7 @@
           "p": "H"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "mul",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kiire",
-          "l": "kiire",
-          "p": "A"
-        },
-        {
           "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "jään",
-          "l": "jääma",
-          "p": "V"
-        },
-        {
-          "f": "bussist",
-          "l": "buss",
-          "p": "S"
-        },
-        {
-          "f": "maha",
-          "l": "maha",
-          "p": "D"
-        },
-        {
-          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -944,7 +761,7 @@
     },
     {
       "speaker": "helgi",
-      "text": "„Noh, mine siis! Mul ei ole kiire. Õhtul jätkame juttu.“",
+      "text": "„Varsti? Praegu on jaanuar!“",
       "para": 11,
       "tokens": [
         {
@@ -953,72 +770,32 @@
           "p": "Z"
         },
         {
-          "f": "Noh",
-          "l": "noh",
-          "p": "I"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "mine",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
+          "f": "Varsti",
+          "l": "varsti",
           "p": "D"
         },
         {
-          "f": "!",
+          "f": "?",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Mul",
-          "l": "mina",
-          "p": "P"
+          "f": "Praegu",
+          "l": "praegu",
+          "p": "D"
         },
         {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
+          "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "kiire",
-          "l": "kiire",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Õhtul",
-          "l": "õhtu",
+          "f": "jaanuar",
+          "l": "jaanuar",
           "p": "S"
         },
         {
-          "f": "jätkame",
-          "l": "jätkama",
-          "p": "V"
-        },
-        {
-          "f": "juttu",
-          "l": "jutt",
-          "p": "S"
-        },
-        {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1031,7 +808,7 @@
     },
     {
       "speaker": "toomas",
-      "text": "„Jah, jätkame! Head päeva!“",
+      "text": "„Jah. Aga homme on juba veebruar!“",
       "para": 12,
       "tokens": [
         {
@@ -1045,28 +822,33 @@
           "p": "D"
         },
         {
-          "f": ",",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "jätkame",
-          "l": "jätkama",
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "homme",
+          "l": "homme",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "!",
-          "l": null,
-          "p": "Z"
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
         },
         {
-          "f": "Head",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": "päeva",
-          "l": "päev",
+          "f": "veebruar",
+          "l": "veebruar",
           "p": "S"
         },
         {
@@ -1083,8 +865,100 @@
     },
     {
       "speaker": "helgi",
-      "text": "„Head päeva, Toomas!“",
+      "text": "„Teiega on hea rääkida, Toomas. Nüüd ma lähen. Mu kass ootab.“",
       "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Teiega",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "rääkida",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Toomas",
+          "l": "Toomas",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "lähen",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kass",
+          "l": "kass",
+          "p": "S"
+        },
+        {
+          "f": "ootab",
+          "l": "ootama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "toomas",
+      "text": "„Head õhtut, Helgi!“",
+      "para": 14,
       "tokens": [
         {
           "f": "„",
@@ -1097,8 +971,8 @@
           "p": "A"
         },
         {
-          "f": "päeva",
-          "l": "päev",
+          "f": "õhtut",
+          "l": "õhtu",
           "p": "S"
         },
         {
@@ -1107,8 +981,8 @@
           "p": "Z"
         },
         {
-          "f": "Toomas",
-          "l": "Toomas",
+          "f": "Helgi",
+          "l": "Helgi",
           "p": "H"
         },
         {
@@ -1126,96 +1000,43 @@
   ],
   "newWords": [
     {
-      "form": "Oi",
-      "lemma": "oi",
-      "ru": "ой",
-      "en": "oh",
-      "kind": "colloquial"
-    },
-    {
-      "form": "jube",
-      "lemma": "jube",
-      "ru": "ужасно, жутко",
-      "en": "terribly, awfully",
-      "kind": "colloquial"
-    },
-    {
-      "form": "tõttu",
-      "lemma": "tõttu",
-      "ru": "из-за",
-      "en": "because of",
+      "form": "jalad",
+      "lemma": "jalg",
+      "ru": "нога",
+      "en": "leg, foot",
       "kind": "new"
     },
     {
-      "form": "Noh",
-      "lemma": "noh",
-      "ru": "ну, так",
-      "en": "well, so",
-      "kind": "colloquial"
-    },
-    {
-      "form": "põlved",
-      "lemma": "põlv",
-      "ru": "колено",
-      "en": "knee",
+      "form": "trepp",
+      "lemma": "trepp",
+      "ru": "лестница",
+      "en": "stairs",
       "kind": "extra"
-    },
-    {
-      "form": "paremini",
-      "lemma": "paremini",
-      "ru": "лучше",
-      "en": "better",
-      "kind": "new"
-    },
-    {
-      "form": "jään",
-      "lemma": "jääma",
-      "ru": "оставаться; отставать",
-      "en": "to stay; to be left behind",
-      "kind": "new"
-    },
-    {
-      "form": "kiire",
-      "lemma": "kiire",
-      "ru": "спешка",
-      "en": "hurry, rush",
-      "kind": "new"
-    },
-    {
-      "form": "jätkame",
-      "lemma": "jätkama",
-      "ru": "продолжать",
-      "en": "to continue",
-      "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks ei saa Toomas kaua rääkida?",
+      "text": "Miks Helgi trepil seisab?",
       "options": [
-        "Tema buss tuleb varsti.",
-        "Tal on väga külm.",
-        "Ta läheb Helgiga poodi."
-      ],
-      "answer": 0,
-      "explanation": "Toomasel on kiire: ta ei taha bussist maha jääda. Juttu jätkavad nad õhtul."
-    },
-    {
-      "type": "truefalse",
-      "text": "Helgi läheb täna välja.",
-      "options": [
-        "õige",
-        "vale"
+        "Ta ootab bussi.",
+        "Tal on raske käia.",
+        "Ta otsib kassi."
       ],
       "answer": 1,
-      "explanation": "Helgi põlved valutavad ja talvel ta palju väljas ei käi. Täna jääb ta koju."
+      "explanation": "Tema jalad on haiged ja trepp on pikk."
+    },
+    {
+      "type": "choice",
+      "text": "Miks on Toomas valge?",
+      "options": [
+        "Väljas sajab lund.",
+        "Ta on haige.",
+        "Tal on külm."
+      ],
+      "answer": 0,
+      "explanation": "Ta ootas bussi ja lund sadas palju."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0016/story.mp3",
-    "timings": "audio/0016/timings.json",
-    "version": "28bf6b2d39"
-  }
+  "sources": []
 }

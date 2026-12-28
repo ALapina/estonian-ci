@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "A library of graded Estonian texts with audio for comprehensible input, from A2 to B1",
+  "description": "A library of graded Estonian texts for comprehensible input, from A2 to B1",
   "license": "MIT",
   "engines": {
     "node": ">=24"

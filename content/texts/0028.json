@@ -2,7 +2,7 @@
   "id": "0028",
   "title": "Heade mõtete linn",
   "format": "explainer",
-  "aste": 2,
+  "aste": 1,
   "topics": [
     "towns",
     "history"
@@ -48,6 +48,43 @@
         {
           "f": "linn",
           "l": "linn",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal elab üle 90 000 inimese.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "elab",
+          "l": "elama",
+          "p": "V"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "90 000",
+          "l": "90000",
+          "p": "N"
+        },
+        {
+          "f": "inimese",
+          "l": "inimene",
           "p": "S"
         },
         {
@@ -114,270 +151,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "1977. aastal oli Tartus esimest korda üle 100 000 elaniku.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "1977.",
-          "l": "1977.",
-          "p": "O"
-        },
-        {
-          "f": "aastal",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Tartus",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "esimest",
-          "l": "esimene",
-          "p": "O"
-        },
-        {
-          "f": "korda",
-          "l": "kord",
-          "p": "S"
-        },
-        {
-          "f": "üle",
-          "l": "üle",
-          "p": "K"
-        },
-        {
-          "f": "100 000",
-          "l": "100000",
-          "p": "N"
-        },
-        {
-          "f": "elaniku",
-          "l": "elanik",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Praegu on linnas umbes 95 000 elanikku.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Praegu",
-          "l": "praegu",
-          "p": "D"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "linnas",
-          "l": "linn",
-          "p": "S"
-        },
-        {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "95 000",
-          "l": "95000",
-          "p": "N"
-        },
-        {
-          "f": "elanikku",
-          "l": "elanik",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Läbi linna jookseb Emajõgi.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Läbi",
-          "l": "läbi",
-          "p": "K"
-        },
-        {
-          "f": "linna",
-          "l": "linn",
-          "p": "S"
-        },
-        {
-          "f": "jookseb",
-          "l": "jooksma",
-          "p": "V"
-        },
-        {
-          "f": "Emajõgi",
-          "l": "Emajõgi",
-          "p": "H"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "See algab Võrtsjärvest ja lõpeb Peipsi järves.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "algab",
-          "l": "algama",
-          "p": "V"
-        },
-        {
-          "f": "Võrtsjärvest",
-          "l": "Võrtsjärv",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "lõpeb",
-          "l": "lõppema",
-          "p": "V",
-          "alt": [
-            "lõpma"
-          ]
-        },
-        {
-          "f": "Peipsi",
-          "l": "Peipsi",
-          "p": "H"
-        },
-        {
-          "f": "järves",
-          "l": "järv",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Kunagi oli jõgi tähtis tee Vene linnade Pihkva ja Novgorodi poole.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Kunagi",
-          "l": "kunagi",
-          "p": "D"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "jõgi",
-          "l": "jõgi",
-          "p": "S"
-        },
-        {
-          "f": "tähtis",
-          "l": "tähtis",
-          "p": "A"
-        },
-        {
-          "f": "tee",
-          "l": "tee",
-          "p": "S"
-        },
-        {
-          "f": "Vene",
-          "l": "Vene",
-          "p": "H"
-        },
-        {
-          "f": "linnade",
-          "l": "linn",
-          "p": "S"
-        },
-        {
-          "f": "Pihkva",
-          "l": "Pihkva",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "Novgorodi",
-          "l": "Novgorod",
-          "p": "H"
-        },
-        {
-          "f": "poole",
-          "l": "poole",
-          "p": "K"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Tartu ajalugu on väga pikk.",
+      "text": "Tartu on väga vana linn.",
       "para": 1,
       "tokens": [
         {
           "f": "Tartu",
           "l": "Tartu",
           "p": "H"
-        },
-        {
-          "f": "ajalugu",
-          "l": "ajalugu",
-          "p": "S",
-          "parts": [
-            "aeg",
-            "lugu"
-          ]
         },
         {
           "f": "on",
@@ -390,9 +170,14 @@
           "p": "D"
         },
         {
-          "f": "pikk",
-          "l": "pikk",
+          "f": "vana",
+          "l": "vana",
           "p": "A"
+        },
+        {
+          "f": "linn",
+          "l": "linn",
+          "p": "S"
         },
         {
           "f": ".",
@@ -403,7 +188,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Üks vana raamat räägib 1030. aastast ja nimetab seal ka Tartut.",
+      "text": "Üks vana raamat räägib, mis oli Tartus aastal 1030.",
       "para": 1,
       "tokens": [
         {
@@ -427,109 +212,40 @@
           "p": "V"
         },
         {
-          "f": "1030.",
-          "l": "1030.",
-          "p": "O"
+          "f": ",",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "aastast",
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Tartus",
+          "l": "Tartu",
+          "p": "H"
+        },
+        {
+          "f": "aastal",
           "l": "aasta",
           "p": "S"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "nimetab",
-          "l": "nimetama",
-          "p": "V"
-        },
-        {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "Tartut",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
+          "f": "1030.",
+          "l": "1030.",
+          "p": "O"
         }
       ]
     },
     {
       "speaker": "narrator",
-      "text": "Sellepärast nimetavad mõned Tartut Baltimaade kõige vanemaks linnaks.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Sellepärast",
-          "l": "sellepärast",
-          "p": "D",
-          "parts": [
-            "see",
-            "pärast"
-          ]
-        },
-        {
-          "f": "nimetavad",
-          "l": "nimetama",
-          "p": "V"
-        },
-        {
-          "f": "mõned",
-          "l": "mõni",
-          "p": "P"
-        },
-        {
-          "f": "Tartut",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "Baltimaade",
-          "l": "Baltimaa",
-          "p": "H"
-        },
-        {
-          "f": "kõige",
-          "l": "kõige",
-          "p": "D"
-        },
-        {
-          "f": "vanemaks",
-          "l": "vanem",
-          "p": "C",
-          "alt": [
-            "vana"
-          ]
-        },
-        {
-          "f": "linnaks",
-          "l": "linn",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Läbi sajandite läks linn sageli ühelt riigilt teisele.",
+      "text": "Läbi linna läheb jõgi.",
       "para": 1,
       "tokens": [
         {
@@ -538,39 +254,19 @@
           "p": "K"
         },
         {
-          "f": "sajandite",
-          "l": "sajand",
-          "p": "S"
-        },
-        {
-          "f": "läks",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "linn",
+          "f": "linna",
           "l": "linn",
           "p": "S"
         },
         {
-          "f": "sageli",
-          "l": "sageli",
-          "p": "D"
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
         },
         {
-          "f": "ühelt",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "riigilt",
-          "l": "riik",
+          "f": "jõgi",
+          "l": "jõgi",
           "p": "S"
-        },
-        {
-          "f": "teisele",
-          "l": "teine",
-          "p": "P"
         },
         {
           "f": ".",
@@ -581,47 +277,49 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ka nimesid oli linnal mitu: saksa keeles oli see Dorpat ja vanas vene keeles Jurjev.",
+      "text": "Jõe nimi on Emajõgi.",
       "para": 1,
       "tokens": [
         {
-          "f": "Ka",
-          "l": "ka",
-          "p": "D"
+          "f": "Jõe",
+          "l": "jõgi",
+          "p": "S"
         },
         {
-          "f": "nimesid",
+          "f": "nimi",
           "l": "nimi",
           "p": "S"
         },
         {
-          "f": "oli",
+          "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "linnal",
-          "l": "linn",
-          "p": "S"
+          "f": "Emajõgi",
+          "l": "Emajõgi",
+          "p": "H"
         },
         {
-          "f": "mitu",
-          "l": "mitu",
-          "p": "P"
-        },
-        {
-          "f": ":",
+          "f": ".",
           "l": null,
           "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vanal ajal oli see jõgi tähtis tee Vene linnadesse.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Vanal",
+          "l": "vana",
+          "p": "A"
         },
         {
-          "f": "saksa",
-          "l": "saksa",
-          "p": "G"
-        },
-        {
-          "f": "keeles",
-          "l": "keel",
+          "f": "ajal",
+          "l": "aeg",
           "p": "S"
         },
         {
@@ -635,34 +333,29 @@
           "p": "P"
         },
         {
-          "f": "Dorpat",
-          "l": "Dorpat",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "vanas",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "vene",
-          "l": "vene",
-          "p": "G"
-        },
-        {
-          "f": "keeles",
-          "l": "keel",
+          "f": "jõgi",
+          "l": "jõgi",
           "p": "S"
         },
         {
-          "f": "Jurjev",
-          "l": "Jurjev",
+          "f": "tähtis",
+          "l": "tähtis",
+          "p": "A"
+        },
+        {
+          "f": "tee",
+          "l": "tee",
+          "p": "S"
+        },
+        {
+          "f": "Vene",
+          "l": "Vene",
           "p": "H"
+        },
+        {
+          "f": "linnadesse",
+          "l": "linn",
+          "p": "S"
         },
         {
           "f": ".",
@@ -673,93 +366,16 @@
     },
     {
       "speaker": "narrator",
-      "text": "Alates 1625. aastast kuulus Tartu Rootsile.",
+      "text": "Tartu ülikool on aastast 1632.",
       "para": 2,
       "tokens": [
-        {
-          "f": "Alates",
-          "l": "alates",
-          "p": "K"
-        },
-        {
-          "f": "1625.",
-          "l": "1625.",
-          "p": "O"
-        },
-        {
-          "f": "aastast",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "kuulus",
-          "l": "kuuluma",
-          "p": "V"
-        },
         {
           "f": "Tartu",
           "l": "Tartu",
           "p": "H"
         },
         {
-          "f": "Rootsile",
-          "l": "Rootsi",
-          "p": "H"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Samal sajandil, 1632. aastal, sai linn ülikooli.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Samal",
-          "l": "sama",
-          "p": "P"
-        },
-        {
-          "f": "sajandil",
-          "l": "sajand",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "1632.",
-          "l": "1632.",
-          "p": "O"
-        },
-        {
-          "f": "aastal",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "sai",
-          "l": "saama",
-          "p": "V"
-        },
-        {
-          "f": "linn",
-          "l": "linn",
-          "p": "S"
-        },
-        {
-          "f": "ülikooli",
+          "f": "ülikool",
           "l": "ülikool",
           "p": "S",
           "parts": [
@@ -768,9 +384,19 @@
           ]
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "aastast",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "1632.",
+          "l": "1632.",
+          "p": "O"
         }
       ]
     },
@@ -825,37 +451,83 @@
     },
     {
       "speaker": "narrator",
-      "text": "1919. aastal alustas ülikool tööd eesti keeles.",
+      "text": "Ka praegu õpib seal väga palju noori inimesi.",
       "para": 2,
       "tokens": [
         {
-          "f": "1919.",
-          "l": "1919.",
-          "p": "O"
+          "f": "Ka",
+          "l": "ka",
+          "p": "D"
         },
         {
-          "f": "aastal",
-          "l": "aasta",
-          "p": "S"
+          "f": "praegu",
+          "l": "praegu",
+          "p": "D"
         },
         {
-          "f": "alustas",
-          "l": "alustama",
+          "f": "õpib",
+          "l": "õppima",
           "p": "V"
         },
         {
-          "f": "ülikool",
-          "l": "ülikool",
-          "p": "S",
-          "parts": [
-            "üli",
-            "kool"
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "noori",
+          "l": "noor",
+          "p": "A"
+        },
+        {
+          "f": "inimesi",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Alguses ei olnud seal eesti keelt.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Alguses",
+          "l": "algus",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "olnud",
+          "l": "olema",
+          "p": "V",
+          "alt": [
+            "olnud"
           ]
         },
         {
-          "f": "tööd",
-          "l": "töö",
-          "p": "S"
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
         },
         {
           "f": "eesti",
@@ -863,7 +535,7 @@
           "p": "G"
         },
         {
-          "f": "keeles",
+          "f": "keelt",
           "l": "keel",
           "p": "S"
         },
@@ -876,12 +548,82 @@
     },
     {
       "speaker": "narrator",
-      "text": "Haridus on Tartus ka praegu väga tähtis: rohkem kui iga kolmas Eesti üliõpilane õpib siin.",
+      "text": "Eesti keeles saab seal õppida 1919. aastast.",
       "para": 2,
       "tokens": [
         {
-          "f": "Haridus",
-          "l": "haridus",
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "keeles",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "õppida",
+          "l": "õppima",
+          "p": "V"
+        },
+        {
+          "f": "1919.",
+          "l": "1919.",
+          "p": "O"
+        },
+        {
+          "f": "aastast",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ka Eesti kõige vanem teater on Tartus.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "vanem",
+          "l": "vanem",
+          "p": "C",
+          "alt": [
+            "vana"
+          ]
+        },
+        {
+          "f": "teater",
+          "l": "teater",
           "p": "S"
         },
         {
@@ -895,73 +637,36 @@
           "p": "H"
         },
         {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "praegu",
-          "l": "praegu",
-          "p": "D"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "tähtis",
-          "l": "tähtis",
-          "p": "A"
-        },
-        {
-          "f": ":",
+          "f": ".",
           "l": null,
           "p": "Z"
-        },
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Selle nimi on Vanemuine.",
+      "para": 3,
+      "tokens": [
         {
-          "f": "rohkem",
-          "l": "rohkem",
-          "p": "D"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "iga",
-          "l": "iga",
+          "f": "Selle",
+          "l": "see",
           "p": "P"
         },
         {
-          "f": "kolmas",
-          "l": "kolmas",
-          "p": "O"
+          "f": "nimi",
+          "l": "nimi",
+          "p": "S"
         },
         {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "üliõpilane",
-          "l": "üliõpilane",
-          "p": "S",
-          "parts": [
-            "üli",
-            "õpilane"
-          ]
-        },
-        {
-          "f": "õpib",
-          "l": "õppima",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
+          "f": "Vanemuine",
+          "l": "Vanemuine",
+          "p": "H"
         },
         {
           "f": ".",
@@ -972,59 +677,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Sellepärast nimetavad inimesed Tartut Eesti hariduse keskuseks.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Sellepärast",
-          "l": "sellepärast",
-          "p": "D",
-          "parts": [
-            "see",
-            "pärast"
-          ]
-        },
-        {
-          "f": "nimetavad",
-          "l": "nimetama",
-          "p": "V"
-        },
-        {
-          "f": "inimesed",
-          "l": "inimene",
-          "p": "S"
-        },
-        {
-          "f": "Tartut",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "hariduse",
-          "l": "haridus",
-          "p": "S"
-        },
-        {
-          "f": "keskuseks",
-          "l": "keskus",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Tartul on veel üks ilus nimi: heade mõtete linn.",
-      "para": 3,
+      "text": "Tartul on veel üks nimi: heade mõtete linn.",
+      "para": 4,
       "tokens": [
         {
           "f": "Tartul",
@@ -1045,11 +699,6 @@
           "f": "üks",
           "l": "üks",
           "p": "P"
-        },
-        {
-          "f": "ilus",
-          "l": "ilus",
-          "p": "A"
         },
         {
           "f": "nimi",
@@ -1086,7 +735,7 @@
     {
       "speaker": "narrator",
       "text": "Miks?",
-      "para": 3,
+      "para": 4,
       "tokens": [
         {
           "f": "Miks",
@@ -1102,26 +751,21 @@
     },
     {
       "speaker": "narrator",
-      "text": "Selle nime autor ütles, et tema jaoks on Tartus palju head ja seal sünnivad head mõtted.",
-      "para": 3,
+      "text": "See nimi ütleb, et Tartus sünnivad head mõtted.",
+      "para": 4,
       "tokens": [
         {
-          "f": "Selle",
+          "f": "See",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "nime",
+          "f": "nimi",
           "l": "nimi",
           "p": "S"
         },
         {
-          "f": "autor",
-          "l": "autor",
-          "p": "S"
-        },
-        {
-          "f": "ütles",
+          "f": "ütleb",
           "l": "ütlema",
           "p": "V"
         },
@@ -1136,44 +780,9 @@
           "p": "J"
         },
         {
-          "f": "tema",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "jaoks",
-          "l": "jaoks",
-          "p": "K"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
           "f": "Tartus",
           "l": "Tartu",
           "p": "H"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": "head",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
         },
         {
           "f": "sünnivad",
@@ -1199,379 +808,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ja Eesti ajaloos oli Tartu sageli esimene.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "ajaloos",
-          "l": "ajalugu",
-          "p": "S",
-          "parts": [
-            "aeg",
-            "lugu"
-          ]
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Tartu",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "sageli",
-          "l": "sageli",
-          "p": "D"
-        },
-        {
-          "f": "esimene",
-          "l": "esimene",
-          "p": "O"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Näiteks 1869. aastal oli siin Eesti esimene suur laulupidu.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Näiteks",
-          "l": "näiteks",
-          "p": "D",
-          "alt": [
-            "näide"
-          ]
-        },
-        {
-          "f": "1869.",
-          "l": "1869.",
-          "p": "O"
-        },
-        {
-          "f": "aastal",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "esimene",
-          "l": "esimene",
-          "p": "O"
-        },
-        {
-          "f": "suur",
-          "l": "suur",
-          "p": "A"
-        },
-        {
-          "f": "laulupidu",
-          "l": "laulupidu",
-          "p": "S",
-          "parts": [
-            "laul",
-            "pidu"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Aasta hiljem alustas Tartus tööd teater Vanemuine.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Aasta",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "hiljem",
-          "l": "hiljem",
-          "p": "D"
-        },
-        {
-          "f": "alustas",
-          "l": "alustama",
-          "p": "V"
-        },
-        {
-          "f": "Tartus",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "tööd",
-          "l": "töö",
-          "p": "S"
-        },
-        {
-          "f": "teater",
-          "l": "teater",
-          "p": "S"
-        },
-        {
-          "f": "Vanemuine",
-          "l": "Vanemuine",
-          "p": "H"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "See töötab ka praegu ja on Eesti kõige vanem teater.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "töötab",
-          "l": "töötama",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "praegu",
-          "l": "praegu",
-          "p": "D"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "kõige",
-          "l": "kõige",
-          "p": "D"
-        },
-        {
-          "f": "vanem",
-          "l": "vanem",
-          "p": "C",
-          "alt": [
-            "vana"
-          ]
-        },
-        {
-          "f": "teater",
-          "l": "teater",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "2024. aastal oli Tartu üks kolmest Euroopa kultuuripealinnast.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "2024.",
-          "l": "2024.",
-          "p": "O"
-        },
-        {
-          "f": "aastal",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Tartu",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "kolmest",
-          "l": "kolm",
-          "p": "N"
-        },
-        {
-          "f": "Euroopa",
-          "l": "Euroopa",
-          "p": "H"
-        },
-        {
-          "f": "kultuuripealinnast",
-          "l": "kultuuripealinn",
-          "p": "S",
-          "parts": [
-            "kultuur",
-            "pea",
-            "linn"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Mida Tartus vaadata?",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Mida",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "Tartus",
-          "l": "Tartu",
-          "p": "H"
-        },
-        {
-          "f": "vaadata",
-          "l": "vaatama",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Linna keskel on Toomemägi, vana ja roheline park.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Linna",
-          "l": "linn",
-          "p": "S"
-        },
-        {
-          "f": "keskel",
-          "l": "keskel",
-          "p": "K"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Toomemägi",
-          "l": "toomemägi",
-          "p": "S",
-          "parts": [
-            "tooma",
-            "mägi"
-          ]
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "vana",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "roheline",
-          "l": "roheline",
-          "p": "A"
-        },
-        {
-          "f": "park",
-          "l": "park",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Seal on ka suur vana kirik, aga osa sellest on kadunud.",
+      "text": "Seal on ju palju noori ja vana ülikool!",
       "para": 4,
       "tokens": [
         {
@@ -1585,14 +822,24 @@
           "p": "V"
         },
         {
-          "f": "ka",
-          "l": "ka",
+          "f": "ju",
+          "l": "ju",
           "p": "D"
         },
         {
-          "f": "suur",
-          "l": "suur",
-          "p": "A"
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "noori",
+          "l": "noor",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
           "f": "vana",
@@ -1600,82 +847,7 @@
           "p": "A"
         },
         {
-          "f": "kirik",
-          "l": "kirik",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "osa",
-          "l": "osa",
-          "p": "S"
-        },
-        {
-          "f": "sellest",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kadunud",
-          "l": "kaduma",
-          "p": "V",
-          "alt": [
-            "kadunud"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Kiriku teises osas on nüüd ülikooli muuseum.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Kiriku",
-          "l": "kirik",
-          "p": "S"
-        },
-        {
-          "f": "teises",
-          "l": "teine",
-          "p": "P"
-        },
-        {
-          "f": "osas",
-          "l": "osa",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "nüüd",
-          "l": "nüüd",
-          "p": "D"
-        },
-        {
-          "f": "ülikooli",
+          "f": "ülikool",
           "l": "ülikool",
           "p": "S",
           "parts": [
@@ -1684,12 +856,7 @@
           ]
         },
         {
-          "f": "muuseum",
-          "l": "muuseum",
-          "p": "S"
-        },
-        {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         }
@@ -1697,150 +864,85 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tartu kõige suurem muuseum on Eesti Rahva Muuseum.",
-      "para": 4,
+      "text": "Ja kui sa enam mõelda ei taha, siis mine jõe juurde.",
+      "para": 5,
       "tokens": [
         {
-          "f": "Tartu",
-          "l": "Tartu",
-          "p": "H"
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": "kõige",
-          "l": "kõige",
-          "p": "D"
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
         },
         {
-          "f": "suurem",
-          "l": "suurem",
-          "p": "C",
-          "alt": [
-            "suur"
-          ]
-        },
-        {
-          "f": "muuseum",
-          "l": "muuseum",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "Rahva",
-          "l": "Rahvas",
-          "p": "H",
-          "alt": [
-            "Rahva"
-          ]
-        },
-        {
-          "f": "Muuseum",
-          "l": "muuseum",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Sellel on suur uus hoone.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Sellel",
-          "l": "see",
+          "f": "sa",
+          "l": "sina",
           "p": "P"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "suur",
-          "l": "suur",
-          "p": "A"
-        },
-        {
-          "f": "uus",
-          "l": "uus",
-          "p": "A"
-        },
-        {
-          "f": "hoone",
-          "l": "hoone",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Suvel on Emajõel eriti tore.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Suvel",
-          "l": "suvi",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Emajõel",
-          "l": "Emajõgi",
-          "p": "H"
-        },
-        {
-          "f": "eriti",
-          "l": "eriti",
+          "f": "enam",
+          "l": "enam",
           "p": "D"
         },
         {
-          "f": "tore",
-          "l": "tore",
-          "p": "A"
+          "f": "mõelda",
+          "l": "mõtlema",
+          "p": "V"
         },
         {
-          "f": ".",
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "taha",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": ",",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Jõe juures on kohvikud ja jõe peal sõidavad väikesed laevad.",
-      "para": 4,
-      "tokens": [
+        },
         {
-          "f": "Jõe",
+          "f": "siis",
+          "l": "siis",
+          "p": "J"
+        },
+        {
+          "f": "mine",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "jõe",
           "l": "jõgi",
           "p": "S"
         },
         {
-          "f": "juures",
-          "l": "juures",
+          "f": "juurde",
+          "l": "juurde",
           "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal on kohvikud ja suvel on seal väga ilus.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
         },
         {
           "f": "on",
@@ -1858,32 +960,29 @@
           "p": "J"
         },
         {
-          "f": "jõe",
-          "l": "jõgi",
+          "f": "suvel",
+          "l": "suvi",
           "p": "S"
         },
         {
-          "f": "peal",
-          "l": "peal",
-          "p": "K"
-        },
-        {
-          "f": "sõidavad",
-          "l": "sõitma",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "väikesed",
-          "l": "väike",
-          "p": "A",
-          "alt": [
-            "väikene"
-          ]
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
         },
         {
-          "f": "laevad",
-          "l": "laev",
-          "p": "S"
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "ilus",
+          "l": "ilus",
+          "p": "A"
         },
         {
           "f": ".",
@@ -1895,101 +994,52 @@
   ],
   "newWords": [
     {
-      "form": "elaniku",
-      "lemma": "elanik",
-      "ru": "житель",
-      "en": "inhabitant",
+      "form": "jõgi",
+      "lemma": "jõgi",
+      "ru": "река",
+      "en": "river",
       "kind": "new"
     },
     {
-      "form": "tähtis",
-      "lemma": "tähtis",
-      "ru": "важный",
-      "en": "important",
-      "kind": "new"
-    },
-    {
-      "form": "ajalugu",
-      "lemma": "ajalugu",
-      "ru": "история",
-      "en": "history",
-      "kind": "new"
-    },
-    {
-      "form": "nimetab",
-      "lemma": "nimetama",
-      "ru": "называть, упоминать",
-      "en": "to name, to mention",
-      "kind": "new"
-    },
-    {
-      "form": "sajandite",
-      "lemma": "sajand",
-      "ru": "век, столетие",
-      "en": "century",
-      "kind": "new"
-    },
-    {
-      "form": "ülikooli",
+      "form": "ülikool",
       "lemma": "ülikool",
       "ru": "университет",
       "en": "university",
-      "kind": "extra"
-    },
-    {
-      "form": "Haridus",
-      "lemma": "haridus",
-      "ru": "образование",
-      "en": "education",
-      "kind": "new"
-    },
-    {
-      "form": "üliõpilane",
-      "lemma": "üliõpilane",
-      "ru": "студент",
-      "en": "student",
-      "kind": "extra"
-    },
-    {
-      "form": "sageli",
-      "lemma": "sageli",
-      "ru": "часто",
-      "en": "often",
-      "kind": "new"
+      "kind": "borrowed"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Mis alustas Tartus tööd 1632. aastal?",
+      "text": "Mis on Emajõgi?",
       "options": [
-        "teater",
-        "ülikool",
-        "muuseum"
+        "Tartu ülikool.",
+        "Vana teater.",
+        "Jõgi Tartus."
       ],
-      "answer": 1,
-      "explanation": "Siis kuulus Tartu Rootsile ja linnas alustas tööd ülikool."
+      "answer": 2,
+      "explanation": "Emajõgi läheb läbi Tartu linna."
+    },
+    {
+      "type": "choice",
+      "text": "Mis aastast saab Tartu ülikoolis õppida eesti keeles?",
+      "options": [
+        "1919. aastast.",
+        "1632. aastast.",
+        "1030. aastast."
+      ],
+      "answer": 0,
+      "explanation": "Alguses olid ülikoolis teised keeled."
     },
     {
       "type": "truefalse",
-      "text": "Eestis ei ole ühtegi linna, kus elab rohkem inimesi kui Tartus.",
+      "text": "Tartu on Eesti kõige suurem linn.",
       "options": [
         "õige",
         "vale"
       ],
       "answer": 1,
-      "explanation": "Tallinn on Tartust suurem."
-    },
-    {
-      "type": "choice",
-      "text": "Miks on Tartul nimi „heade mõtete linn“?",
-      "options": [
-        "Ühe inimese arvates sünnivad Tartus head mõtted.",
-        "See on Tartu vana saksakeelne nimi.",
-        "Nii nimetas linna juba üks väga vana raamat."
-      ],
-      "answer": 0,
-      "explanation": "Nime autori jaoks on Tartu koht, kus inimestele tulevad head mõtted."
+      "explanation": "Tallinn on suurem kui Tartu."
     }
   ],
   "sources": [
@@ -2022,16 +1072,6 @@
       "title": "Tunnuslausetega tundmatuks!",
       "url": "https://www.postimees.ee/1521427/tunnuslausetega-tundmatuks",
       "site": "Postimees"
-    },
-    {
-      "title": "Tartu liiklusuuring 2026",
-      "url": "https://tartu.ee/sites/default/files/research_import/2026-08/2026-T036%20Tartu%20liiklusuuring%202026%20SELETUSKIRI.pdf",
-      "site": "Tartu linn"
     }
-  ],
-  "audio": {
-    "story": "audio/0028/story.mp3",
-    "timings": "audio/0028/timings.json",
-    "version": "dab7b85e98"
-  }
+  ]
 }

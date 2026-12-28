@@ -2,7 +2,7 @@
   "id": "0012",
   "title": "Suur Tõll",
   "format": "explainer",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "legends",
     "islands"
@@ -11,33 +11,33 @@
   "segments": [
     {
       "speaker": "narrator",
-      "text": "Paljud Saaremaa vanad legendid räägivad Suurest Tõllust.",
+      "text": "Saaremaal räägivad inimesed vanu lugusid Suurest Tõllust.",
       "para": 0,
       "tokens": [
         {
-          "f": "Paljud",
-          "l": "palju",
-          "p": "P"
-        },
-        {
-          "f": "Saaremaa",
+          "f": "Saaremaal",
           "l": "Saaremaa",
           "p": "H"
-        },
-        {
-          "f": "vanad",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "legendid",
-          "l": "legend",
-          "p": "S"
         },
         {
           "f": "räägivad",
           "l": "rääkima",
           "p": "V"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "vanu",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "lugusid",
+          "l": "lugu",
+          "p": "S"
         },
         {
           "f": "Suurest",
@@ -58,48 +58,23 @@
     },
     {
       "speaker": "narrator",
-      "text": "Neid lugusid räägivad vanemad lastele juba väga kaua.",
-      "para": 0,
+      "text": "Tõll elab Saaremaal.",
+      "para": 1,
       "tokens": [
         {
-          "f": "Neid",
-          "l": "see",
-          "p": "P"
+          "f": "Tõll",
+          "l": "Tõll",
+          "p": "H"
         },
         {
-          "f": "lugusid",
-          "l": "lugu",
-          "p": "S"
-        },
-        {
-          "f": "räägivad",
-          "l": "rääkima",
+          "f": "elab",
+          "l": "elama",
           "p": "V"
         },
         {
-          "f": "vanemad",
-          "l": "vanem",
-          "p": "S"
-        },
-        {
-          "f": "lastele",
-          "l": "laps",
-          "p": "S"
-        },
-        {
-          "f": "juba",
-          "l": "juba",
-          "p": "D"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "kaua",
-          "l": "kaua",
-          "p": "D"
+          "f": "Saaremaal",
+          "l": "Saaremaa",
+          "p": "H"
         },
         {
           "f": ".",
@@ -110,28 +85,18 @@
     },
     {
       "speaker": "narrator",
-      "text": "Legendi järgi on Tõll väga suur ja tugev hiiglane.",
-      "para": 0,
+      "text": "Ta on väga suur mees.",
+      "para": 1,
       "tokens": [
         {
-          "f": "Legendi",
-          "l": "legend",
-          "p": "S"
-        },
-        {
-          "f": "järgi",
-          "l": "järgi",
-          "p": "K"
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
         },
         {
           "f": "on",
           "l": "olema",
           "p": "V"
-        },
-        {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
         },
         {
           "f": "väga",
@@ -144,18 +109,8 @@
           "p": "A"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "tugev",
-          "l": "tugev",
-          "p": "A"
-        },
-        {
-          "f": "hiiglane",
-          "l": "hiiglane",
+          "f": "mees",
+          "l": "mees",
           "p": "S"
         },
         {
@@ -167,141 +122,52 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tema naine Piret ja vend Leiger on samuti hiiglased.",
-      "para": 0,
+      "text": "Kui ta tahab teisele saarele minna, siis läheb ta läbi mere.",
+      "para": 1,
       "tokens": [
         {
-          "f": "Tema",
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "ta",
           "l": "tema",
           "p": "P"
         },
         {
-          "f": "naine",
-          "l": "naine",
-          "p": "S"
-        },
-        {
-          "f": "Piret",
-          "l": "Piret",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "vend",
-          "l": "vend",
-          "p": "S"
-        },
-        {
-          "f": "Leiger",
-          "l": "Leiger",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
+          "f": "tahab",
+          "l": "tahtma",
           "p": "V"
         },
         {
-          "f": "samuti",
-          "l": "samuti",
-          "p": "D"
+          "f": "teisele",
+          "l": "teine",
+          "p": "P"
         },
         {
-          "f": "hiiglased",
-          "l": "hiiglane",
+          "f": "saarele",
+          "l": "saar",
           "p": "S"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Tõll läheb ka merest läbi: vesi on talle ainult kõhuni.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
-        },
-        {
-          "f": "läheb",
+          "f": "minna",
           "l": "minema",
           "p": "V"
         },
         {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "merest",
-          "l": "meri",
-          "p": "S"
-        },
-        {
-          "f": "läbi",
-          "l": "läbi",
-          "p": "D"
-        },
-        {
-          "f": ":",
+          "f": ",",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "vesi",
-          "l": "vesi",
-          "p": "S"
+          "f": "siis",
+          "l": "siis",
+          "p": "J"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "talle",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "ainult",
-          "l": "ainult",
-          "p": "D"
-        },
-        {
-          "f": "kõhuni",
-          "l": "kõht",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Käes hoiab ta pikka puud.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Käes",
-          "l": "käsi",
-          "p": "S"
-        },
-        {
-          "f": "hoiab",
-          "l": "hoidma",
+          "f": "läheb",
+          "l": "minema",
           "p": "V"
         },
         {
@@ -310,13 +176,13 @@
           "p": "P"
         },
         {
-          "f": "pikka",
-          "l": "pikk",
-          "p": "A"
+          "f": "läbi",
+          "l": "läbi",
+          "p": "K"
         },
         {
-          "f": "puud",
-          "l": "puu",
+          "f": "mere",
+          "l": "meri",
           "p": "S"
         },
         {
@@ -328,58 +194,33 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tõll sööb palju kapsast ja tema kapsad kasvavad Ruhnu saarel.",
+      "text": "Tema naise nimi on Piret.",
       "para": 1,
       "tokens": [
         {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
-        },
-        {
-          "f": "sööb",
-          "l": "sööma",
-          "p": "V"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": "kapsast",
-          "l": "kapsas",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "tema",
+          "f": "Tema",
           "l": "tema",
           "p": "P"
         },
         {
-          "f": "kapsad",
-          "l": "kapsas",
+          "f": "naise",
+          "l": "naine",
           "p": "S"
         },
         {
-          "f": "kasvavad",
-          "l": "kasvama",
+          "f": "nimi",
+          "l": "nimi",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "Ruhnu",
-          "l": "Ruhnu",
+          "f": "Piret",
+          "l": "Piret",
           "p": "H"
-        },
-        {
-          "f": "saarel",
-          "l": "saar",
-          "p": "S"
         },
         {
           "f": ".",
@@ -390,7 +231,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Piret paneb vee tulele ja poole tunni pärast on Tõll kapsastega juba kodus.",
+      "text": "Piret paneb vee tulele ja Tõll läheb Ruhnu saarele.",
       "para": 1,
       "tokens": [
         {
@@ -419,7 +260,71 @@
           "p": "J"
         },
         {
-          "f": "poole",
+          "f": "Tõll",
+          "l": "Tõll",
+          "p": "H"
+        },
+        {
+          "f": "läheb",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "Ruhnu",
+          "l": "Ruhnu",
+          "p": "H"
+        },
+        {
+          "f": "saarele",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal on tema aed.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "aed",
+          "l": "aed",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Poole tunni pärast on ta jälle kodus ja Piret teeb suppi.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Poole",
           "l": "pool",
           "p": "N"
         },
@@ -439,18 +344,13 @@
           "p": "V"
         },
         {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
         },
         {
-          "f": "kapsastega",
-          "l": "kapsas",
-          "p": "S"
-        },
-        {
-          "f": "juba",
-          "l": "juba",
+          "f": "jälle",
+          "l": "jälle",
           "p": "D"
         },
         {
@@ -459,6 +359,26 @@
           "p": "S"
         },
         {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Piret",
+          "l": "Piret",
+          "p": "H"
+        },
+        {
+          "f": "teeb",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "suppi",
+          "l": "supp",
+          "p": "S"
+        },
+        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -467,7 +387,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tõll viskab suurte kividega oma vaenlasi, näiteks Vanapaganat.",
+      "text": "Tõll aitab saare inimesi.",
       "para": 2,
       "tokens": [
         {
@@ -476,51 +396,19 @@
           "p": "H"
         },
         {
-          "f": "viskab",
-          "l": "viskama",
+          "f": "aitab",
+          "l": "aitama",
           "p": "V"
         },
         {
-          "f": "suurte",
-          "l": "suur",
-          "p": "A"
-        },
-        {
-          "f": "kividega",
-          "l": "kivi",
+          "f": "saare",
+          "l": "saar",
           "p": "S"
         },
         {
-          "f": "oma",
-          "l": "oma",
-          "p": "P"
-        },
-        {
-          "f": "vaenlasi",
-          "l": "vaenlane",
+          "f": "inimesi",
+          "l": "inimene",
           "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "näiteks",
-          "l": "näiteks",
-          "p": "D",
-          "alt": [
-            "näide"
-          ]
-        },
-        {
-          "f": "Vanapaganat",
-          "l": "vanapagan",
-          "p": "S",
-          "parts": [
-            "vana",
-            "pagan"
-          ]
         },
         {
           "f": ".",
@@ -531,70 +419,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Legendi järgi on need kivid praegu Saaremaa külades ja metsades.",
+      "text": "Ühel päeval tulevad üle mere võõrad mehed.",
       "para": 2,
-      "tokens": [
-        {
-          "f": "Legendi",
-          "l": "legend",
-          "p": "S"
-        },
-        {
-          "f": "järgi",
-          "l": "järgi",
-          "p": "K"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "need",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "kivid",
-          "l": "kivi",
-          "p": "S"
-        },
-        {
-          "f": "praegu",
-          "l": "praegu",
-          "p": "D"
-        },
-        {
-          "f": "Saaremaa",
-          "l": "Saaremaa",
-          "p": "H"
-        },
-        {
-          "f": "külades",
-          "l": "küla",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "metsades",
-          "l": "mets",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ühel päeval tulevad üle mere Sõrvesse võõrad mehed.",
-      "para": 3,
       "tokens": [
         {
           "f": "Ühel",
@@ -622,11 +448,6 @@
           "p": "S"
         },
         {
-          "f": "Sõrvesse",
-          "l": "Sõrve",
-          "p": "H"
-        },
-        {
           "f": "võõrad",
           "l": "võõras",
           "p": "A"
@@ -645,216 +466,23 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tõll läheb kohe saare inimestele appi.",
-      "para": 3,
+      "text": "Neid on palju, aga Tõll kaitseb saart.",
+      "para": 2,
       "tokens": [
         {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
-        },
-        {
-          "f": "läheb",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "kohe",
-          "l": "kohe",
-          "p": "D"
-        },
-        {
-          "f": "saare",
-          "l": "saar",
-          "p": "S"
-        },
-        {
-          "f": "inimestele",
-          "l": "inimene",
-          "p": "S"
-        },
-        {
-          "f": "appi",
-          "l": "abi",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ta lööb võõraid maha vanade puust ratastega.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "lööb",
-          "l": "lööma",
-          "p": "V"
-        },
-        {
-          "f": "võõraid",
-          "l": "võõras",
-          "p": "A"
-        },
-        {
-          "f": "maha",
-          "l": "maha",
-          "p": "D"
-        },
-        {
-          "f": "vanade",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "puust",
-          "l": "puu",
-          "p": "S"
-        },
-        {
-          "f": "ratastega",
-          "l": "ratas",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Siis lööb üks võõras Tõllul pea maha.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "lööb",
-          "l": "lööma",
-          "p": "V"
-        },
-        {
-          "f": "üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "võõras",
-          "l": "võõras",
-          "p": "A"
-        },
-        {
-          "f": "Tõllul",
-          "l": "Tõll",
-          "p": "H"
-        },
-        {
-          "f": "pea",
-          "l": "pea",
-          "p": "D"
-        },
-        {
-          "f": "maha",
-          "l": "maha",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Üks ratas kaob ja keegi ei leia seda.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "ratas",
-          "l": "ratas",
-          "p": "S"
-        },
-        {
-          "f": "kaob",
-          "l": "kaduma",
-          "p": "V"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "keegi",
-          "l": "keegi",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "leia",
-          "l": "leidma",
-          "p": "V"
-        },
-        {
-          "f": "seda",
+          "f": "Neid",
           "l": "see",
           "p": "P"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Tõll võtab oma pea, hoiab seda käes ja läheb koju.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
-        },
-        {
-          "f": "võtab",
-          "l": "võtma",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "oma",
-          "l": "oma",
-          "p": "P"
-        },
-        {
-          "f": "pea",
-          "l": "pea",
-          "p": "S"
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
         },
         {
           "f": ",",
@@ -862,9 +490,44 @@
           "p": "Z"
         },
         {
-          "f": "hoiab",
-          "l": "hoidma",
-          "p": "V"
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "Tõll",
+          "l": "Tõll",
+          "p": "H"
+        },
+        {
+          "f": "kaitseb",
+          "l": "kaitsma",
+          "p": "V",
+          "alt": [
+            "kaitsema"
+          ]
+        },
+        {
+          "f": "saart",
+          "l": "saar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pärast seda ei ole seal enam võõraid mehi.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
         },
         {
           "f": "seda",
@@ -872,56 +535,19 @@
           "p": "P"
         },
         {
-          "f": "käes",
-          "l": "käsi",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "läheb",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "koju",
-          "l": "kodu",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Teel ei suuda ta enam käia ja sureb.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Teel",
-          "l": "tee",
-          "p": "S"
-        },
-        {
           "f": "ei",
           "l": "ei",
           "p": "V"
         },
         {
-          "f": "suuda",
-          "l": "suutma",
+          "f": "ole",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
         },
         {
           "f": "enam",
@@ -929,18 +555,55 @@
           "p": "D"
         },
         {
-          "f": "käia",
-          "l": "käima",
-          "p": "V"
+          "f": "võõraid",
+          "l": "võõras",
+          "p": "A"
         },
         {
-          "f": "ja",
-          "l": "ja",
+          "f": "mehi",
+          "l": "mees",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aga koju Tõll enam ei tule.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Aga",
+          "l": "aga",
           "p": "J"
         },
         {
-          "f": "sureb",
-          "l": "surema",
+          "f": "koju",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": "Tõll",
+          "l": "Tõll",
+          "p": "H"
+        },
+        {
+          "f": "enam",
+          "l": "enam",
+          "p": "D"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tule",
+          "l": "tulema",
           "p": "V"
         },
         {
@@ -952,130 +615,23 @@
     },
     {
       "speaker": "narrator",
-      "text": "Enne surma ütleb Tõll: „Kutsuge mind ja ma tulen appi!“",
-      "para": 4,
+      "text": "Nüüd on ta maa all.",
+      "para": 2,
       "tokens": [
         {
-          "f": "Enne",
-          "l": "enne",
-          "p": "K"
-        },
-        {
-          "f": "surma",
-          "l": "surm",
-          "p": "S"
-        },
-        {
-          "f": "ütleb",
-          "l": "ütlema",
-          "p": "V"
-        },
-        {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kutsuge",
-          "l": "kutsuma",
-          "p": "V"
-        },
-        {
-          "f": "mind",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "tulen",
-          "l": "tulema",
-          "p": "V"
-        },
-        {
-          "f": "appi",
-          "l": "abi",
-          "p": "S"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Mitmes Saaremaa külas räägivad inimesed: siin puhkab Tõll maa all.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Mitmes",
-          "l": "mitu",
-          "p": "P"
-        },
-        {
-          "f": "Saaremaa",
-          "l": "Saaremaa",
-          "p": "H"
-        },
-        {
-          "f": "külas",
-          "l": "küla",
-          "p": "S"
-        },
-        {
-          "f": "räägivad",
-          "l": "rääkima",
-          "p": "V"
-        },
-        {
-          "f": "inimesed",
-          "l": "inimene",
-          "p": "S"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
+          "f": "Nüüd",
+          "l": "nüüd",
           "p": "D"
         },
         {
-          "f": "puhkab",
-          "l": "puhkama",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
         },
         {
           "f": "maa",
@@ -1096,17 +652,22 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kord kutsuvad lapsed nalja pärast: „Tõll, Tõll, tõuse üles, vaenlane on maal!“",
-      "para": 4,
+      "text": "Ühel päeval teevad lapsed nalja: „Tõll, tule!",
+      "para": 3,
       "tokens": [
         {
-          "f": "Kord",
-          "l": "kord",
-          "p": "D"
+          "f": "Ühel",
+          "l": "üks",
+          "p": "P"
         },
         {
-          "f": "kutsuvad",
-          "l": "kutsuma",
+          "f": "päeval",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "teevad",
+          "l": "tegema",
           "p": "V"
         },
         {
@@ -1118,11 +679,6 @@
           "f": "nalja",
           "l": "nali",
           "p": "S"
-        },
-        {
-          "f": "pärast",
-          "l": "pärast",
-          "p": "D"
         },
         {
           "f": ":",
@@ -1145,33 +701,30 @@
           "p": "Z"
         },
         {
-          "f": "Tõll",
-          "l": "Tõll",
-          "p": "H"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "tõuse",
-          "l": "tõusma",
+          "f": "tule",
+          "l": "tulema",
           "p": "V"
         },
         {
-          "f": "üles",
-          "l": "üles",
-          "p": "D"
-        },
-        {
-          "f": ",",
+          "f": "!",
           "l": null,
           "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Võõrad mehed on siin!“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Võõrad",
+          "l": "võõras",
+          "p": "A"
         },
         {
-          "f": "vaenlane",
-          "l": "vaenlane",
+          "f": "mehed",
+          "l": "mees",
           "p": "S"
         },
         {
@@ -1180,9 +733,9 @@
           "p": "V"
         },
         {
-          "f": "maal",
-          "l": "maa",
-          "p": "S"
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
         },
         {
           "f": "!",
@@ -1198,8 +751,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tõll tõuseb ja vaatab enda ümber, aga kedagi ei ole.",
-      "para": 4,
+      "text": "Tõll tuleb ja vaatab, aga võõraid mehi ei ole.",
+      "para": 3,
       "tokens": [
         {
           "f": "Tõll",
@@ -1207,8 +760,8 @@
           "p": "H"
         },
         {
-          "f": "tõuseb",
-          "l": "tõusma",
+          "f": "tuleb",
+          "l": "tulema",
           "p": "V"
         },
         {
@@ -1222,16 +775,6 @@
           "p": "V"
         },
         {
-          "f": "enda",
-          "l": "ise",
-          "p": "P"
-        },
-        {
-          "f": "ümber",
-          "l": "ümber",
-          "p": "K"
-        },
-        {
           "f": ",",
           "l": null,
           "p": "Z"
@@ -1242,9 +785,14 @@
           "p": "J"
         },
         {
-          "f": "kedagi",
-          "l": "keegi",
-          "p": "P"
+          "f": "võõraid",
+          "l": "võõras",
+          "p": "A"
+        },
+        {
+          "f": "mehi",
+          "l": "mees",
+          "p": "S"
         },
         {
           "f": "ei",
@@ -1265,8 +813,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta kaob jälle maa alla ja ei tõuse enam kunagi.",
-      "para": 4,
+      "text": "Ta läheb maa alla tagasi.",
+      "para": 3,
       "tokens": [
         {
           "f": "Ta",
@@ -1274,14 +822,9 @@
           "p": "P"
         },
         {
-          "f": "kaob",
-          "l": "kaduma",
+          "f": "läheb",
+          "l": "minema",
           "p": "V"
-        },
-        {
-          "f": "jälle",
-          "l": "jälle",
-          "p": "D"
         },
         {
           "f": "maa",
@@ -1294,9 +837,26 @@
           "p": "K"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": "tagasi",
+          "l": "tagasi",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nüüd ei tule Tõll enam kunagi.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
         },
         {
           "f": "ei",
@@ -1304,9 +864,14 @@
           "p": "V"
         },
         {
-          "f": "tõuse",
-          "l": "tõusma",
+          "f": "tule",
+          "l": "tulema",
           "p": "V"
+        },
+        {
+          "f": "Tõll",
+          "l": "Tõll",
+          "p": "H"
         },
         {
           "f": "enam",
@@ -1328,83 +893,42 @@
   ],
   "newWords": [
     {
-      "form": "legendid",
-      "lemma": "legend",
-      "ru": "легенда",
-      "en": "legend",
-      "kind": "borrowed"
-    },
-    {
-      "form": "hiiglane",
-      "lemma": "hiiglane",
-      "ru": "великан",
-      "en": "giant",
-      "kind": "borrowed"
-    },
-    {
-      "form": "hoiab",
-      "lemma": "hoidma",
-      "ru": "держать",
-      "en": "to hold",
+      "form": "enam",
+      "lemma": "enam",
+      "ru": "больше (не)",
+      "en": "(not) any more",
       "kind": "new"
     },
     {
-      "form": "vaenlasi",
-      "lemma": "vaenlane",
-      "ru": "враг",
-      "en": "enemy",
+      "form": "kaitseb",
+      "lemma": "kaitsma",
+      "ru": "защищать",
+      "en": "to protect, to defend",
       "kind": "extra"
-    },
-    {
-      "form": "Vanapaganat",
-      "lemma": "vanapagan",
-      "ru": "Ванапаган (чёрт)",
-      "en": "Vanapagan (the devil)",
-      "kind": "extra"
-    },
-    {
-      "form": "lööb",
-      "lemma": "lööma",
-      "ru": "бить, ударять",
-      "en": "to hit, to strike",
-      "kind": "new"
-    },
-    {
-      "form": "maha",
-      "lemma": "maha",
-      "ru": "вниз, на землю",
-      "en": "down",
-      "kind": "new"
-    },
-    {
-      "form": "kaob",
-      "lemma": "kaduma",
-      "ru": "пропадать, исчезать",
-      "en": "to disappear, to get lost",
-      "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Mida toob Tõll Ruhnu saarelt?",
+      "text": "Miks läheb Tõll Ruhnu saarele?",
       "options": [
-        "Kapsaid.",
-        "Suuri kive.",
-        "Vanu puust rattaid."
+        "Seal on tema aed.",
+        "Seal on tema kodu.",
+        "Seal on võõrad mehed."
       ],
       "answer": 0,
-      "explanation": "Tõll armastab kapsast ja tema kapsad kasvavad Ruhnus. Ta käib sinna läbi mere ja on varsti jälle kodus."
+      "explanation": "Tõll elab Saaremaal, aga tema aed on Ruhnus."
     },
     {
-      "type": "truefalse",
-      "text": "Lapsed kutsuvad Tõllu ja ta aitab neid vaenlaste vastu.",
+      "type": "choice",
+      "text": "Miks ei tule Tõll lõpus enam kunagi?",
       "options": [
-        "õige",
-        "vale"
+        "Ta elab nüüd Ruhnus.",
+        "Piret ei luba.",
+        "Lapsed tegid temaga nalja."
       ],
-      "answer": 1,
-      "explanation": "Maal ei ole vaenlast, lapsed teevad ainult nalja. Tõll läheb tagasi maa alla ja ei tule enam välja."
+      "answer": 2,
+      "explanation": "Lapsed ütlesid, et võõrad mehed on saarel. Aga neid ei olnud."
     }
   ],
   "sources": [
@@ -1423,10 +947,5 @@
       "url": "https://www.puhkaeestis.ee/et/suur-toll-ja-piret",
       "site": "Puhka Eestis"
     }
-  ],
-  "audio": {
-    "story": "audio/0012/story.mp3",
-    "timings": "audio/0012/timings.json",
-    "version": "3f9dab3329"
-  }
+  ]
 }

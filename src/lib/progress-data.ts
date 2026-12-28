@@ -1,4 +1,4 @@
-// Build-time data for the Progress page (DESIGN.md 7.2): for every text, how often each etLex lemma occurs
+// Build-time data for the Progress page (DESIGN.md 7.2): for every text, the etLex lemmas that occur
 // in its story. The page carries it as JSON; src/lib/progress.ts turns it and the reader's log into the bars.
 //
 // A token counts toward one lemma: its first analysis that etLex lists (Vabamorf's preferred reading);
@@ -36,24 +36,20 @@ export function progressData(): ProgressData {
   const texts: ProgressData['texts'] = {};
   for (const text of allTexts()) {
     const tokens = storyTokens(text);
-    const counts = new Map<string, number>();
-    const add = (lemma: string, n = 1) => counts.set(lemma, (counts.get(lemma) ?? 0) + n);
+    const found = new Set<string>();
     for (const t of tokens) {
       if (!isWord(t)) continue;
       const lemma = lemmasOf(t).find((l) => levels.has(l));
-      if (lemma) add(lemma);
+      if (lemma) found.add(lemma);
       else for (const part of t.parts ?? []) {
         const p = listed(part.toLowerCase());
-        if (p) add(p);
+        if (p) found.add(p);
       }
     }
     for (const lemma of multiword) {
-      const n = countOccurrences(lemma, tokens.filter(isWord));
-      if (n > 0) add(lemma, n);
+      if (countOccurrences(lemma, tokens.filter(isWord)) > 0) found.add(lemma);
     }
-    const flat: number[] = [];
-    for (const [lemma, n] of [...counts].sort(([a], [b]) => a.localeCompare(b))) flat.push(idOf(lemma), n);
-    texts[text.id] = { title: text.title, counts: flat };
+    texts[text.id] = { title: text.title, lemmas: [...found].sort((a, b) => a.localeCompare(b)).map(idOf) };
   }
   return { totals, levels: levelChars.join(''), texts };
 }

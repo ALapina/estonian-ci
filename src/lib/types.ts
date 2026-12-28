@@ -62,6 +62,15 @@ export interface AsteStep {
   lemmas: string[];
 }
 
+/** content/vocab/core.json, DESIGN.md 4.3: the words a reader brings along. */
+export interface CoreFile {
+  about: string;
+  /** Known from the first text. */
+  core: string[];
+  /** A2 and B1 words the predecessor's texts used often: no new-word place, but glossed until known. */
+  familiar: string[];
+}
+
 export interface AsteFile {
   about: string;
   builtAt: string;
@@ -107,10 +116,12 @@ export interface Segment {
 
 /**
  * Why a word is glossed (DESIGN.md 4.1, 4.3, 4.4):
- * new: a planned new word of the text's own Aste;
+ * new: a planned new word of the text's own Aste or an earlier one, or an A1 word outside the core;
  * borrowed: topic borrowing, a planned word from a later Aste (at most 2 per text);
  * colloquial: a word of the kõnekeel list;
- * extra: an unplanned unknown word (at most 2% of the story's tokens).
+ * extra: an unplanned word that no earlier text glossed. All kinds count against the limit; only a
+ *   familiar word (content/vocab/core.json) is an extra that takes no place.
+ * Words that earlier texts glossed and the reader has not met in 4 texts are listed by the page itself.
  */
 export type NewWordKind = 'new' | 'borrowed' | 'colloquial' | 'extra';
 
@@ -163,7 +174,7 @@ export interface TextEntry {
   id: string;
   title: string;
   format: Format;
-  /** Text difficulty, 1-20 (DESIGN.md 4.1). */
+  /** Text difficulty, 0-20 (DESIGN.md 4.1); 0 is the light entry. */
   aste: number;
   /** Topic ids of content/topics.json. */
   topics: string[];
@@ -195,13 +206,13 @@ export interface PlanEntry {
   format: Format;
   topics: string[];
   series?: { id: string; episode: number };
-  /** Planned new words of the text's Aste, lower-case lemmas. */
+  /** Candidates for the new words, lower-case lemmas: the text takes as many as its limit allows (DESIGN.md 4.2). */
   newWords: string[];
   /** Topic borrowing: at most 2 lemmas from a later Aste. */
   borrowed: string[];
   /** Words of the kõnekeel list, at most 3 per dialogue. */
   colloquial: string[];
-  /** Words introduced earlier that this text should bring back (course report shortfalls). */
+  /** Words introduced earlier that this text may bring back; a word no text has introduced yet is skipped. */
   repeat: string[];
   characters: SpeakerId[];
   /** In English: who, where, what happens. */

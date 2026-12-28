@@ -17,7 +17,7 @@
   "segments": [
     {
       "speaker": "kadri",
-      "text": "„Tere! Mul on suur probleem. Mu telefon kukkus maha!“",
+      "text": "„Tere! Mul on abi vaja. Mu telefon ei tööta.“",
       "para": 0,
       "tokens": [
         {
@@ -46,14 +46,14 @@
           "p": "V"
         },
         {
-          "f": "suur",
-          "l": "suur",
-          "p": "A"
+          "f": "abi",
+          "l": "abi",
+          "p": "S"
         },
         {
-          "f": "probleem",
-          "l": "probleem",
-          "p": "S"
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
         },
         {
           "f": ".",
@@ -71,17 +71,17 @@
           "p": "S"
         },
         {
-          "f": "kukkus",
-          "l": "kukkuma",
+          "f": "ei",
+          "l": "ei",
           "p": "V"
         },
         {
-          "f": "maha",
-          "l": "maha",
-          "p": "D"
+          "f": "tööta",
+          "l": "töötama",
+          "p": "V"
         },
         {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -94,7 +94,7 @@
     },
     {
       "speaker": "meister",
-      "text": "„Tere! Kuhu see kukkus? Kas vette?“",
+      "text": "„Tere! Mida te sellega tegite?“",
       "para": 1,
       "tokens": [
         {
@@ -113,34 +113,24 @@
           "p": "Z"
         },
         {
-          "f": "Kuhu",
-          "l": "kuhu",
-          "p": "D"
+          "f": "Mida",
+          "l": "mis",
+          "p": "P"
         },
         {
-          "f": "see",
+          "f": "te",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "sellega",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "kukkus",
-          "l": "kukkuma",
+          "f": "tegite",
+          "l": "tegema",
           "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "vette",
-          "l": "vesi",
-          "p": "S"
         },
         {
           "f": "?",
@@ -156,36 +146,11 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Ei, trepi peale. Ma jooksin bussile, telefon oli käes ja siis kukkusin ma ise ka.“",
+      "text": "„Ma jooksin bussile ja telefon läks vette.“",
       "para": 2,
       "tokens": [
         {
           "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ei",
-          "l": "ei",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "trepi",
-          "l": "trepp",
-          "p": "S"
-        },
-        {
-          "f": "peale",
-          "l": "peale",
-          "p": "K"
-        },
-        {
-          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -205,9 +170,9 @@
           "p": "S"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
           "f": "telefon",
@@ -215,44 +180,14 @@
           "p": "S"
         },
         {
-          "f": "oli",
-          "l": "olema",
+          "f": "läks",
+          "l": "minema",
           "p": "V"
         },
         {
-          "f": "käes",
-          "l": "käsi",
+          "f": "vette",
+          "l": "vesi",
           "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "kukkusin",
-          "l": "kukkuma",
-          "p": "V"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ise",
-          "l": "ise",
-          "p": "P"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
         },
         {
           "f": ".",
@@ -268,7 +203,7 @@
     },
     {
       "speaker": "meister",
-      "text": "„Issand! Kas teiega on kõik korras?“",
+      "text": "„Kas jõkke?“",
       "para": 3,
       "tokens": [
         {
@@ -277,38 +212,13 @@
           "p": "Z"
         },
         {
-          "f": "Issand",
-          "l": "issand",
-          "p": "I"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
           "f": "Kas",
           "l": "kas",
           "p": "D"
         },
         {
-          "f": "teiega",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kõik",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": "korras",
-          "l": "kord",
+          "f": "jõkke",
+          "l": "jõgi",
           "p": "S"
         },
         {
@@ -325,7 +235,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Minuga on kõik hästi, aga vaadake telefoni!“",
+      "text": "„Ei, see oli tänaval. Seal oli palju vett ja lund.“",
       "para": 4,
       "tokens": [
         {
@@ -334,23 +244,8 @@
           "p": "Z"
         },
         {
-          "f": "Minuga",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kõik",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": "hästi",
-          "l": "hästi",
+          "f": "Ei",
+          "l": "ei",
           "p": "D"
         },
         {
@@ -359,22 +254,57 @@
           "p": "Z"
         },
         {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
+          "f": "see",
+          "l": "see",
+          "p": "P"
         },
         {
-          "f": "vaadake",
-          "l": "vaatama",
+          "f": "oli",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "telefoni",
-          "l": "telefon",
+          "f": "tänaval",
+          "l": "tänav",
           "p": "S"
         },
         {
-          "f": "!",
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "vett",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "lund",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -387,7 +317,7 @@
     },
     {
       "speaker": "meister",
-      "text": "„Jah, ekraan on katki. Kas telefon töötab?“",
+      "text": "„Ma vaatan … Ekraan on must.“",
       "para": 5,
       "tokens": [
         {
@@ -396,111 +326,24 @@
           "p": "Z"
         },
         {
-          "f": "Jah",
-          "l": "jah",
-          "p": "D"
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ekraan",
-          "l": "ekraan",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
+          "f": "vaatan",
+          "l": "vaatama",
           "p": "V"
         },
         {
-          "f": "katki",
-          "l": "katki",
-          "p": "D"
+          "f": "…",
+          "l": "…",
+          "p": "Y"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "telefon",
-          "l": "telefon",
-          "p": "S"
-        },
-        {
-          "f": "töötab",
-          "l": "töötama",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Töötab küll, aga kaamera mitte: pilt on must. Ma ei saa enam pilte teha.“",
-      "para": 6,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Töötab",
-          "l": "töötama",
-          "p": "V"
-        },
-        {
-          "f": "küll",
-          "l": "küll",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "kaamera",
-          "l": "kaamera",
-          "p": "S"
-        },
-        {
-          "f": "mitte",
-          "l": "mitte",
-          "p": "D"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "pilt",
-          "l": "pilt",
-          "p": "S"
+          "f": "Ekraan",
+          "l": "Ekraan",
+          "p": "H"
         },
         {
           "f": "on",
@@ -518,168 +361,6 @@
           "p": "Z"
         },
         {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "saa",
-          "l": "saama",
-          "p": "V"
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
-          "f": "pilte",
-          "l": "pilt",
-          "p": "S"
-        },
-        {
-          "f": "teha",
-          "l": "tegema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "meister",
-      "text": "„Üks hetk, ma kontrollin… Nii, ma kontrollisin kõik üle. Teil on vaja uut ekraani ja uut kaamerat.“",
-      "para": 7,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "hetk",
-          "l": "hetk",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "kontrollin",
-          "l": "kontrollima",
-          "p": "V"
-        },
-        {
-          "f": "…",
-          "l": "…",
-          "p": "Y"
-        },
-        {
-          "f": "Nii",
-          "l": "nii",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "kontrollisin",
-          "l": "kontrollima",
-          "p": "V"
-        },
-        {
-          "f": "kõik",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": "üle",
-          "l": "üle",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Teil",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "vaja",
-          "l": "vaja",
-          "p": "D"
-        },
-        {
-          "f": "uut",
-          "l": "uus",
-          "p": "A"
-        },
-        {
-          "f": "ekraani",
-          "l": "ekraan",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "uut",
-          "l": "uus",
-          "p": "A"
-        },
-        {
-          "f": "kaamerat",
-          "l": "kaamera",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
           "f": "“",
           "l": null,
           "p": "Z"
@@ -688,11 +369,21 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Kas te saate selle täna ära parandada?“",
-      "para": 8,
+      "text": "„Jah. Kas te saate mind aidata?“",
+      "para": 6,
       "tokens": [
         {
           "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -712,23 +403,13 @@
           "p": "V"
         },
         {
-          "f": "selle",
-          "l": "see",
+          "f": "mind",
+          "l": "mina",
           "p": "P"
         },
         {
-          "f": "täna",
-          "l": "täna",
-          "p": "D"
-        },
-        {
-          "f": "ära",
-          "l": "ära",
-          "p": "D"
-        },
-        {
-          "f": "parandada",
-          "l": "parandama",
+          "f": "aidata",
+          "l": "aitama",
           "p": "V"
         },
         {
@@ -745,8 +426,8 @@
     },
     {
       "speaker": "meister",
-      "text": "„Kahjuks mitte. Ekraan on mul siin, aga kaamerat ei ole. Selle ma tellin.“",
-      "para": 9,
+      "text": "„Ma arvan küll. Teil on uut ekraani vaja.“",
+      "para": 7,
       "tokens": [
         {
           "f": "„",
@@ -754,13 +435,18 @@
           "p": "Z"
         },
         {
-          "f": "Kahjuks",
-          "l": "kahjuks",
-          "p": "D"
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": "mitte",
-          "l": "mitte",
+          "f": "arvan",
+          "l": "arvama",
+          "p": "V"
+        },
+        {
+          "f": "küll",
+          "l": "küll",
           "p": "D"
         },
         {
@@ -769,9 +455,9 @@
           "p": "Z"
         },
         {
-          "f": "Ekraan",
-          "l": "Ekraan",
-          "p": "H"
+          "f": "Teil",
+          "l": "sina",
+          "p": "P"
         },
         {
           "f": "on",
@@ -779,59 +465,19 @@
           "p": "V"
         },
         {
-          "f": "mul",
-          "l": "mina",
-          "p": "P"
+          "f": "uut",
+          "l": "uus",
+          "p": "A"
         },
         {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "kaamerat",
-          "l": "kaamera",
+          "f": "ekraani",
+          "l": "ekraan",
           "p": "S"
         },
         {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Selle",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "tellin",
-          "l": "tellima",
-          "p": "V"
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
         },
         {
           "f": ".",
@@ -847,60 +493,8 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Ja kui kaua see aega võtab?“",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "kaua",
-          "l": "kaua",
-          "p": "D"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "aega",
-          "l": "aeg",
-          "p": "S"
-        },
-        {
-          "f": "võtab",
-          "l": "võtma",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "meister",
-      "text": "„Kui ma tellin selle täna, siis jõuab see siia kolmapäeval. Neljapäeval on telefon valmis.“",
-      "para": 11,
+      "text": "„Kui palju see maksab?“",
+      "para": 8,
       "tokens": [
         {
           "f": "„",
@@ -913,154 +507,9 @@
           "p": "J"
         },
         {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "tellin",
-          "l": "tellima",
-          "p": "V"
-        },
-        {
-          "f": "selle",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "täna",
-          "l": "täna",
+          "f": "palju",
+          "l": "palju",
           "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "J"
-        },
-        {
-          "f": "jõuab",
-          "l": "jõudma",
-          "p": "V"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "siia",
-          "l": "siia",
-          "p": "D"
-        },
-        {
-          "f": "kolmapäeval",
-          "l": "kolmapäev",
-          "p": "S",
-          "parts": [
-            "kolma",
-            "päev"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Neljapäeval",
-          "l": "neljapäev",
-          "p": "S",
-          "parts": [
-            "neli",
-            "päev"
-          ]
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "telefon",
-          "l": "telefon",
-          "p": "S"
-        },
-        {
-          "f": "valmis",
-          "l": "valmis",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Issand, kolm päeva ilma telefonita! Ja mis see maksab?“",
-      "para": 12,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Issand",
-          "l": "issand",
-          "p": "I"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kolm",
-          "l": "kolm",
-          "p": "N"
-        },
-        {
-          "f": "päeva",
-          "l": "päev",
-          "p": "S"
-        },
-        {
-          "f": "ilma",
-          "l": "ilma",
-          "p": "K"
-        },
-        {
-          "f": "telefonita",
-          "l": "telefon",
-          "p": "S"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "mis",
-          "l": "mis",
-          "p": "P"
         },
         {
           "f": "see",
@@ -1086,8 +535,8 @@
     },
     {
       "speaker": "meister",
-      "text": "„Kokku täpselt sada viiskümmend eurot, töö on ka hinna sees.“",
-      "para": 13,
+      "text": "„Sada viiskümmend eurot.“",
+      "para": 9,
       "tokens": [
         {
           "f": "„",
@@ -1095,17 +544,7 @@
           "p": "Z"
         },
         {
-          "f": "Kokku",
-          "l": "kokku",
-          "p": "D"
-        },
-        {
-          "f": "täpselt",
-          "l": "täpselt",
-          "p": "D"
-        },
-        {
-          "f": "sada",
+          "f": "Sada",
           "l": "sada",
           "p": "N"
         },
@@ -1124,36 +563,6 @@
           "p": "S"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "töö",
-          "l": "töö",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "hinna",
-          "l": "hind",
-          "p": "S"
-        },
-        {
-          "f": "sees",
-          "l": "sees",
-          "p": "K"
-        },
-        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -1167,8 +576,8 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Oi, see on palju! Võib-olla on uus telefon odavam?“",
-      "para": 14,
+      "text": "„Nii palju! Võib-olla ostan ma uue telefoni?“",
+      "para": 10,
       "tokens": [
         {
           "f": "„",
@@ -1176,24 +585,9 @@
           "p": "Z"
         },
         {
-          "f": "Oi",
-          "l": "oi",
-          "p": "I"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
+          "f": "Nii",
+          "l": "nii",
+          "p": "D"
         },
         {
           "f": "palju",
@@ -1215,27 +609,24 @@
           ]
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": "ostan",
+          "l": "ostma",
           "p": "V"
         },
         {
-          "f": "uus",
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "uue",
           "l": "uus",
           "p": "A"
         },
         {
-          "f": "telefon",
+          "f": "telefoni",
           "l": "telefon",
           "p": "S"
-        },
-        {
-          "f": "odavam",
-          "l": "odavam",
-          "p": "C",
-          "alt": [
-            "odav"
-          ]
         },
         {
           "f": "?",
@@ -1251,8 +642,8 @@
     },
     {
       "speaker": "meister",
-      "text": "„Ei ole. Sama hea uus telefon maksab umbes viissada eurot. Kui vana teie telefon on?“",
-      "para": 15,
+      "text": "„Uus telefon maksab umbes viissada eurot. Kui vana see siin on?“",
+      "para": 11,
       "tokens": [
         {
           "f": "„",
@@ -1260,32 +651,7 @@
           "p": "Z"
         },
         {
-          "f": "Ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Sama",
-          "l": "sama",
-          "p": "P"
-        },
-        {
-          "f": "hea",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": "uus",
+          "f": "Uus",
           "l": "uus",
           "p": "A"
         },
@@ -1334,14 +700,14 @@
           "p": "A"
         },
         {
-          "f": "teie",
-          "l": "sina",
+          "f": "see",
+          "l": "see",
           "p": "P"
         },
         {
-          "f": "telefon",
-          "l": "telefon",
-          "p": "S"
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
         },
         {
           "f": "on",
@@ -1363,7 +729,7 @@
     {
       "speaker": "kadri",
       "text": "„Ainult kaks aastat.“",
-      "para": 16,
+      "para": 12,
       "tokens": [
         {
           "f": "„",
@@ -1399,8 +765,8 @@
     },
     {
       "speaker": "meister",
-      "text": "„Siis soovitan ma selle ära parandada.“",
-      "para": 17,
+      "text": "„Siis on uus ekraan parem plaan.“",
+      "para": 13,
       "tokens": [
         {
           "f": "„",
@@ -1413,29 +779,32 @@
           "p": "D"
         },
         {
-          "f": "soovitan",
-          "l": "soovitama",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
+          "f": "uus",
+          "l": "uus",
+          "p": "A"
         },
         {
-          "f": "selle",
-          "l": "see",
-          "p": "P"
+          "f": "ekraan",
+          "l": "ekraan",
+          "p": "S"
         },
         {
-          "f": "ära",
-          "l": "ära",
-          "p": "D"
+          "f": "parem",
+          "l": "parem",
+          "p": "C",
+          "alt": [
+            "hea"
+          ]
         },
         {
-          "f": "parandada",
-          "l": "parandama",
-          "p": "V"
+          "f": "plaan",
+          "l": "plaan",
+          "p": "S"
         },
         {
           "f": ".",
@@ -1451,8 +820,8 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Hea küll, parandage ära! Kas ma maksan kohe?“",
-      "para": 18,
+      "text": "„Hea küll. Millal see valmis on?“",
+      "para": 14,
       "tokens": [
         {
           "f": "„",
@@ -1470,44 +839,29 @@
           "p": "D"
         },
         {
-          "f": ",",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "parandage",
-          "l": "parandama",
-          "p": "V"
-        },
-        {
-          "f": "ära",
-          "l": "ära",
+          "f": "Millal",
+          "l": "millal",
           "p": "D"
         },
         {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
+          "f": "see",
+          "l": "see",
           "p": "P"
         },
         {
-          "f": "maksan",
-          "l": "maksma",
-          "p": "V"
+          "f": "valmis",
+          "l": "valmis",
+          "p": "D"
         },
         {
-          "f": "kohe",
-          "l": "kohe",
-          "p": "D"
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "?",
@@ -1523,8 +877,8 @@
     },
     {
       "speaker": "meister",
-      "text": "„Ei, arve saate siis, kui kõik on valmis. Kas teil on hinna kohta veel küsimusi?“",
-      "para": 19,
+      "text": "„Täna on esmaspäev. Neljapäeval on telefon valmis.“",
+      "para": 15,
       "tokens": [
         {
           "f": "„",
@@ -1532,44 +886,9 @@
           "p": "Z"
         },
         {
-          "f": "Ei",
-          "l": "ei",
+          "f": "Täna",
+          "l": "täna",
           "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "arve",
-          "l": "arve",
-          "p": "S"
-        },
-        {
-          "f": "saate",
-          "l": "saama",
-          "p": "V"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "kõik",
-          "l": "kõik",
-          "p": "P"
         },
         {
           "f": "on",
@@ -1577,9 +896,13 @@
           "p": "V"
         },
         {
-          "f": "valmis",
-          "l": "valmis",
-          "p": "A"
+          "f": "esmaspäev",
+          "l": "esmaspäev",
+          "p": "S",
+          "parts": [
+            "esmas",
+            "päev"
+          ]
         },
         {
           "f": ".",
@@ -1587,14 +910,13 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "teil",
-          "l": "sina",
-          "p": "P"
+          "f": "Neljapäeval",
+          "l": "neljapäev",
+          "p": "S",
+          "parts": [
+            "neli",
+            "päev"
+          ]
         },
         {
           "f": "on",
@@ -1602,27 +924,17 @@
           "p": "V"
         },
         {
-          "f": "hinna",
-          "l": "hind",
+          "f": "telefon",
+          "l": "telefon",
           "p": "S"
         },
         {
-          "f": "kohta",
-          "l": "kohta",
-          "p": "K"
-        },
-        {
-          "f": "veel",
-          "l": "veel",
+          "f": "valmis",
+          "l": "valmis",
           "p": "D"
         },
         {
-          "f": "küsimusi",
-          "l": "küsimus",
-          "p": "S"
-        },
-        {
-          "f": "?",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -1635,8 +947,8 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Hinna kohta mitte. Aga kuidas ma teada saan, et telefon on valmis?“",
-      "para": 20,
+      "text": "„Kolm päeva ilma telefonita! Ja see on pilte täis!“",
+      "para": 16,
       "tokens": [
         {
           "f": "„",
@@ -1644,28 +956,112 @@
           "p": "Z"
         },
         {
-          "f": "Hinna",
-          "l": "hind",
+          "f": "Kolm",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "päeva",
+          "l": "päev",
           "p": "S"
         },
         {
-          "f": "kohta",
-          "l": "kohta",
+          "f": "ilma",
+          "l": "ilma",
           "p": "K"
         },
         {
-          "f": "mitte",
-          "l": "mitte",
-          "p": "D"
+          "f": "telefonita",
+          "l": "telefon",
+          "p": "S"
         },
         {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Aga",
-          "l": "aga",
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "pilte",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": "täis",
+          "l": "täis",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "meister",
+      "text": "„Lugege raamatut!“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lugege",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "raamatut",
+          "l": "raamat",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "kadri",
+      "text": "„Ja kuidas ma teada saan, et telefon on valmis?“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
           "p": "J"
         },
         {
@@ -1727,8 +1123,8 @@
     },
     {
       "speaker": "meister",
-      "text": "„Väga lihtne: ma helistan teile!“",
-      "para": 21,
+      "text": "„Väga lihtne. Ma helistan teile!“",
+      "para": 19,
       "tokens": [
         {
           "f": "„",
@@ -1746,12 +1142,12 @@
           "p": "A"
         },
         {
-          "f": ":",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "ma",
+          "f": "Ma",
           "l": "mina",
           "p": "P"
         },
@@ -1780,7 +1176,7 @@
     {
       "speaker": "kadri",
       "text": "„Kuhu te helistate? Minu telefon on ju siin!“",
-      "para": 22,
+      "para": 20,
       "tokens": [
         {
           "f": "„",
@@ -1846,8 +1242,8 @@
     },
     {
       "speaker": "meister",
-      "text": "„Teil on õigus! Siis ma kirjutan teile ja saadan arve ka.“",
-      "para": 23,
+      "text": "„Teil on õigus. Siis kirjutan ma teile. Või tulge lihtsalt neljapäeval!“",
+      "para": 21,
       "tokens": [
         {
           "f": "„",
@@ -1870,7 +1266,7 @@
           "p": "S"
         },
         {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -1880,14 +1276,14 @@
           "p": "D"
         },
         {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
           "f": "kirjutan",
           "l": "kirjutama",
           "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
         },
         {
           "f": "teile",
@@ -1895,27 +1291,36 @@
           "p": "P"
         },
         {
-          "f": "ja",
-          "l": "ja",
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Või",
+          "l": "või",
           "p": "J"
         },
         {
-          "f": "saadan",
-          "l": "saatma",
+          "f": "tulge",
+          "l": "tulema",
           "p": "V"
         },
         {
-          "f": "arve",
-          "l": "arve",
-          "p": "S"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
+          "f": "lihtsalt",
+          "l": "lihtsalt",
           "p": "D"
         },
         {
-          "f": ".",
+          "f": "neljapäeval",
+          "l": "neljapäev",
+          "p": "S",
+          "parts": [
+            "neli",
+            "päev"
+          ]
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1929,114 +1334,53 @@
   ],
   "newWords": [
     {
-      "form": "kukkus",
-      "lemma": "kukkuma",
-      "ru": "падать, упасть",
-      "en": "to fall",
-      "kind": "new"
-    },
-    {
-      "form": "trepi",
-      "lemma": "trepp",
-      "ru": "лестница",
-      "en": "stairs",
-      "kind": "extra"
-    },
-    {
-      "form": "Issand",
-      "lemma": "issand",
-      "ru": "боже (мой)",
-      "en": "oh my God",
-      "kind": "colloquial"
-    },
-    {
-      "form": "ekraan",
+      "form": "Ekraan",
       "lemma": "ekraan",
       "ru": "экран",
       "en": "screen",
       "kind": "extra"
     },
     {
-      "form": "katki",
-      "lemma": "katki",
-      "ru": "сломан, разбит",
-      "en": "broken",
+      "form": "õigus",
+      "lemma": "õigus",
+      "ru": "правота; право",
+      "en": "(to be) right; right",
       "kind": "extra"
-    },
-    {
-      "form": "kaamera",
-      "lemma": "kaamera",
-      "ru": "камера",
-      "en": "camera",
-      "kind": "new"
-    },
-    {
-      "form": "kontrollin",
-      "lemma": "kontrollima",
-      "ru": "проверять",
-      "en": "to check",
-      "kind": "new"
-    },
-    {
-      "form": "parandada",
-      "lemma": "parandama",
-      "ru": "чинить",
-      "en": "to repair",
-      "kind": "new"
-    },
-    {
-      "form": "tellin",
-      "lemma": "tellima",
-      "ru": "заказывать",
-      "en": "to order",
-      "kind": "new"
-    },
-    {
-      "form": "arve",
-      "lemma": "arve",
-      "ru": "счёт",
-      "en": "bill",
-      "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks ei saa Kadri telefoni samal päeval tagasi?",
+      "text": "Miks telefon ei tööta?",
       "options": [
-        "Meistril ei ole kaamerat.",
-        "Meistril ei ole täna aega.",
-        "Kadril ei ole täna raha."
+        "See oli vees.",
+        "See on veel bussis.",
+        "See on liiga vana."
       ],
       "answer": 0,
-      "explanation": "Uut kaamerat meistril veel ei ole. See jõuab tema juurde kolmapäeval."
+      "explanation": "Kadri jooksis bussile ja telefon läks vette."
     },
     {
       "type": "choice",
-      "text": "Miks ei osta Kadri uut telefoni?",
+      "text": "Miks Kadri uut telefoni ei osta?",
       "options": [
-        "Poes ei ole head telefoni.",
-        "Vana telefon töötab väga hästi.",
-        "Uus telefon on palju kallim."
+        "Uusi telefone ei ole.",
+        "Uus ekraan maksab vähem.",
+        "Talle meeldib raamat rohkem."
       ],
-      "answer": 2,
-      "explanation": "Uus telefon maksab umbes viissada eurot. Vana telefoni parandab meister palju odavamalt."
+      "answer": 1,
+      "explanation": "Ekraan maksab sada viiskümmend eurot, uus telefon umbes viissada."
     },
     {
       "type": "truefalse",
-      "text": "Kadri maksab enne, kui telefon on valmis.",
+      "text": "Meister saab kolmapäeval Kadrile helistada.",
       "options": [
         "õige",
         "vale"
       ],
       "answer": 1,
-      "explanation": "Meister saadab arve siis, kui telefon on korras."
+      "explanation": "Kadri telefon on ju meistri juures."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0030/story.mp3",
-    "timings": "audio/0030/timings.json",
-    "version": "296b9d9f4d"
-  }
+  "sources": []
 }

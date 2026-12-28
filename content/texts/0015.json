@@ -2,7 +2,7 @@
   "id": "0015",
   "title": "Poes",
   "format": "dialogue",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "shopping",
     "food",
@@ -22,7 +22,7 @@
   "segments": [
     {
       "speaker": "kadri",
-      "text": "„Nii, täna tuleb meile kuus sõpra. Nimekiri on telefonis: kala, juust, vein ja leib.“",
+      "text": "„Martin, täna tuleb meile kuus sõpra. Mida meil vaja on?“",
       "para": 0,
       "tokens": [
         {
@@ -31,9 +31,9 @@
           "p": "Z"
         },
         {
-          "f": "Nii",
-          "l": "nii",
-          "p": "D"
+          "f": "Martin",
+          "l": "Martin",
+          "p": "H"
         },
         {
           "f": ",",
@@ -71,105 +71,19 @@
           "p": "Z"
         },
         {
-          "f": "Nimekiri",
-          "l": "nimekiri",
-          "p": "S",
-          "parts": [
-            "nimi",
-            "kiri"
-          ]
+          "f": "Mida",
+          "l": "mis",
+          "p": "P"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
+          "f": "meil",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": "telefonis",
-          "l": "telefon",
-          "p": "S"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kala",
-          "l": "kala",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "juust",
-          "l": "juust",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "vein",
-          "l": "vein",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "leib",
-          "l": "leib",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Mhm. Kus kala on?“",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mhm",
-          "l": "mhm",
-          "p": "I"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kus",
-          "l": "kus",
+          "f": "vaja",
+          "l": "vaja",
           "p": "D"
-        },
-        {
-          "f": "kala",
-          "l": "kala",
-          "p": "S"
         },
         {
           "f": "on",
@@ -189,9 +103,9 @@
       ]
     },
     {
-      "speaker": "kadri",
-      "text": "„Seal taga. Vaata, täna maksab kala kaksteist eurot kilo kohta.“",
-      "para": 2,
+      "speaker": "martin",
+      "text": "„Kala, leiba, õunu ja vett.“",
+      "para": 1,
       "tokens": [
         {
           "f": "„",
@@ -199,24 +113,9 @@
           "p": "Z"
         },
         {
-          "f": "Seal",
-          "l": "seal",
-          "p": "D"
-        },
-        {
-          "f": "taga",
-          "l": "taga",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Vaata",
-          "l": "vaatama",
-          "p": "V"
+          "f": "Kala",
+          "l": "kala",
+          "p": "S"
         },
         {
           "f": ",",
@@ -224,43 +123,29 @@
           "p": "Z"
         },
         {
-          "f": "täna",
-          "l": "täna",
-          "p": "D"
-        },
-        {
-          "f": "maksab",
-          "l": "maksma",
-          "p": "V"
-        },
-        {
-          "f": "kala",
-          "l": "kala",
+          "f": "leiba",
+          "l": "leib",
           "p": "S"
         },
         {
-          "f": "kaksteist",
-          "l": "kaksteist",
-          "p": "N",
-          "parts": [
-            "kaks",
-            "teist"
-          ]
+          "f": ",",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "eurot",
-          "l": "euro",
+          "f": "õunu",
+          "l": "õun",
           "p": "S"
         },
         {
-          "f": "kilo",
-          "l": "kilo",
-          "p": "S"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": "kohta",
-          "l": "kohta",
-          "p": "K"
+          "f": "vett",
+          "l": "vesi",
+          "p": "S"
         },
         {
           "f": ".",
@@ -275,8 +160,40 @@
       ]
     },
     {
+      "speaker": "kadri",
+      "text": "„Ja kohvi!“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kohvi",
+          "l": "kohv",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
       "speaker": "martin",
-      "text": "„Hea hind. Kui palju me võtame?“",
+      "text": "„Siin on kala. Kui palju me võtame?“",
       "para": 3,
       "tokens": [
         {
@@ -285,13 +202,18 @@
           "p": "Z"
         },
         {
-          "f": "Hea",
-          "l": "hea",
-          "p": "A"
+          "f": "Siin",
+          "l": "siin",
+          "p": "D"
         },
         {
-          "f": "hind",
-          "l": "hind",
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kala",
+          "l": "kala",
           "p": "S"
         },
         {
@@ -333,7 +255,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Meid on kaheksa. Kaks kilo on küll.“",
+      "text": "„Meid on kaheksa. Kaks kilo.“",
       "para": 4,
       "tokens": [
         {
@@ -372,16 +294,6 @@
           "p": "S"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "küll",
-          "l": "küll",
-          "p": "D"
-        },
-        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -395,7 +307,7 @@
     },
     {
       "speaker": "martin",
-      "text": "„Täpselt. Kuule, juustu valik on siin päris suur! Ma tahan seda Itaalia juustu proovida.“",
+      "text": "„Nii. Vaata, siin on suur šokolaaditort!“",
       "para": 5,
       "tokens": [
         {
@@ -404,8 +316,8 @@
           "p": "Z"
         },
         {
-          "f": "Täpselt",
-          "l": "täpselt",
+          "f": "Nii",
+          "l": "nii",
           "p": "D"
         },
         {
@@ -414,8 +326,8 @@
           "p": "Z"
         },
         {
-          "f": "Kuule",
-          "l": "kuulma",
+          "f": "Vaata",
+          "l": "vaatama",
           "p": "V"
         },
         {
@@ -424,14 +336,9 @@
           "p": "Z"
         },
         {
-          "f": "juustu",
-          "l": "juust",
-          "p": "S"
-        },
-        {
-          "f": "valik",
-          "l": "valik",
-          "p": "S"
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
         },
         {
           "f": "on",
@@ -439,57 +346,21 @@
           "p": "V"
         },
         {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": "päris",
-          "l": "päris",
-          "p": "D"
-        },
-        {
           "f": "suur",
           "l": "suur",
           "p": "A"
         },
         {
+          "f": "šokolaaditort",
+          "l": "šokolaaditort",
+          "p": "S",
+          "parts": [
+            "šokolaad",
+            "tort"
+          ]
+        },
+        {
           "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "tahan",
-          "l": "tahtma",
-          "p": "V"
-        },
-        {
-          "f": "seda",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "Itaalia",
-          "l": "Itaalia",
-          "p": "H"
-        },
-        {
-          "f": "juustu",
-          "l": "juust",
-          "p": "S"
-        },
-        {
-          "f": "proovida",
-          "l": "proovima",
-          "p": "V"
-        },
-        {
-          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -502,7 +373,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„No ei! See maksab nelikümmend eurot kilo kohta. Eesti juust on ka hea.“",
+      "text": "„Martin, see on väga kallis.“",
       "para": 6,
       "tokens": [
         {
@@ -511,68 +382,19 @@
           "p": "Z"
         },
         {
-          "f": "No",
-          "l": "no",
-          "p": "I"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "maksab",
-          "l": "maksma",
-          "p": "V"
-        },
-        {
-          "f": "nelikümmend",
-          "l": "nelikümmend",
-          "p": "N",
-          "parts": [
-            "neli",
-            "kümmend"
-          ]
-        },
-        {
-          "f": "eurot",
-          "l": "euro",
-          "p": "S"
-        },
-        {
-          "f": "kilo",
-          "l": "kilo",
-          "p": "S"
-        },
-        {
-          "f": "kohta",
-          "l": "kohta",
-          "p": "K"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Eesti",
-          "l": "Eesti",
+          "f": "Martin",
+          "l": "Martin",
           "p": "H"
         },
         {
-          "f": "juust",
-          "l": "juust",
-          "p": "S"
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
         },
         {
           "f": "on",
@@ -580,13 +402,13 @@
           "p": "V"
         },
         {
-          "f": "ka",
-          "l": "ka",
+          "f": "väga",
+          "l": "väga",
           "p": "D"
         },
         {
-          "f": "hea",
-          "l": "hea",
+          "f": "kallis",
+          "l": "kallis",
           "p": "A"
         },
         {
@@ -603,7 +425,7 @@
     },
     {
       "speaker": "martin",
-      "text": "„Aga vahel tahan ma ju midagi head. Ma võtan ikkagi väikese tüki.“",
+      "text": "„Aga sõbrad armastavad torti. Ja mina ka!“",
       "para": 7,
       "tokens": [
         {
@@ -617,34 +439,19 @@
           "p": "J"
         },
         {
-          "f": "vahel",
-          "l": "vahel",
-          "p": "D"
+          "f": "sõbrad",
+          "l": "sõber",
+          "p": "S"
         },
         {
-          "f": "tahan",
-          "l": "tahtma",
+          "f": "armastavad",
+          "l": "armastama",
           "p": "V"
         },
         {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ju",
-          "l": "ju",
-          "p": "D"
-        },
-        {
-          "f": "midagi",
-          "l": "miski",
-          "p": "P"
-        },
-        {
-          "f": "head",
-          "l": "hea",
-          "p": "A"
+          "f": "torti",
+          "l": "tort",
+          "p": "S"
         },
         {
           "f": ".",
@@ -652,35 +459,22 @@
           "p": "Z"
         },
         {
-          "f": "Ma",
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "mina",
           "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "võtan",
-          "l": "võtma",
-          "p": "V"
-        },
-        {
-          "f": "ikkagi",
-          "l": "ikkagi",
-          "p": "D"
-        },
-        {
-          "f": "väikese",
-          "l": "väike",
-          "p": "A",
-          "alt": [
-            "väikene"
-          ]
-        },
-        {
-          "f": "tüki",
-          "l": "tükk",
           "p": "S"
         },
         {
-          "f": ".",
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -693,7 +487,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„No olgu.“",
+      "text": "„Hea küll. Võta tort.“",
       "para": 8,
       "tokens": [
         {
@@ -702,14 +496,29 @@
           "p": "Z"
         },
         {
-          "f": "No",
-          "l": "no",
-          "p": "I"
+          "f": "Hea",
+          "l": "hea",
+          "p": "A"
         },
         {
-          "f": "olgu",
-          "l": "olema",
+          "f": "küll",
+          "l": "küll",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Võta",
+          "l": "võtma",
           "p": "V"
+        },
+        {
+          "f": "tort",
+          "l": "tort",
+          "p": "S"
         },
         {
           "f": ".",
@@ -725,127 +534,8 @@
     },
     {
       "speaker": "martin",
-      "text": "„Vein on siin. Üks pudel kahe inimese kohta?“",
+      "text": "„Kas meil on nüüd kõik?“",
       "para": 9,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Vein",
-          "l": "vein",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "pudel",
-          "l": "pudel",
-          "p": "S"
-        },
-        {
-          "f": "kahe",
-          "l": "kaks",
-          "p": "N"
-        },
-        {
-          "f": "inimese",
-          "l": "inimene",
-          "p": "S"
-        },
-        {
-          "f": "kohta",
-          "l": "kohta",
-          "p": "K"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Mhm, täpselt. Neli pudelit.“",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mhm",
-          "l": "mhm",
-          "p": "I"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "täpselt",
-          "l": "täpselt",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Neli",
-          "l": "neli",
-          "p": "N"
-        },
-        {
-          "f": "pudelit",
-          "l": "pudel",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Kas meil on kõik? Lähme maksma.“",
-      "para": 11,
       "tokens": [
         {
           "f": "„",
@@ -868,12 +558,44 @@
           "p": "V"
         },
         {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
           "f": "kõik",
           "l": "kõik",
           "p": "P"
         },
         {
           "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "kadri",
+      "text": "„Jah. Lähme maksma.“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -900,9 +622,9 @@
       ]
     },
     {
-      "speaker": "kadri",
-      "text": "„Kuule, kus leib on? Nimekiri on, aga me unustasime ikkagi leiva!“",
-      "para": 12,
+      "speaker": "martin",
+      "text": "„Kadri! Kus leib on? Me unustasime leiva!“",
+      "para": 11,
       "tokens": [
         {
           "f": "„",
@@ -910,17 +632,17 @@
           "p": "Z"
         },
         {
-          "f": "Kuule",
-          "l": "kuulma",
-          "p": "V"
+          "f": "Kadri",
+          "l": "Kadri",
+          "p": "H"
         },
         {
-          "f": ",",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "kus",
+          "f": "Kus",
           "l": "kus",
           "p": "D"
         },
@@ -940,31 +662,7 @@
           "p": "Z"
         },
         {
-          "f": "Nimekiri",
-          "l": "nimekiri",
-          "p": "S",
-          "parts": [
-            "nimi",
-            "kiri"
-          ]
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "me",
+          "f": "Me",
           "l": "mina",
           "p": "P"
         },
@@ -972,11 +670,6 @@
           "f": "unustasime",
           "l": "unustama",
           "p": "V"
-        },
-        {
-          "f": "ikkagi",
-          "l": "ikkagi",
-          "p": "D"
         },
         {
           "f": "leiva",
@@ -996,9 +689,9 @@
       ]
     },
     {
-      "speaker": "martin",
-      "text": "„Leib on ukse juures. Kas me läheme uuesti läbi terve poe?“",
-      "para": 13,
+      "speaker": "kadri",
+      "text": "„Leib on seal, ukse juures. Jookse kiiresti!“",
+      "para": 12,
       "tokens": [
         {
           "f": "„",
@@ -1016,6 +709,16 @@
           "p": "V"
         },
         {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
           "f": "ukse",
           "l": "uks",
           "p": "S"
@@ -1031,79 +734,7 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "me",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "läheme",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "uuesti",
-          "l": "uuesti",
-          "p": "D"
-        },
-        {
-          "f": "läbi",
-          "l": "läbi",
-          "p": "K"
-        },
-        {
-          "f": "terve",
-          "l": "terve",
-          "p": "A"
-        },
-        {
-          "f": "poe",
-          "l": "pood",
-          "p": "S"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Ei. Sina jooksed kiiresti, mina ootan siin.“",
-      "para": 14,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ei",
-          "l": "ei",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Sina",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "jooksed",
+          "f": "Jookse",
           "l": "jooksma",
           "p": "V"
         },
@@ -1113,27 +744,7 @@
           "p": "D"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "mina",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ootan",
-          "l": "ootama",
-          "p": "V"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1146,8 +757,8 @@
     },
     {
       "speaker": "martin",
-      "text": "„Siin on leib! Nüüd tasume. Ma maksan kaardiga, pärast jagame.“",
-      "para": 15,
+      "text": "„Siin on leib. Nüüd maksame!“",
+      "para": 13,
       "tokens": [
         {
           "f": "„",
@@ -1170,7 +781,7 @@
           "p": "S"
         },
         {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -1180,147 +791,8 @@
           "p": "D"
         },
         {
-          "f": "tasume",
-          "l": "tasuma",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "maksan",
+          "f": "maksame",
           "l": "maksma",
-          "p": "V"
-        },
-        {
-          "f": "kaardiga",
-          "l": "kaart",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "pärast",
-          "l": "pärast",
-          "p": "D"
-        },
-        {
-          "f": "jagame",
-          "l": "jagama",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Okei, jagame. Ma annan sulle pool raha.“",
-      "para": 16,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Okei",
-          "l": "okei",
-          "p": "I"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "jagame",
-          "l": "jagama",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "annan",
-          "l": "andma",
-          "p": "V"
-        },
-        {
-          "f": "sulle",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "pool",
-          "l": "pool",
-          "p": "N"
-        },
-        {
-          "f": "raha",
-          "l": "raha",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Kaart ei tööta!“",
-      "para": 17,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kaart",
-          "l": "kaart",
-          "p": "S"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "tööta",
-          "l": "töötama",
           "p": "V"
         },
         {
@@ -1337,8 +809,8 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Proovime uuesti.“",
-      "para": 18,
+      "text": "„Kokku kuuskümmend eurot.“",
+      "para": 14,
       "tokens": [
         {
           "f": "„",
@@ -1346,14 +818,23 @@
           "p": "Z"
         },
         {
-          "f": "Proovime",
-          "l": "proovima",
-          "p": "V"
+          "f": "Kokku",
+          "l": "kokku",
+          "p": "D"
         },
         {
-          "f": "uuesti",
-          "l": "uuesti",
-          "p": "D"
+          "f": "kuuskümmend",
+          "l": "kuuskümmend",
+          "p": "N",
+          "parts": [
+            "kuus",
+            "kümmend"
+          ]
+        },
+        {
+          "f": "eurot",
+          "l": "euro",
+          "p": "S"
         },
         {
           "f": ".",
@@ -1369,8 +850,8 @@
     },
     {
       "speaker": "martin",
-      "text": "„Nii, nüüd töötab!“",
-      "para": 19,
+      "text": "„Nii palju? Kala, õunad, vesi, kohv, leib …“",
+      "para": 15,
       "tokens": [
         {
           "f": "„",
@@ -1383,19 +864,91 @@
           "p": "D"
         },
         {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kala",
+          "l": "kala",
+          "p": "S"
+        },
+        {
           "f": ",",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "nüüd",
-          "l": "nüüd",
-          "p": "D"
+          "f": "õunad",
+          "l": "õun",
+          "p": "S"
         },
         {
-          "f": "töötab",
-          "l": "töötama",
-          "p": "V"
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vesi",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kohv",
+          "l": "kohv",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "leib",
+          "l": "leib",
+          "p": "S"
+        },
+        {
+          "f": "…",
+          "l": "…",
+          "p": "Y"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "kadri",
+      "text": "„Ja tort!“",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tort",
+          "l": "tort",
+          "p": "S"
         },
         {
           "f": "!",
@@ -1410,9 +963,9 @@
       ]
     },
     {
-      "speaker": "kadri",
-      "text": "„Järgmine kord on leib nimekirjas esimene!“",
-      "para": 20,
+      "speaker": "martin",
+      "text": "„Tort on hea. Aga järgmine kord võtame enne leiva.“",
+      "para": 17,
       "tokens": [
         {
           "f": "„",
@@ -1420,7 +973,32 @@
           "p": "Z"
         },
         {
-          "f": "Järgmine",
+          "f": "Tort",
+          "l": "tort",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "järgmine",
           "l": "järgmine",
           "p": "A"
         },
@@ -1430,31 +1008,22 @@
           "p": "S"
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": "võtame",
+          "l": "võtma",
           "p": "V"
         },
         {
-          "f": "leib",
+          "f": "enne",
+          "l": "enne",
+          "p": "K"
+        },
+        {
+          "f": "leiva",
           "l": "leib",
           "p": "S"
         },
         {
-          "f": "nimekirjas",
-          "l": "nimekiri",
-          "p": "S",
-          "parts": [
-            "nimi",
-            "kiri"
-          ]
-        },
-        {
-          "f": "esimene",
-          "l": "esimene",
-          "p": "O"
-        },
-        {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -1468,89 +1037,36 @@
   ],
   "newWords": [
     {
-      "form": "Mhm",
-      "lemma": "mhm",
-      "ru": "угу",
-      "en": "uh-huh",
-      "kind": "colloquial"
-    },
-    {
-      "form": "kohta",
-      "lemma": "kohta",
-      "ru": "за, на (каждый)",
-      "en": "per",
-      "kind": "new"
-    },
-    {
-      "form": "Täpselt",
-      "lemma": "täpselt",
-      "ru": "точно, именно",
-      "en": "exactly",
-      "kind": "new"
-    },
-    {
-      "form": "Kuule",
-      "lemma": "kuule",
-      "ru": "слушай",
-      "en": "listen, hey",
-      "kind": "colloquial"
-    },
-    {
-      "form": "No",
-      "lemma": "no",
-      "ru": "ну",
-      "en": "well",
-      "kind": "colloquial"
-    },
-    {
-      "form": "ikkagi",
-      "lemma": "ikkagi",
-      "ru": "всё-таки, всё равно",
-      "en": "anyway, after all",
-      "kind": "new"
-    },
-    {
-      "form": "uuesti",
-      "lemma": "uuesti",
-      "ru": "снова, заново",
-      "en": "again",
-      "kind": "new"
-    },
-    {
-      "form": "jagame",
-      "lemma": "jagama",
-      "ru": "делить",
-      "en": "to split, to share",
+      "form": "leiba",
+      "lemma": "leib",
+      "ru": "(чёрный) хлеб",
+      "en": "(dark) bread",
       "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Mida Kadri ja Martin unustavad?",
+      "text": "Mida nad unustavad?",
       "options": [
-        "Leiba.",
-        "Veini.",
-        "Kala."
+        "Vee.",
+        "Kohvi.",
+        "Leiva."
       ],
-      "answer": 0,
-      "explanation": "Leib on nimekirjas viimane ja nad unustavad selle. Martin jookseb leiva järele ukse juurde."
+      "answer": 2,
+      "explanation": "Martin jookseb ukse juurde ja toob leiva."
     },
     {
-      "type": "truefalse",
-      "text": "Martin ei osta kallist juustu.",
+      "type": "choice",
+      "text": "Kes tahab torti osta?",
       "options": [
-        "õige",
-        "vale"
+        "Martin",
+        "Kadri",
+        "Sõbrad"
       ],
-      "answer": 1,
-      "explanation": "Itaalia juust on kallis ja Kadri ütleb „ei“, aga Martin võtab sellest ikkagi väikese tüki."
+      "answer": 0,
+      "explanation": "Martin armastab torti. Kadri arvab, et see on kallis."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0015/story.mp3",
-    "timings": "audio/0015/timings.json",
-    "version": "93718c7d38"
-  }
+  "sources": []
 }

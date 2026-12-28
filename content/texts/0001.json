@@ -2,7 +2,7 @@
   "id": "0001",
   "title": "Liis tahab Rooma",
   "format": "story",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "travel",
     "italy"
@@ -41,7 +41,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Väljas on külm ja sajab vihma.",
+      "text": "Väljas on külm.",
       "para": 0,
       "tokens": [
         {
@@ -60,21 +60,6 @@
           "p": "A"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "sajab",
-          "l": "sadama",
-          "p": "V"
-        },
-        {
-          "f": "vihma",
-          "l": "vihm",
-          "p": "S"
-        },
-        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -83,7 +68,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Liis ja Tanel istuvad kodus köögis ja joovad teed.",
+      "text": "Liis ja Tanel istuvad köögis ja joovad teed.",
       "para": 0,
       "tokens": [
         {
@@ -105,11 +90,6 @@
           "f": "istuvad",
           "l": "istuma",
           "p": "V"
-        },
-        {
-          "f": "kodus",
-          "l": "kodu",
-          "p": "S"
         },
         {
           "f": "köögis",
@@ -140,60 +120,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Liis on õpetaja ja armastab vanu pilte.",
+      "text": "Liis vaatab arvutis pilte Roomast.",
       "para": 0,
       "tokens": [
         {
           "f": "Liis",
           "l": "Liis",
           "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "õpetaja",
-          "l": "õpetaja",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "armastab",
-          "l": "armastama",
-          "p": "V"
-        },
-        {
-          "f": "vanu",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "pilte",
-          "l": "pilt",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ta vaatab arvutis pilte Roomast.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Ta",
-          "l": "tema",
-          "p": "P"
         },
         {
           "f": "vaatab",
@@ -224,7 +157,7 @@
     },
     {
       "speaker": "liis",
-      "text": "„Vaata, Tanel! Rooma on nii ilus. Ma tahan kunagi sinna sõita.“",
+      "text": "„Vaata, Tanel! Rooma on nii ilus. Ma tahan kunagi Rooma sõita.“",
       "para": 1,
       "tokens": [
         {
@@ -293,9 +226,9 @@
           "p": "D"
         },
         {
-          "f": "sinna",
-          "l": "sinna",
-          "p": "D"
+          "f": "Rooma",
+          "l": "Rooma",
+          "p": "H"
         },
         {
           "f": "sõita",
@@ -316,7 +249,7 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Kunagi? Miks mitte nüüd?",
+      "text": "„Millal sul puhkus on?“",
       "para": 2,
       "tokens": [
         {
@@ -325,55 +258,13 @@
           "p": "Z"
         },
         {
-          "f": "Kunagi",
-          "l": "kunagi",
+          "f": "Millal",
+          "l": "millal",
           "p": "D"
         },
         {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Miks",
-          "l": "miks",
-          "p": "D"
-        },
-        {
-          "f": "mitte",
-          "l": "mitte",
-          "p": "D"
-        },
-        {
-          "f": "nüüd",
-          "l": "nüüd",
-          "p": "D"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "tanel",
-      "text": "Jaanuaris on mul puhkus. See on hea võimalus.“",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Jaanuaris",
-          "l": "jaanuar",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "mul",
-          "l": "mina",
+          "f": "sul",
+          "l": "sina",
           "p": "P"
         },
         {
@@ -382,28 +273,35 @@
           "p": "S"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
           "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "hea",
-          "l": "hea",
-          "p": "A"
+          "f": "?",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "võimalus",
-          "l": "võimalus",
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "liis",
+      "text": "„Jaanuaris.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jaanuaris",
+          "l": "jaanuar",
           "p": "S"
         },
         {
@@ -419,9 +317,71 @@
       ]
     },
     {
+      "speaker": "tanel",
+      "text": "„Minu puhkus on ka jaanuaris. Sõidame siis!“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "puhkus",
+          "l": "puhkus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "jaanuaris",
+          "l": "jaanuar",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sõidame",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
       "speaker": "narrator",
-      "text": "Liis vaatab Tanelit.",
-      "para": 3,
+      "text": "Liis vaatab Tanelit ja mõtleb.",
+      "para": 5,
       "tokens": [
         {
           "f": "Liis",
@@ -439,103 +399,14 @@
           "p": "H"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ta ei tea, mida öelda.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "tea",
-          "l": "teadma",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "mida",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "öelda",
-          "l": "ütlema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Liis tahab sõita, aga see maksab palju raha.",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "Liis",
-          "l": "Liis",
-          "p": "H"
-        },
-        {
-          "f": "tahab",
-          "l": "tahtma",
-          "p": "V"
-        },
-        {
-          "f": "sõita",
-          "l": "sõitma",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
+          "f": "ja",
+          "l": "ja",
           "p": "J"
         },
         {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "maksab",
-          "l": "maksma",
+          "f": "mõtleb",
+          "l": "mõtlema",
           "p": "V"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": "raha",
-          "l": "raha",
-          "p": "S"
         },
         {
           "f": ".",
@@ -546,8 +417,8 @@
     },
     {
       "speaker": "liis",
-      "text": "„Kas piletid on odavad?“",
-      "para": 4,
+      "text": "„Aga Rooma on kallis.“",
+      "para": 6,
       "tokens": [
         {
           "f": "„",
@@ -555,172 +426,9 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "piletid",
-          "l": "pilet",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "odavad",
-          "l": "odav",
-          "p": "A"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "küsib Liis.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "küsib",
-          "l": "küsima",
-          "p": "V"
-        },
-        {
-          "f": "Liis",
-          "l": "Liis",
-          "p": "H"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "tanel",
-      "text": "„Loodan küll.“",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Loodan",
-          "l": "lootma",
-          "p": "V"
-        },
-        {
-          "f": "küll",
-          "l": "küll",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Liis loodab ka.",
-      "para": 6,
-      "tokens": [
-        {
-          "f": "Liis",
-          "l": "Liis",
-          "p": "H"
-        },
-        {
-          "f": "loodab",
-          "l": "lootma",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Nad mõtlevad natuke ja siis otsustavad: jaanuaris sõidavad nad Rooma.",
-      "para": 6,
-      "tokens": [
-        {
-          "f": "Nad",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "mõtlevad",
-          "l": "mõtlema",
-          "p": "V"
-        },
-        {
-          "f": "natuke",
-          "l": "natuke",
-          "p": "D"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
+          "f": "Aga",
+          "l": "aga",
           "p": "J"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "otsustavad",
-          "l": "otsustama",
-          "p": "V"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "jaanuaris",
-          "l": "jaanuar",
-          "p": "S"
-        },
-        {
-          "f": "sõidavad",
-          "l": "sõitma",
-          "p": "V"
-        },
-        {
-          "f": "nad",
-          "l": "tema",
-          "p": "P"
         },
         {
           "f": "Rooma",
@@ -728,7 +436,99 @@
           "p": "H"
         },
         {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kallis",
+          "l": "kallis",
+          "p": "A"
+        },
+        {
           "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Natuke raha meil on. Ja sa tahad ju Roomat näha!“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Natuke",
+          "l": "natuke",
+          "p": "D"
+        },
+        {
+          "f": "raha",
+          "l": "raha",
+          "p": "S"
+        },
+        {
+          "f": "meil",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "tahad",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "ju",
+          "l": "ju",
+          "p": "D"
+        },
+        {
+          "f": "Roomat",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": "näha",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
           "l": null,
           "p": "Z"
         }
@@ -736,12 +536,12 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tanel naerab.",
-      "para": 6,
+      "text": "Liis naerab.",
+      "para": 8,
       "tokens": [
         {
-          "f": "Tanel",
-          "l": "Tanel",
+          "f": "Liis",
+          "l": "Liis",
           "p": "H"
         },
         {
@@ -757,9 +557,9 @@
       ]
     },
     {
-      "speaker": "tanel",
-      "text": "„See on hea otsus. Sellist võimalust ei tule iga päev.“",
-      "para": 7,
+      "speaker": "liis",
+      "text": "„Hea küll! Sõidame Rooma!“",
+      "para": 9,
       "tokens": [
         {
           "f": "„",
@@ -767,62 +567,32 @@
           "p": "Z"
         },
         {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "hea",
+          "f": "Hea",
           "l": "hea",
           "p": "A"
         },
         {
-          "f": "otsus",
-          "l": "otsus",
-          "p": "S"
+          "f": "küll",
+          "l": "küll",
+          "p": "D"
         },
         {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Sellist",
-          "l": "selline",
-          "p": "P"
-        },
-        {
-          "f": "võimalust",
-          "l": "võimalus",
-          "p": "S"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
+          "f": "Sõidame",
+          "l": "sõitma",
           "p": "V"
         },
         {
-          "f": "tule",
-          "l": "tulema",
-          "p": "V"
+          "f": "Rooma",
+          "l": "Rooma",
+          "p": "H"
         },
         {
-          "f": "iga",
-          "l": "iga",
-          "p": "P"
-        },
-        {
-          "f": "päev",
-          "l": "päev",
-          "p": "S"
-        },
-        {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -835,36 +605,28 @@
     },
     {
       "speaker": "narrator",
-      "text": "Liisil on veel üks mõte.",
-      "para": 8,
+      "text": "Siis helistab Liis Vikale.",
+      "para": 10,
       "tokens": [
         {
-          "f": "Liisil",
-          "l": "Liis",
-          "p": "H",
-          "alt": [
-            "Liisi"
-          ]
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "veel",
-          "l": "veel",
+          "f": "Siis",
+          "l": "siis",
           "p": "D"
         },
         {
-          "f": "üks",
-          "l": "üks",
-          "p": "P"
+          "f": "helistab",
+          "l": "helistama",
+          "p": "V"
         },
         {
-          "f": "mõte",
-          "l": "mõte",
-          "p": "S"
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": "Vikale",
+          "l": "Vikale",
+          "p": "H"
         },
         {
           "f": ".",
@@ -875,63 +637,23 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta otsustab Vika kaasa kutsuda.",
-      "para": 8,
+      "text": "Vika on tema hea sõber.",
+      "para": 10,
       "tokens": [
         {
-          "f": "Ta",
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tema",
           "l": "tema",
           "p": "P"
-        },
-        {
-          "f": "otsustab",
-          "l": "otsustama",
-          "p": "V"
-        },
-        {
-          "f": "Vika",
-          "l": "Vika",
-          "p": "H"
-        },
-        {
-          "f": "kaasa",
-          "l": "kaasa",
-          "p": "D"
-        },
-        {
-          "f": "kutsuda",
-          "l": "kutsuma",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Vika on Liisi hea sõber.",
-      "para": 8,
-      "tokens": [
-        {
-          "f": "Vika",
-          "l": "Vika",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Liisi",
-          "l": "Liis",
-          "p": "H",
-          "alt": [
-            "Liisi"
-          ]
         },
         {
           "f": "hea",
@@ -952,28 +674,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta elab Lasnamäel ja õpib eesti keelt.",
-      "para": 8,
+      "text": "Ta õpib eesti keelt.",
+      "para": 10,
       "tokens": [
         {
           "f": "Ta",
           "l": "tema",
           "p": "P"
-        },
-        {
-          "f": "elab",
-          "l": "elama",
-          "p": "V"
-        },
-        {
-          "f": "Lasnamäel",
-          "l": "Lasnamäe",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
         },
         {
           "f": "õpib",
@@ -998,39 +705,39 @@
       ]
     },
     {
-      "speaker": "narrator",
-      "text": "Liis helistab Vikale ja kutsub ta Rooma.",
-      "para": 8,
+      "speaker": "liis",
+      "text": "„Vika, me sõidame jaanuaris Rooma. Kas sa tuled kaasa?“",
+      "para": 11,
       "tokens": [
         {
-          "f": "Liis",
-          "l": "Liis",
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vika",
+          "l": "Vika",
           "p": "H"
         },
         {
-          "f": "helistab",
-          "l": "helistama",
-          "p": "V"
+          "f": ",",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "Vikale",
-          "l": "Vikale",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kutsub",
-          "l": "kutsuma",
-          "p": "V"
-        },
-        {
-          "f": "ta",
-          "l": "tema",
+          "f": "me",
+          "l": "mina",
           "p": "P"
+        },
+        {
+          "f": "sõidame",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "jaanuaris",
+          "l": "jaanuar",
+          "p": "S"
         },
         {
           "f": "Rooma",
@@ -1041,13 +748,43 @@
           "f": ".",
           "l": null,
           "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "tuled",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "kaasa",
+          "l": "kaasa",
+          "p": "D"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
         }
       ]
     },
     {
       "speaker": "vika",
-      "text": "„Rooma? Jaanuaris? Jah, ma tulen! Aga kas Roomas on lund?“",
-      "para": 9,
+      "text": "„Rooma? Jaanuaris? Jah, ma tulen! Kas Roomas on lund?“",
+      "para": 12,
       "tokens": [
         {
           "f": "„",
@@ -1100,12 +837,7 @@
           "p": "Z"
         },
         {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "kas",
+          "f": "Kas",
           "l": "kas",
           "p": "D"
         },
@@ -1138,8 +870,8 @@
     },
     {
       "speaker": "liis",
-      "text": "„Ei, lund ei ole. Roomas on talvel soojem kui Tallinnas.“",
-      "para": 10,
+      "text": "„Ei, Vika. Roomas ei ole lund.“",
+      "para": 13,
       "tokens": [
         {
           "f": "„",
@@ -1157,19 +889,9 @@
           "p": "Z"
         },
         {
-          "f": "lund",
-          "l": "lumi",
-          "p": "S"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
         },
         {
           "f": ".",
@@ -1182,35 +904,19 @@
           "p": "H"
         },
         {
-          "f": "on",
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "talvel",
-          "l": "talv",
-          "p": "S",
-          "alt": [
-            "tali"
-          ]
-        },
-        {
-          "f": "soojem",
-          "l": "soojem",
-          "p": "C",
-          "alt": [
-            "soe"
-          ]
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "Tallinnas",
-          "l": "Tallinn",
-          "p": "H"
+          "f": "lund",
+          "l": "lumi",
+          "p": "S"
         },
         {
           "f": ".",
@@ -1225,14 +931,34 @@
       ]
     },
     {
-      "speaker": "narrator",
-      "text": "Nüüd on otsus olemas.",
-      "para": 11,
+      "speaker": "vika",
+      "text": "„Väga hea! Tallinnas on lund küll. Mul on ka puhkust vaja!“",
+      "para": 14,
       "tokens": [
         {
-          "f": "Nüüd",
-          "l": "nüüd",
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Väga",
+          "l": "väga",
           "p": "D"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tallinnas",
+          "l": "Tallinn",
+          "p": "H"
         },
         {
           "f": "on",
@@ -1240,54 +966,52 @@
           "p": "V"
         },
         {
-          "f": "otsus",
-          "l": "otsus",
+          "f": "lund",
+          "l": "lumi",
           "p": "S"
         },
         {
-          "f": "olemas",
-          "l": "olema",
-          "p": "V"
+          "f": "küll",
+          "l": "küll",
+          "p": "D"
         },
         {
           "f": ".",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Liis naerab ja laulab köögis.",
-      "para": 11,
-      "tokens": [
-        {
-          "f": "Liis",
-          "l": "Liis",
-          "p": "H"
         },
         {
-          "f": "naerab",
-          "l": "naerma",
+          "f": "Mul",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
         },
         {
-          "f": "laulab",
-          "l": "laulma",
-          "p": "V"
-        },
-        {
-          "f": "köögis",
-          "l": "köök",
+          "f": "puhkust",
+          "l": "puhkus",
           "p": "S"
         },
         {
-          "f": ".",
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
           "l": null,
           "p": "Z"
         }
@@ -1296,75 +1020,43 @@
   ],
   "newWords": [
     {
+      "form": "puhkus",
+      "lemma": "puhkus",
+      "ru": "отпуск",
+      "en": "holiday, time off work",
+      "kind": "new"
+    },
+    {
       "form": "kunagi",
       "lemma": "kunagi",
-      "ru": "когда-нибудь",
-      "en": "some day, ever",
-      "kind": "new"
-    },
-    {
-      "form": "võimalus",
-      "lemma": "võimalus",
-      "ru": "возможность",
-      "en": "chance, opportunity",
-      "kind": "new"
-    },
-    {
-      "form": "Loodan",
-      "lemma": "lootma",
-      "ru": "надеяться",
-      "en": "to hope",
-      "kind": "new"
-    },
-    {
-      "form": "otsustavad",
-      "lemma": "otsustama",
-      "ru": "решать",
-      "en": "to decide",
-      "kind": "new"
-    },
-    {
-      "form": "otsus",
-      "lemma": "otsus",
-      "ru": "решение",
-      "en": "decision",
-      "kind": "new"
-    },
-    {
-      "form": "kutsuda",
-      "lemma": "kutsuma",
-      "ru": "приглашать, звать",
-      "en": "to invite",
-      "kind": "new"
+      "ru": "когда-нибудь; когда-то; с «ei»: никогда",
+      "en": "some day; once; with “ei”: never",
+      "kind": "extra"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks tahab Tanel sõita jaanuaris?",
+      "text": "Miks sobib jaanuar Liisile ja Tanelile?",
       "options": [
-        "Siis ta ei tööta.",
-        "Siis on Roomas lund.",
-        "Siis on piletid kõige kallimad."
-      ],
-      "answer": 0,
-      "explanation": "Tanelil on jaanuaris puhkus, nii et tal on aega sõita."
-    },
-    {
-      "type": "truefalse",
-      "text": "Vika ei taha Rooma sõita.",
-      "options": [
-        "õige",
-        "vale"
+        "Siis on Roomas lumi.",
+        "Siis nad ei tööta.",
+        "Siis on Vika Roomas."
       ],
       "answer": 1,
-      "explanation": "Vika ütleb jah: ta tuleb kaasa Rooma."
+      "explanation": "Neil on jaanuaris puhkus."
+    },
+    {
+      "type": "choice",
+      "text": "Kes sõidab Rooma?",
+      "options": [
+        "Ainult Liis ja Tanel.",
+        "Ainult Liis ja Vika.",
+        "Liis, Tanel ja Vika."
+      ],
+      "answer": 2,
+      "explanation": "Liis helistab Vikale ja Vika tuleb ka."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0001/story.mp3",
-    "timings": "audio/0001/timings.json",
-    "version": "1dcf3c2983"
-  }
+  "sources": []
 }

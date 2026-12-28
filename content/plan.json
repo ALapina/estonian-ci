@@ -1,5 +1,5 @@
 {
-  "about": "Planned texts of the current and earlier batches (DESIGN.md 12 step 2, docs/batch.md). The check treats the planned words of entries with a lower id as introduced, so writers can work in parallel.",
+  "about": "Planned texts of the current and earlier batches (DESIGN.md 12 step 2, docs/batch.md). The planned new words are candidates: a text takes two or three of them, or none (docs/writing-texts.md).",
   "entries": [
     {
       "id": "0001",

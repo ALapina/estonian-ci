@@ -2,7 +2,7 @@
   "id": "0006",
   "title": "Jõulud Eestis",
   "format": "explainer",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "traditions",
     "food"
@@ -11,7 +11,7 @@
   "segments": [
     {
       "speaker": "narrator",
-      "text": "Jõulud on Eestis detsembri lõpus.",
+      "text": "Jõulud on detsembri lõpus.",
       "para": 0,
       "tokens": [
         {
@@ -23,11 +23,6 @@
           "f": "on",
           "l": "olema",
           "p": "V"
-        },
-        {
-          "f": "Eestis",
-          "l": "Eesti",
-          "p": "H"
         },
         {
           "f": "detsembri",
@@ -48,7 +43,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "See on pere ja kodu aeg.",
+      "text": "See on pere aeg. 24., 25. ja 26. detsember on Eestis vabad päevad.",
       "para": 0,
       "tokens": [
         {
@@ -67,16 +62,6 @@
           "p": "S"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kodu",
-          "l": "kodu",
-          "p": "S"
-        },
-        {
           "f": "aeg",
           "l": "aeg",
           "p": "S"
@@ -85,28 +70,6 @@
           "f": ".",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Aastast 2005 on 24. detsember vaba päev.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Aastast",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "2005",
-          "l": "2005",
-          "p": "N"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
         },
         {
           "f": "24.",
@@ -114,32 +77,10 @@
           "p": "O"
         },
         {
-          "f": "detsember",
-          "l": "detsember",
-          "p": "S"
-        },
-        {
-          "f": "vaba",
-          "l": "vaba",
-          "p": "A"
-        },
-        {
-          "f": "päev",
-          "l": "päev",
-          "p": "S"
-        },
-        {
-          "f": ".",
+          "f": ",",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "25. ja 26. detsember on samuti vabad päevad.",
-      "para": 0,
-      "tokens": [
+        },
         {
           "f": "25.",
           "l": "25.",
@@ -166,9 +107,9 @@
           "p": "V"
         },
         {
-          "f": "samuti",
-          "l": "samuti",
-          "p": "D"
+          "f": "Eestis",
+          "l": "Eesti",
+          "p": "H"
         },
         {
           "f": "vabad",
@@ -189,115 +130,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nii on jõuludel kolm vaba päeva.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Nii",
-          "l": "nii",
-          "p": "D"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "jõuludel",
-          "l": "jõulud",
-          "p": "S"
-        },
-        {
-          "f": "kolm",
-          "l": "kolm",
-          "p": "N"
-        },
-        {
-          "f": "vaba",
-          "l": "vaba",
-          "p": "A"
-        },
-        {
-          "f": "päeva",
-          "l": "päev",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Lastele on jõulud eriti ilus aeg.",
+      "text": "Enne jõulusid on paljudes kodudes jõulupuu.",
       "para": 1,
       "tokens": [
         {
-          "f": "Lastele",
-          "l": "laps",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "jõulud",
-          "l": "jõulud",
-          "p": "S"
-        },
-        {
-          "f": "eriti",
-          "l": "eriti",
-          "p": "D"
-        },
-        {
-          "f": "ilus",
-          "l": "ilus",
-          "p": "A"
-        },
-        {
-          "f": "aeg",
-          "l": "aeg",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Paljudes peredes jätavad lapsed enne jõulusid igal õhtul sussi aknale.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Paljudes",
-          "l": "palju",
-          "p": "P"
-        },
-        {
-          "f": "peredes",
-          "l": "pere",
-          "p": "S"
-        },
-        {
-          "f": "jätavad",
-          "l": "jätma",
-          "p": "V"
-        },
-        {
-          "f": "lapsed",
-          "l": "laps",
-          "p": "S"
-        },
-        {
-          "f": "enne",
+          "f": "Enne",
           "l": "enne",
           "p": "K"
         },
@@ -307,171 +144,27 @@
           "p": "S"
         },
         {
-          "f": "igal",
-          "l": "iga",
-          "p": "P"
-        },
-        {
-          "f": "õhtul",
-          "l": "õhtu",
-          "p": "S"
-        },
-        {
-          "f": "sussi",
-          "l": "suss",
-          "p": "S"
-        },
-        {
-          "f": "aknale",
-          "l": "aken",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Hommikul on seal šokolaad.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Hommikul",
-          "l": "hommik",
-          "p": "S"
-        },
-        {
           "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
-        },
-        {
-          "f": "šokolaad",
-          "l": "šokolaad",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Selle toob päkapikk.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Selle",
-          "l": "see",
+          "f": "paljudes",
+          "l": "palju",
           "p": "P"
         },
         {
-          "f": "toob",
-          "l": "tooma",
-          "p": "V"
-        },
-        {
-          "f": "päkapikk",
-          "l": "päkapikk",
-          "p": "S",
-          "parts": [
-            "päkk",
-            "pikk"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Päkapikk vaatab ka, kas laps on tubli, ja räägib sellest jõuluvanale.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Päkapikk",
-          "l": "päkapikk",
-          "p": "S",
-          "parts": [
-            "päkk",
-            "pikk"
-          ]
-        },
-        {
-          "f": "vaatab",
-          "l": "vaatama",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "laps",
-          "l": "laps",
+          "f": "kodudes",
+          "l": "kodu",
           "p": "S"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "tubli",
-          "l": "tubli",
-          "p": "A"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "räägib",
-          "l": "rääkima",
-          "p": "V"
-        },
-        {
-          "f": "sellest",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "jõuluvanale",
-          "l": "jõuluvana",
+          "f": "jõulupuu",
+          "l": "jõulupuu",
           "p": "S",
           "parts": [
             "jõulu",
-            "vana"
+            "puu"
           ]
         },
         {
@@ -483,159 +176,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Päkapikud aitavad jõuluvana.",
+      "text": "Lapsed panevad puule ilusaid asju.",
       "para": 1,
       "tokens": [
         {
-          "f": "Päkapikud",
-          "l": "päkapikk",
-          "p": "S",
-          "parts": [
-            "päkk",
-            "pikk"
-          ]
-        },
-        {
-          "f": "aitavad",
-          "l": "aitama",
-          "p": "V"
-        },
-        {
-          "f": "jõuluvana",
-          "l": "jõuluvana",
-          "p": "S",
-          "parts": [
-            "jõulu",
-            "vana"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Eesti vanas kultuuris päkapikke ei ole.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Eesti",
-          "l": "Eesti",
-          "p": "H"
-        },
-        {
-          "f": "vanas",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "kultuuris",
-          "l": "kultuur",
-          "p": "S"
-        },
-        {
-          "f": "päkapikke",
-          "l": "päkapikk",
-          "p": "S",
-          "parts": [
-            "päkk",
-            "pikk"
-          ]
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Juba üle saja aasta toovad eestlased jõuludeks tuppa puu.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Juba",
-          "l": "juba",
-          "p": "D"
-        },
-        {
-          "f": "üle",
-          "l": "üle",
-          "p": "K"
-        },
-        {
-          "f": "saja",
-          "l": "sada",
-          "p": "N"
-        },
-        {
-          "f": "aasta",
-          "l": "aasta",
-          "p": "S"
-        },
-        {
-          "f": "toovad",
-          "l": "tooma",
-          "p": "V"
-        },
-        {
-          "f": "eestlased",
-          "l": "eestlane",
-          "p": "S"
-        },
-        {
-          "f": "jõuludeks",
-          "l": "jõulud",
-          "p": "S"
-        },
-        {
-          "f": "tuppa",
-          "l": "tuba",
-          "p": "S"
-        },
-        {
-          "f": "puu",
-          "l": "puu",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Vanemad ja lapsed panevad puule ilusaid asju.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Vanemad",
-          "l": "vanem",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "lapsed",
+          "f": "Lapsed",
           "l": "laps",
           "p": "S"
         },
@@ -668,22 +213,17 @@
     },
     {
       "speaker": "narrator",
-      "text": "Paljude linnade keskuses on juba enne jõulusid suur jõulupuu ja sellel on palju tulesid.",
-      "para": 2,
+      "text": "Ka linnades on suured jõulupuud ja nende peal on palju tulesid.",
+      "para": 1,
       "tokens": [
         {
-          "f": "Paljude",
-          "l": "palju",
-          "p": "P"
+          "f": "Ka",
+          "l": "ka",
+          "p": "D"
         },
         {
-          "f": "linnade",
+          "f": "linnades",
           "l": "linn",
-          "p": "S"
-        },
-        {
-          "f": "keskuses",
-          "l": "keskus",
           "p": "S"
         },
         {
@@ -692,27 +232,12 @@
           "p": "V"
         },
         {
-          "f": "juba",
-          "l": "juba",
-          "p": "D"
-        },
-        {
-          "f": "enne",
-          "l": "enne",
-          "p": "K"
-        },
-        {
-          "f": "jõulusid",
-          "l": "jõulud",
-          "p": "S"
-        },
-        {
-          "f": "suur",
+          "f": "suured",
           "l": "suur",
           "p": "A"
         },
         {
-          "f": "jõulupuu",
+          "f": "jõulupuud",
           "l": "jõulupuu",
           "p": "S",
           "parts": [
@@ -726,9 +251,14 @@
           "p": "J"
         },
         {
-          "f": "sellel",
+          "f": "nende",
           "l": "see",
           "p": "P"
+        },
+        {
+          "f": "peal",
+          "l": "peal",
+          "p": "K"
         },
         {
           "f": "on",
@@ -754,23 +284,18 @@
     },
     {
       "speaker": "narrator",
-      "text": "Eriti ootavad lapsed jõuluvana.",
-      "para": 3,
+      "text": "Lapsed ootavad jõuluvana.",
+      "para": 2,
       "tokens": [
         {
-          "f": "Eriti",
-          "l": "eriti",
-          "p": "D"
+          "f": "Lapsed",
+          "l": "laps",
+          "p": "S"
         },
         {
           "f": "ootavad",
           "l": "ootama",
           "p": "V"
-        },
-        {
-          "f": "lapsed",
-          "l": "laps",
-          "p": "S"
         },
         {
           "f": "jõuluvana",
@@ -790,8 +315,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Jõuluvana toob lastele kingitusi.",
-      "para": 3,
+      "text": "Jõuluvana on vana mees.",
+      "para": 2,
       "tokens": [
         {
           "f": "Jõuluvana",
@@ -801,6 +326,38 @@
             "jõulu",
             "vana"
           ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "mees",
+          "l": "mees",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta toob lastele kingitusi.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
         },
         {
           "f": "toob",
@@ -826,8 +383,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Aga enne loeb laps talle salmi.",
-      "para": 3,
+      "text": "Aga enne küsib ta: „Kas sa oskad laulda?“",
+      "para": 2,
       "tokens": [
         {
           "f": "Aga",
@@ -840,8 +397,70 @@
           "p": "D"
         },
         {
-          "f": "loeb",
-          "l": "lugema",
+          "f": "küsib",
+          "l": "küsima",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "oskad",
+          "l": "oskama",
+          "p": "V"
+        },
+        {
+          "f": "laulda",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis laulab laps jõuluvanale.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "laulab",
+          "l": "laulma",
           "p": "V"
         },
         {
@@ -850,14 +469,13 @@
           "p": "S"
         },
         {
-          "f": "talle",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "salmi",
-          "l": "salm",
-          "p": "S"
+          "f": "jõuluvanale",
+          "l": "jõuluvana",
+          "p": "S",
+          "parts": [
+            "jõulu",
+            "vana"
+          ]
         },
         {
           "f": ".",
@@ -868,8 +486,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Jõuludel sööb pere koos ja palju: lapsed, vanemad, vanaema ja vanaisa.",
-      "para": 4,
+      "text": "Jõuludel istub terve pere koos laua juures: lapsed, ema, isa, vanaema ja vanaisa.",
+      "para": 3,
       "tokens": [
         {
           "f": "Jõuludel",
@@ -877,9 +495,14 @@
           "p": "S"
         },
         {
-          "f": "sööb",
-          "l": "sööma",
+          "f": "istub",
+          "l": "istuma",
           "p": "V"
+        },
+        {
+          "f": "terve",
+          "l": "terve",
+          "p": "A"
         },
         {
           "f": "pere",
@@ -889,17 +512,17 @@
         {
           "f": "koos",
           "l": "koos",
-          "p": "D"
+          "p": "K"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": "laua",
+          "l": "laud",
+          "p": "S"
         },
         {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
+          "f": "juures",
+          "l": "juures",
+          "p": "K"
         },
         {
           "f": ":",
@@ -917,8 +540,18 @@
           "p": "Z"
         },
         {
-          "f": "vanemad",
-          "l": "vanem",
+          "f": "ema",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "isa",
+          "l": "isa",
           "p": "S"
         },
         {
@@ -958,12 +591,44 @@
     },
     {
       "speaker": "narrator",
-      "text": "Laual on liha, kartulid ja kapsas.",
+      "text": "Kõik söövad palju.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "söövad",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Detsembri lõpus on igal pool muusika.",
       "para": 4,
       "tokens": [
         {
-          "f": "Laual",
-          "l": "laud",
+          "f": "Detsembri",
+          "l": "detsember",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
           "p": "S"
         },
         {
@@ -972,102 +637,18 @@
           "p": "V"
         },
         {
-          "f": "liha",
-          "l": "liha",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kartulid",
-          "l": "kartul",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kapsas",
-          "l": "kapsas",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Jõuludel käivad paljud inimesed kirikus.",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "Jõuludel",
-          "l": "jõulud",
-          "p": "S"
-        },
-        {
-          "f": "käivad",
-          "l": "käima",
-          "p": "V"
-        },
-        {
-          "f": "paljud",
-          "l": "palju",
+          "f": "igal",
+          "l": "iga",
           "p": "P"
         },
         {
-          "f": "inimesed",
-          "l": "inimene",
-          "p": "S"
+          "f": "pool",
+          "l": "pool",
+          "p": "K"
         },
         {
-          "f": "kirikus",
-          "l": "kirik",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Paljud käivad kirikus ainult jõuludel.",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "Paljud",
-          "l": "palju",
-          "p": "P"
-        },
-        {
-          "f": "käivad",
-          "l": "käima",
-          "p": "V"
-        },
-        {
-          "f": "kirikus",
-          "l": "kirik",
-          "p": "S"
-        },
-        {
-          "f": "ainult",
-          "l": "ainult",
-          "p": "D"
-        },
-        {
-          "f": "jõuludel",
-          "l": "jõulud",
+          "f": "muusika",
+          "l": "muusika",
           "p": "S"
         },
         {
@@ -1079,69 +660,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "24. ja 25. detsembril saab jõulukirikut vaadata ka televiisorist.",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "24.",
-          "l": "24.",
-          "p": "O"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "25.",
-          "l": "25.",
-          "p": "O"
-        },
-        {
-          "f": "detsembril",
-          "l": "detsember",
-          "p": "S"
-        },
-        {
-          "f": "saab",
-          "l": "saama",
-          "p": "V"
-        },
-        {
-          "f": "jõulukirikut",
-          "l": "jõulukirik",
-          "p": "S",
-          "parts": [
-            "jõulu",
-            "kirik"
-          ]
-        },
-        {
-          "f": "vaadata",
-          "l": "vaatama",
-          "p": "V"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "televiisorist",
-          "l": "televiisor",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Jõululaule on samuti kuulda poodides ja tänavatel.",
-      "para": 5,
+      "text": "Jõululaule on kuulda kodudes, poodides ja tänavatel.",
+      "para": 4,
       "tokens": [
         {
           "f": "Jõululaule",
@@ -1158,14 +678,19 @@
           "p": "V"
         },
         {
-          "f": "samuti",
-          "l": "samuti",
-          "p": "D"
-        },
-        {
           "f": "kuulda",
           "l": "kuulma",
           "p": "V"
+        },
+        {
+          "f": "kodudes",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
         },
         {
           "f": "poodides",
@@ -1188,6 +713,125 @@
           "p": "Z"
         }
       ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kolm päeva ei ole vaja tööle minna.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Kolm",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "päeva",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": "tööle",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": "minna",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See on hea aeg: saab süüa, laulda ja koos olla.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "aeg",
+          "l": "aeg",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "süüa",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "laulda",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "koos",
+          "l": "koos",
+          "p": "D"
+        },
+        {
+          "f": "olla",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
     }
   ],
   "newWords": [
@@ -1199,83 +843,34 @@
       "kind": "borrowed"
     },
     {
-      "form": "samuti",
-      "lemma": "samuti",
-      "ru": "также, тоже",
-      "en": "also, likewise",
-      "kind": "new"
-    },
-    {
-      "form": "eriti",
-      "lemma": "eriti",
-      "ru": "особенно",
-      "en": "especially",
-      "kind": "new"
-    },
-    {
-      "form": "sussi",
-      "lemma": "suss",
-      "ru": "тапочек",
-      "en": "slipper",
-      "kind": "extra"
-    },
-    {
-      "form": "päkapikk",
-      "lemma": "päkapikk",
-      "ru": "рождественский гном",
-      "en": "Christmas elf",
-      "kind": "borrowed"
-    },
-    {
-      "form": "Vanemad",
-      "lemma": "vanem",
-      "ru": "родитель",
-      "en": "parent",
-      "kind": "new"
-    },
-    {
       "form": "kingitusi",
       "lemma": "kingitus",
       "ru": "подарок",
       "en": "present, gift",
       "kind": "extra"
-    },
-    {
-      "form": "salmi",
-      "lemma": "salm",
-      "ru": "стишок",
-      "en": "short verse, rhyme",
-      "kind": "extra"
-    },
-    {
-      "form": "kirikus",
-      "lemma": "kirik",
-      "ru": "церковь",
-      "en": "church",
-      "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Mida teeb päkapikk enne jõulusid?",
+      "text": "Mida teeb laps enne, kui jõuluvana annab talle kingituse?",
       "options": [
-        "Ta toob sussi šokolaadi.",
-        "Ta toob tuppa jõulupuu.",
-        "Ta loeb lastele salmi."
+        "Ta ostab puu.",
+        "Ta laulab.",
+        "Ta sööb."
       ],
-      "answer": 0,
-      "explanation": "Lapsed jätavad õhtul sussi aknale ja hommikul on seal šokolaad. Selle toob päkapikk."
+      "answer": 1,
+      "explanation": "Jõuluvana küsib, kas laps oskab laulda."
     },
     {
       "type": "truefalse",
-      "text": "Eestis on 24. detsember tööpäev.",
+      "text": "26. detsembril on Eestis vaba päev.",
       "options": [
         "õige",
         "vale"
       ],
-      "answer": 1,
-      "explanation": "Aastast 2005 on 24. detsember Eestis vaba päev."
+      "answer": 0,
+      "explanation": "24., 25. ja 26. detsember on vabad päevad."
     }
   ],
   "sources": [
@@ -1283,16 +878,6 @@
       "title": "Jõulud",
       "url": "https://et.wikipedia.org/wiki/J%C3%B5ulud",
       "site": "Vikipeedia"
-    },
-    {
-      "title": "Päkapikk",
-      "url": "https://et.wikipedia.org/wiki/P%C3%A4kapikk",
-      "site": "Vikipeedia"
     }
-  ],
-  "audio": {
-    "story": "audio/0006/story.mp3",
-    "timings": "audio/0006/timings.json",
-    "version": "066035733f"
-  }
+  ]
 }

@@ -39,7 +39,12 @@ function shareSheet(file: File): boolean {
 
 const exportFile = () => new File([exportText()], `estonian-ci-${dayOf(new Date().toISOString())}.json`, { type: 'application/json' });
 
-export default function Settings() {
+interface Props {
+  /** The speed setting shows only while some text has audio (DESIGN.md 8). */
+  hasAudio: boolean;
+}
+
+export default function Settings({ hasAudio }: Props) {
   const lang = useLang();
   const [ready, setReady] = useState(false);
   const [chosen, setChosen] = useState<Lang>('en');
@@ -167,16 +172,18 @@ export default function Settings() {
         </p>
       </section>
 
-      <section aria-labelledby="speed-h">
-        <h2 id="speed-h">
-          <T m={ui.audioSpeed} />
-        </h2>
-        <select class="select" aria-labelledby="speed-h" value={String(speed)} onChange={(e) => pickSpeed(Number(e.currentTarget.value))}>
-          {SPEEDS.map((s) => (
-            <option value={String(s)}>{speedLabel(lang, s)}</option>
-          ))}
-        </select>
-      </section>
+      {hasAudio && (
+        <section aria-labelledby="speed-h">
+          <h2 id="speed-h">
+            <T m={ui.audioSpeed} />
+          </h2>
+          <select class="select" aria-labelledby="speed-h" value={String(speed)} onChange={(e) => pickSpeed(Number(e.currentTarget.value))}>
+            {SPEEDS.map((s) => (
+              <option value={String(s)}>{speedLabel(lang, s)}</option>
+            ))}
+          </select>
+        </section>
+      )}
 
       <section id="goal" aria-labelledby="goal-h">
         <h2 id="goal-h">

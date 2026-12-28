@@ -1,8 +1,8 @@
 {
   "id": "0003",
-  "title": "Kohver on täis",
+  "title": "Raske kott",
   "format": "story",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "travel",
     "italy",
@@ -38,18 +38,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Homme hommikul sõidavad Liis, Tanel ja Vika Rooma.",
+      "text": "Homme sõidavad Liis, Tanel ja Vika Rooma.",
       "para": 0,
       "tokens": [
         {
           "f": "Homme",
           "l": "homme",
           "p": "D"
-        },
-        {
-          "f": "hommikul",
-          "l": "hommik",
-          "p": "S"
         },
         {
           "f": "sõidavad",
@@ -95,228 +90,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tallinnas on külm: väljas on miinus viis kraadi.",
+      "text": "Liis paneb oma asju kotti.",
       "para": 0,
-      "tokens": [
-        {
-          "f": "Tallinnas",
-          "l": "Tallinn",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "külm",
-          "l": "külm",
-          "p": "A"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "väljas",
-          "l": "väljas",
-          "p": "D"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "miinus",
-          "l": "miinus",
-          "p": "S"
-        },
-        {
-          "f": "viis",
-          "l": "viis",
-          "p": "N"
-        },
-        {
-          "f": "kraadi",
-          "l": "kraad",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Liis vaatab arvutis, mis ilm on Roomas.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Liis",
-          "l": "Liis",
-          "p": "H"
-        },
-        {
-          "f": "vaatab",
-          "l": "vaatama",
-          "p": "V"
-        },
-        {
-          "f": "arvutis",
-          "l": "arvuti",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "ilm",
-          "l": "ilm",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Roomas",
-          "l": "Rooma",
-          "p": "H"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Jaanuaris on seal päeval umbes kaksteist kraadi sooja.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Jaanuaris",
-          "l": "jaanuar",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
-        },
-        {
-          "f": "päeval",
-          "l": "päev",
-          "p": "S"
-        },
-        {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "kaksteist",
-          "l": "kaksteist",
-          "p": "N",
-          "parts": [
-            "kaks",
-            "teist"
-          ]
-        },
-        {
-          "f": "kraadi",
-          "l": "kraad",
-          "p": "S"
-        },
-        {
-          "f": "sooja",
-          "l": "soe",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Öö on külmem, ainult umbes kolm kraadi.",
-      "para": 0,
-      "tokens": [
-        {
-          "f": "Öö",
-          "l": "öö",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "külmem",
-          "l": "külmem",
-          "p": "C",
-          "alt": [
-            "külm"
-          ]
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "ainult",
-          "l": "ainult",
-          "p": "D"
-        },
-        {
-          "f": "umbes",
-          "l": "umbes",
-          "p": "D"
-        },
-        {
-          "f": "kolm",
-          "l": "kolm",
-          "p": "N"
-        },
-        {
-          "f": "kraadi",
-          "l": "kraad",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Liis paneb asju kohvrisse.",
-      "para": 1,
       "tokens": [
         {
           "f": "Liis",
@@ -329,13 +104,18 @@
           "p": "V"
         },
         {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
           "f": "asju",
           "l": "asi",
           "p": "S"
         },
         {
-          "f": "kohvrisse",
-          "l": "kohver",
+          "f": "kotti",
+          "l": "kott",
           "p": "S"
         },
         {
@@ -347,8 +127,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta tahab võtta kaasa palju asju.",
-      "para": 1,
+      "text": "Ta võtab palju asju kaasa.",
+      "para": 0,
       "tokens": [
         {
           "f": "Ta",
@@ -356,19 +136,9 @@
           "p": "P"
         },
         {
-          "f": "tahab",
-          "l": "tahtma",
-          "p": "V"
-        },
-        {
-          "f": "võtta",
+          "f": "võtab",
           "l": "võtma",
           "p": "V"
-        },
-        {
-          "f": "kaasa",
-          "l": "kaasa",
-          "p": "D"
         },
         {
           "f": "palju",
@@ -381,6 +151,11 @@
           "p": "S"
         },
         {
+          "f": "kaasa",
+          "l": "kaasa",
+          "p": "D"
+        },
+        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -389,8 +164,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Varsti on kohver täis.",
-      "para": 1,
+      "text": "Varsti on kott väga raske.",
+      "para": 0,
       "tokens": [
         {
           "f": "Varsti",
@@ -403,14 +178,19 @@
           "p": "V"
         },
         {
-          "f": "kohver",
-          "l": "kohver",
+          "f": "kott",
+          "l": "kott",
           "p": "S"
         },
         {
-          "f": "täis",
-          "l": "täis",
+          "f": "väga",
+          "l": "väga",
           "p": "D"
+        },
+        {
+          "f": "raske",
+          "l": "raske",
+          "p": "A"
         },
         {
           "f": ".",
@@ -421,8 +201,8 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Liis, me oleme Roomas ainult viis päeva. Sa ei saa kanda kõiki neid asju. Ja meie hotelli tuba on väike.“",
-      "para": 2,
+      "text": "„Liis, kes seda kotti kannab? Me oleme Roomas ainult viis päeva!“",
+      "para": 1,
       "tokens": [
         {
           "f": "„",
@@ -440,7 +220,32 @@
           "p": "Z"
         },
         {
-          "f": "me",
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kotti",
+          "l": "kott",
+          "p": "S"
+        },
+        {
+          "f": "kannab",
+          "l": "kandma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Me",
           "l": "mina",
           "p": "P"
         },
@@ -470,82 +275,7 @@
           "p": "S"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Sa",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "saa",
-          "l": "saama",
-          "p": "V"
-        },
-        {
-          "f": "kanda",
-          "l": "kandma",
-          "p": "V"
-        },
-        {
-          "f": "kõiki",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": "neid",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "asju",
-          "l": "asi",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "meie",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "hotelli",
-          "l": "hotell",
-          "p": "S"
-        },
-        {
-          "f": "tuba",
-          "l": "tuba",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "väike",
-          "l": "väike",
-          "p": "A"
-        },
-        {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -558,8 +288,8 @@
     },
     {
       "speaker": "liis",
-      "text": "„Aga mida ma Roomas kannan? Kas seal on soe või külm?“",
-      "para": 3,
+      "text": "„Aga kas Roomas on soe või külm?“",
+      "para": 2,
       "tokens": [
         {
           "f": "„",
@@ -572,39 +302,14 @@
           "p": "J"
         },
         {
-          "f": "mida",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
+          "f": "kas",
+          "l": "kas",
+          "p": "D"
         },
         {
           "f": "Roomas",
           "l": "Rooma",
           "p": "H"
-        },
-        {
-          "f": "kannan",
-          "l": "kandma",
-          "p": "V"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
-        },
-        {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
         },
         {
           "f": "on",
@@ -640,8 +345,8 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Veidi soe ja veidi külm. Kaksteist kraadi ei ole suvi. Võta kaasa üks soe asi ja paar kerget asja. Ja vihmavari. Paksud talveasjad jäta koju.“",
-      "para": 4,
+      "text": "„Päeval on soe, õhtul on külm. Võta ainult vajalikud asjad.“",
+      "para": 3,
       "tokens": [
         {
           "f": "„",
@@ -649,9 +354,14 @@
           "p": "Z"
         },
         {
-          "f": "Veidi",
-          "l": "veidi",
-          "p": "D"
+          "f": "Päeval",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "soe",
@@ -659,14 +369,19 @@
           "p": "A"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": ",",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "veidi",
-          "l": "veidi",
-          "p": "D"
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "külm",
@@ -679,130 +394,23 @@
           "p": "Z"
         },
         {
-          "f": "Kaksteist",
-          "l": "kaksteist",
-          "p": "N",
-          "parts": [
-            "kaks",
-            "teist"
-          ]
-        },
-        {
-          "f": "kraadi",
-          "l": "kraad",
-          "p": "S"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "suvi",
-          "l": "suvi",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
           "f": "Võta",
           "l": "võtma",
           "p": "V"
         },
         {
-          "f": "kaasa",
-          "l": "kaasa",
+          "f": "ainult",
+          "l": "ainult",
           "p": "D"
         },
         {
-          "f": "üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "soe",
-          "l": "soe",
+          "f": "vajalikud",
+          "l": "vajalik",
           "p": "A"
         },
         {
-          "f": "asi",
+          "f": "asjad",
           "l": "asi",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "paar",
-          "l": "paar",
-          "p": "N"
-        },
-        {
-          "f": "kerget",
-          "l": "kerge",
-          "p": "A"
-        },
-        {
-          "f": "asja",
-          "l": "asi",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "vihmavari",
-          "l": "vihmavari",
-          "p": "S",
-          "parts": [
-            "vihm",
-            "vari"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Paksud",
-          "l": "paks",
-          "p": "A"
-        },
-        {
-          "f": "talveasjad",
-          "l": "talveasi",
-          "p": "S",
-          "parts": [
-            "talv",
-            "asi"
-          ]
-        },
-        {
-          "f": "jäta",
-          "l": "jätma",
-          "p": "V"
-        },
-        {
-          "f": "koju",
-          "l": "kodu",
           "p": "S"
         },
         {
@@ -819,8 +427,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Liis mõtleb natuke ja jätab paksud asjad koju.",
-      "para": 5,
+      "text": "Liis mõtleb natuke ja võtab pooled asjad välja.",
+      "para": 4,
       "tokens": [
         {
           "f": "Liis",
@@ -843,14 +451,14 @@
           "p": "J"
         },
         {
-          "f": "jätab",
-          "l": "jätma",
+          "f": "võtab",
+          "l": "võtma",
           "p": "V"
         },
         {
-          "f": "paksud",
-          "l": "paks",
-          "p": "A"
+          "f": "pooled",
+          "l": "pool",
+          "p": "N"
         },
         {
           "f": "asjad",
@@ -858,9 +466,9 @@
           "p": "S"
         },
         {
-          "f": "koju",
-          "l": "kodu",
-          "p": "S"
+          "f": "välja",
+          "l": "välja",
+          "p": "D"
         },
         {
           "f": ".",
@@ -871,8 +479,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nüüd ei ole kohver nii täis.",
-      "para": 5,
+      "text": "Nüüd on kott hea.",
+      "para": 4,
       "tokens": [
         {
           "f": "Nüüd",
@@ -880,28 +488,18 @@
           "p": "D"
         },
         {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
+          "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "kohver",
-          "l": "kohver",
+          "f": "kott",
+          "l": "kott",
           "p": "S"
         },
         {
-          "f": "nii",
-          "l": "nii",
-          "p": "D"
-        },
-        {
-          "f": "täis",
-          "l": "täis",
+          "f": "hea",
+          "l": "hea",
           "p": "A"
         },
         {
@@ -914,7 +512,7 @@
     {
       "speaker": "narrator",
       "text": "Siis helistab Vika.",
-      "para": 6,
+      "para": 5,
       "tokens": [
         {
           "f": "Siis",
@@ -940,8 +538,8 @@
     },
     {
       "speaker": "vika",
-      "text": "„Liis, appi! Minu kohver on täis. Seal on kaheksa paari kingi!“",
-      "para": 7,
+      "text": "„Liis, minu kott on nii raske! Seal on kaheksa raamatut.“",
+      "para": 6,
       "tokens": [
         {
           "f": "„",
@@ -959,23 +557,13 @@
           "p": "Z"
         },
         {
-          "f": "appi",
-          "l": "appi",
-          "p": "I"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Minu",
+          "f": "minu",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "kohver",
-          "l": "kohver",
+          "f": "kott",
+          "l": "kott",
           "p": "S"
         },
         {
@@ -984,12 +572,17 @@
           "p": "V"
         },
         {
-          "f": "täis",
-          "l": "täis",
+          "f": "nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "raske",
+          "l": "raske",
           "p": "A"
         },
         {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1009,17 +602,12 @@
           "p": "N"
         },
         {
-          "f": "paari",
-          "l": "paar",
-          "p": "N"
-        },
-        {
-          "f": "kingi",
-          "l": "king",
+          "f": "raamatut",
+          "l": "raamat",
           "p": "S"
         },
         {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -1032,8 +620,8 @@
     },
     {
       "speaker": "liis",
-      "text": "„Kaheksa? Vika, me oleme Roomas ainult viis päeva!“",
-      "para": 8,
+      "text": "„Kaheksa raamatut? Miks?“",
+      "para": 7,
       "tokens": [
         {
           "f": "„",
@@ -1046,52 +634,22 @@
           "p": "N"
         },
         {
+          "f": "raamatut",
+          "l": "raamat",
+          "p": "S"
+        },
+        {
           "f": "?",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Vika",
-          "l": "Vika",
-          "p": "H"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "me",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "oleme",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "Roomas",
-          "l": "Rooma",
-          "p": "H"
-        },
-        {
-          "f": "ainult",
-          "l": "ainult",
+          "f": "Miks",
+          "l": "miks",
           "p": "D"
         },
         {
-          "f": "viis",
-          "l": "viis",
-          "p": "N"
-        },
-        {
-          "f": "päeva",
-          "l": "päev",
-          "p": "S"
-        },
-        {
-          "f": "!",
+          "f": "?",
           "l": null,
           "p": "Z"
         },
@@ -1104,8 +662,8 @@
     },
     {
       "speaker": "vika",
-      "text": "„Jah, aga Rooma on ilus linn. Ma tahan ka ilus olla.“",
-      "para": 9,
+      "text": "„Need raamatud räägivad Roomast. Ma tahan õhtul hotellis lugeda.“",
+      "para": 8,
       "tokens": [
         {
           "f": "„",
@@ -1113,39 +671,24 @@
           "p": "Z"
         },
         {
-          "f": "Jah",
-          "l": "jah",
-          "p": "D"
+          "f": "Need",
+          "l": "see",
+          "p": "P"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
+          "f": "raamatud",
+          "l": "raamat",
+          "p": "S"
         },
         {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "Rooma",
-          "l": "Rooma",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
+          "f": "räägivad",
+          "l": "rääkima",
           "p": "V"
         },
         {
-          "f": "ilus",
-          "l": "ilus",
-          "p": "A"
-        },
-        {
-          "f": "linn",
-          "l": "linn",
-          "p": "S"
+          "f": "Roomast",
+          "l": "Rooma",
+          "p": "H"
         },
         {
           "f": ".",
@@ -1163,18 +706,18 @@
           "p": "V"
         },
         {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
         },
         {
-          "f": "ilus",
-          "l": "ilus",
-          "p": "A"
+          "f": "hotellis",
+          "l": "hotell",
+          "p": "S"
         },
         {
-          "f": "olla",
-          "l": "olema",
+          "f": "lugeda",
+          "l": "lugema",
           "p": "V"
         },
         {
@@ -1192,7 +735,7 @@
     {
       "speaker": "narrator",
       "text": "Liis naerab.",
-      "para": 10,
+      "para": 9,
       "tokens": [
         {
           "f": "Liis",
@@ -1213,7 +756,94 @@
     },
     {
       "speaker": "liis",
-      "text": "„Jäta osa kingi koju. Roomas on vaja palju käia ja kaks paari on küll.“",
+      "text": "„Vika, homme oled sa ju ise Roomas! Võta ainult üks raamat.“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vika",
+          "l": "Vika",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "homme",
+          "l": "homme",
+          "p": "D"
+        },
+        {
+          "f": "oled",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "ju",
+          "l": "ju",
+          "p": "D"
+        },
+        {
+          "f": "ise",
+          "l": "ise",
+          "p": "D"
+        },
+        {
+          "f": "Roomas",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Võta",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "raamat",
+          "l": "raamat",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Hea küll. Aga siis võtan ma kõige paksema!“",
       "para": 11,
       "tokens": [
         {
@@ -1222,74 +852,9 @@
           "p": "Z"
         },
         {
-          "f": "Jäta",
-          "l": "jätma",
-          "p": "V"
-        },
-        {
-          "f": "osa",
-          "l": "osa",
-          "p": "S"
-        },
-        {
-          "f": "kingi",
-          "l": "king",
-          "p": "S"
-        },
-        {
-          "f": "koju",
-          "l": "kodu",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Roomas",
-          "l": "Rooma",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "vaja",
-          "l": "vaja",
-          "p": "D"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": "käia",
-          "l": "käima",
-          "p": "V"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kaks",
-          "l": "kaks",
-          "p": "N"
-        },
-        {
-          "f": "paari",
-          "l": "paar",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
+          "f": "Hea",
+          "l": "hea",
+          "p": "A"
         },
         {
           "f": "küll",
@@ -1298,6 +863,44 @@
         },
         {
           "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "võtan",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kõige",
+          "l": "kõige",
+          "p": "D"
+        },
+        {
+          "f": "paksema",
+          "l": "paksem",
+          "p": "C",
+          "alt": [
+            "paks"
+          ]
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1311,89 +914,36 @@
   ],
   "newWords": [
     {
-      "form": "kraadi",
-      "lemma": "kraad",
-      "ru": "градус",
-      "en": "degree",
-      "kind": "borrowed"
-    },
-    {
-      "form": "kohvrisse",
-      "lemma": "kohver",
-      "ru": "чемодан",
-      "en": "suitcase",
-      "kind": "borrowed"
-    },
-    {
-      "form": "täis",
-      "lemma": "täis",
-      "ru": "полный",
-      "en": "full",
-      "kind": "new"
-    },
-    {
-      "form": "kanda",
+      "form": "kannab",
       "lemma": "kandma",
-      "ru": "носить (одежду); нести",
-      "en": "to wear; to carry",
-      "kind": "new"
-    },
-    {
-      "form": "Veidi",
-      "lemma": "veidi",
-      "ru": "немного, слегка",
-      "en": "a little, slightly",
-      "kind": "new"
-    },
-    {
-      "form": "vihmavari",
-      "lemma": "vihmavari",
-      "ru": "зонт",
-      "en": "umbrella",
-      "kind": "extra"
-    },
-    {
-      "form": "jäta",
-      "lemma": "jätma",
-      "ru": "оставлять",
-      "en": "to leave (behind)",
-      "kind": "new"
-    },
-    {
-      "form": "kingi",
-      "lemma": "king",
-      "ru": "туфли",
-      "en": "shoes",
+      "ru": "нести",
+      "en": "to carry",
       "kind": "extra"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Mida ütleb Tanel Liisile?",
+      "text": "Miks on Vika kott raske?",
       "options": [
-        "„Võta vähem asju kaasa.“",
-        "„Võta kaasa ka talveasjad.“",
-        "„Osta uus kohver.“"
+        "Seal on palju raamatuid.",
+        "Seal on Liisi asjad.",
+        "Seal on paksud talveasjad."
       ],
       "answer": 0,
-      "explanation": "Nad on Roomas ainult viis päeva ja hotelli tuba on väike, nii et Tanel ütleb: paksud talveasjad jäta koju."
+      "explanation": "Vika tahab õhtul lugeda ja paneb kotti kaheksa raamatut."
     },
     {
-      "type": "truefalse",
-      "text": "Jaanuaris on Roomas sama külm kui Tallinnas.",
+      "type": "choice",
+      "text": "Mida teeb Liis oma kotiga?",
       "options": [
-        "õige",
-        "vale"
+        "Ta ostab uue koti.",
+        "Ta annab koti Vikale.",
+        "Ta võtab osa asju välja."
       ],
-      "answer": 1,
-      "explanation": "Tallinnas on miinus viis kraadi, aga Roomas on päeval umbes kaksteist kraadi sooja."
+      "answer": 2,
+      "explanation": "Kott oli liiga raske. Nüüd on seal ainult pooled asjad."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0003/story.mp3",
-    "timings": "audio/0003/timings.json",
-    "version": "52953e080c"
-  }
+  "sources": []
 }

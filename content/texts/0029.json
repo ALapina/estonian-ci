@@ -15,11 +15,16 @@
   "segments": [
     {
       "speaker": "narrator",
-      "text": "Pühapäeval helistas Kadri oma vennale.",
+      "text": "On pühapäev.",
       "para": 0,
       "tokens": [
         {
-          "f": "Pühapäeval",
+          "f": "On",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "pühapäev",
           "l": "pühapäev",
           "p": "S",
           "parts": [
@@ -28,24 +33,31 @@
           ]
         },
         {
-          "f": "helistas",
-          "l": "helistama",
-          "p": "V"
-        },
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kadri helistab Martinile.",
+      "para": 0,
+      "tokens": [
         {
           "f": "Kadri",
           "l": "Kadri",
           "p": "H"
         },
         {
-          "f": "oma",
-          "l": "oma",
-          "p": "P"
+          "f": "helistab",
+          "l": "helistama",
+          "p": "V"
         },
         {
-          "f": "vennale",
-          "l": "vend",
-          "p": "S"
+          "f": "Martinile",
+          "l": "Martin",
+          "p": "H"
         },
         {
           "f": ".",
@@ -56,7 +68,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Martin, meil on siin üks vana kiri ja me otsime selle omanikku. Tule meile appi!“",
+      "text": "„Martin, meil on siin üks vana kiri. Me otsime selle omanikku. Tule ja aita meid!“",
       "para": 1,
       "tokens": [
         {
@@ -105,12 +117,12 @@
           "p": "S"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": ".",
+          "l": null,
+          "p": "Z"
         },
         {
-          "f": "me",
+          "f": "Me",
           "l": "mina",
           "p": "P"
         },
@@ -140,14 +152,19 @@
           "p": "V"
         },
         {
-          "f": "meile",
-          "l": "mina",
-          "p": "P"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": "appi",
-          "l": "appi",
-          "p": "I"
+          "f": "aita",
+          "l": "aitama",
+          "p": "V"
+        },
+        {
+          "f": "meid",
+          "l": "mina",
+          "p": "P"
         },
         {
           "f": "!",
@@ -163,46 +180,16 @@
     },
     {
       "speaker": "narrator",
-      "text": "Põnevad asjad huvitasid Martinit alati ja ta tuli kohe.",
+      "text": "Martin tuleb kohe.",
       "para": 2,
       "tokens": [
         {
-          "f": "Põnevad",
-          "l": "põnev",
-          "p": "A"
-        },
-        {
-          "f": "asjad",
-          "l": "asi",
-          "p": "S"
-        },
-        {
-          "f": "huvitasid",
-          "l": "huvitama",
-          "p": "V"
-        },
-        {
-          "f": "Martinit",
+          "f": "Martin",
           "l": "Martin",
           "p": "H"
         },
         {
-          "f": "alati",
-          "l": "alati",
-          "p": "D"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "tuli",
+          "f": "tuleb",
           "l": "tulema",
           "p": "V"
         },
@@ -220,7 +207,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Helgi köögis vaatas ta kaua vana ümbrikut.",
+      "text": "Helgi köögis vaatab ta vana kirja.",
       "para": 2,
       "tokens": [
         {
@@ -234,7 +221,7 @@
           "p": "S"
         },
         {
-          "f": "vaatas",
+          "f": "vaatab",
           "l": "vaatama",
           "p": "V"
         },
@@ -244,18 +231,13 @@
           "p": "P"
         },
         {
-          "f": "kaua",
-          "l": "kaua",
-          "p": "D"
-        },
-        {
           "f": "vana",
           "l": "vana",
           "p": "A"
         },
         {
-          "f": "ümbrikut",
-          "l": "ümbrik",
+          "f": "kirja",
+          "l": "kiri",
           "p": "S"
         },
         {
@@ -267,7 +249,7 @@
     },
     {
       "speaker": "martin",
-      "text": "„Siin ei ole nime ega aadressi. Kelle poole me nüüd pöördume?“",
+      "text": "„Siin on ainult üks täht. Kes on L.?“",
       "para": 3,
       "tokens": [
         {
@@ -281,28 +263,23 @@
           "p": "D"
         },
         {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
+          "f": "on",
           "l": "olema",
           "p": "V"
         },
         {
-          "f": "nime",
-          "l": "nimi",
-          "p": "S"
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
         },
         {
-          "f": "ega",
-          "l": "ega",
-          "p": "J"
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
         },
         {
-          "f": "aadressi",
-          "l": "aadress",
+          "f": "täht",
+          "l": "täht",
           "p": "S"
         },
         {
@@ -311,29 +288,24 @@
           "p": "Z"
         },
         {
-          "f": "Kelle",
+          "f": "Kes",
           "l": "kes",
           "p": "P"
         },
         {
-          "f": "poole",
-          "l": "poole",
-          "p": "K"
-        },
-        {
-          "f": "me",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "nüüd",
-          "l": "nüüd",
-          "p": "D"
-        },
-        {
-          "f": "pöördume",
-          "l": "pöörduma",
+          "f": "on",
+          "l": "olema",
           "p": "V"
+        },
+        {
+          "f": "L",
+          "l": "l",
+          "p": "Y"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
         },
         {
           "f": "?",
@@ -349,7 +321,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Kogu maja poole! Kirjutame teate ja paneme selle trepi kõrvale seinale.“",
+      "text": "„Seda me ei tea. Kiri oli keldris, vana kapi taga. Võib-olla elas L. siin majas.“",
       "para": 4,
       "tokens": [
         {
@@ -358,27 +330,133 @@
           "p": "Z"
         },
         {
-          "f": "Kogu",
-          "l": "kogu",
-          "p": "A"
+          "f": "Seda",
+          "l": "see",
+          "p": "P"
         },
         {
-          "f": "maja",
-          "l": "maja",
-          "p": "S"
+          "f": "me",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": "poole",
-          "l": "poole",
-          "p": "K"
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
         },
         {
-          "f": "!",
+          "f": "tea",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Kirjutame",
+          "f": "Kiri",
+          "l": "Kiri",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "keldris",
+          "l": "kelder",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "kapi",
+          "l": "kapp",
+          "p": "S"
+        },
+        {
+          "f": "taga",
+          "l": "taga",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Võib-olla",
+          "l": "võib-olla",
+          "p": "D",
+          "parts": [
+            "võima",
+            "-olla"
+          ]
+        },
+        {
+          "f": "elas",
+          "l": "elama",
+          "p": "V"
+        },
+        {
+          "f": "L",
+          "l": "l",
+          "p": "Y"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "majas",
+          "l": "maja",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "martin",
+      "text": "„Siis kirjutame teate ja paneme selle trepi kõrvale.“",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "kirjutame",
           "l": "kirjutama",
           "p": "V"
         },
@@ -413,11 +491,6 @@
           "p": "K"
         },
         {
-          "f": "seinale",
-          "l": "sein",
-          "p": "S"
-        },
-        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -431,8 +504,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nad otsustasid kirjutada lühikese teate:",
-      "para": 5,
+      "text": "Nad kirjutavad teate: „Meil on üks vana kiri aastast 1978.",
+      "para": 6,
       "tokens": [
         {
           "f": "Nad",
@@ -440,19 +513,9 @@
           "p": "P"
         },
         {
-          "f": "otsustasid",
-          "l": "otsustama",
-          "p": "V"
-        },
-        {
-          "f": "kirjutada",
+          "f": "kirjutavad",
           "l": "kirjutama",
           "p": "V"
-        },
-        {
-          "f": "lühikese",
-          "l": "lühike",
-          "p": "A"
         },
         {
           "f": "teate",
@@ -463,21 +526,29 @@
           "f": ":",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "martin",
-      "text": "„Vana kiri otsib oma omanikku! See on aastast 1978 ja algab nii: Kallis L.! Palun pöörduge Helgi või Kadri poole.“",
-      "para": 6,
-      "tokens": [
+        },
         {
           "f": "„",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Vana",
+          "f": "Meil",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "vana",
           "l": "vana",
           "p": "A"
         },
@@ -487,49 +558,26 @@
           "p": "S"
         },
         {
-          "f": "otsib",
-          "l": "otsima",
-          "p": "V"
-        },
-        {
-          "f": "oma",
-          "l": "oma",
-          "p": "P"
-        },
-        {
-          "f": "omanikku",
-          "l": "omanik",
-          "p": "S"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
           "f": "aastast",
           "l": "aasta",
           "p": "S"
         },
         {
-          "f": "1978",
-          "l": "1978",
-          "p": "N"
-        },
+          "f": "1978.",
+          "l": "1978.",
+          "p": "O"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "See algab nii: Kallis L.!",
+      "para": 6,
+      "tokens": [
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": "See",
+          "l": "see",
+          "p": "P"
         },
         {
           "f": "algab",
@@ -565,25 +613,59 @@
           "f": "!",
           "l": null,
           "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kas see on teie kiri?",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
         },
         {
-          "f": "Palun",
-          "l": "paluma",
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "pöörduge",
-          "l": "pöörduma",
-          "p": "V"
+          "f": "teie",
+          "l": "sina",
+          "p": "P"
         },
+        {
+          "f": "kiri",
+          "l": "kiri",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Helgi ja Kadri“.",
+      "para": 6,
+      "tokens": [
         {
           "f": "Helgi",
           "l": "Helgi",
           "p": "H"
         },
         {
-          "f": "või",
-          "l": "või",
+          "f": "ja",
+          "l": "ja",
           "p": "J"
         },
         {
@@ -592,17 +674,12 @@
           "p": "H"
         },
         {
-          "f": "poole",
-          "l": "poole",
-          "p": "K"
-        },
-        {
-          "f": ".",
+          "f": "“",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "“",
+          "f": ".",
           "l": null,
           "p": "Z"
         }
@@ -610,21 +687,30 @@
     },
     {
       "speaker": "narrator",
-      "text": "Teade huvitas tervet maja.",
+      "text": "Esmaspäeval räägib teatest terve maja.",
       "para": 7,
       "tokens": [
         {
-          "f": "Teade",
+          "f": "Esmaspäeval",
+          "l": "esmaspäev",
+          "p": "S",
+          "parts": [
+            "esmas",
+            "päev"
+          ]
+        },
+        {
+          "f": "räägib",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "teatest",
           "l": "teade",
           "p": "S"
         },
         {
-          "f": "huvitas",
-          "l": "huvitama",
-          "p": "V"
-        },
-        {
-          "f": "tervet",
+          "f": "terve",
           "l": "terve",
           "p": "A"
         },
@@ -642,132 +728,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Esmaspäeval rääkis vanast kirjast juba igaüks.",
-      "para": 7,
-      "tokens": [
-        {
-          "f": "Esmaspäeval",
-          "l": "esmaspäev",
-          "p": "S",
-          "parts": [
-            "esmas",
-            "päev"
-          ]
-        },
-        {
-          "f": "rääkis",
-          "l": "rääkima",
-          "p": "V"
-        },
-        {
-          "f": "vanast",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "kirjast",
-          "l": "kiri",
-          "p": "S"
-        },
-        {
-          "f": "juba",
-          "l": "juba",
-          "p": "D"
-        },
-        {
-          "f": "igaüks",
-          "l": "igaüks",
-          "p": "P",
-          "parts": [
-            "iga",
-            "üks"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Igaüks tahtis ümbrikut näha, aga Helgi ei näidanud seda kõigile.",
-      "para": 7,
-      "tokens": [
-        {
-          "f": "Igaüks",
-          "l": "igaüks",
-          "p": "P",
-          "parts": [
-            "iga",
-            "üks"
-          ]
-        },
-        {
-          "f": "tahtis",
-          "l": "tahtma",
-          "p": "V"
-        },
-        {
-          "f": "ümbrikut",
-          "l": "ümbrik",
-          "p": "S"
-        },
-        {
-          "f": "näha",
-          "l": "nägema",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "Helgi",
-          "l": "Helgi",
-          "p": "H"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "näidanud",
-          "l": "näitama",
-          "p": "V",
-          "alt": [
-            "näidanud"
-          ]
-        },
-        {
-          "f": "seda",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "kõigile",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Esimesena tuli Liina.",
-      "para": 7,
+      "text": "Esimesena tuleb Liina.",
+      "para": 8,
       "tokens": [
         {
           "f": "Esimesena",
@@ -775,7 +737,7 @@
           "p": "O"
         },
         {
-          "f": "tuli",
+          "f": "tuleb",
           "l": "tulema",
           "p": "V"
         },
@@ -793,8 +755,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Aga Liina oli noor ja 1978. aastal teda veel ei olnud.",
-      "para": 7,
+      "text": "Aga Liina on noor. 1978. aastal teda veel ei olnud.",
+      "para": 8,
       "tokens": [
         {
           "f": "Aga",
@@ -807,7 +769,7 @@
           "p": "H"
         },
         {
-          "f": "oli",
+          "f": "on",
           "l": "olema",
           "p": "V"
         },
@@ -817,9 +779,9 @@
           "p": "A"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
+          "f": ".",
+          "l": null,
+          "p": "Z"
         },
         {
           "f": "1978.",
@@ -863,8 +825,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Siis tuli Lauri.",
-      "para": 7,
+      "text": "Siis tuleb Lauri.",
+      "para": 8,
       "tokens": [
         {
           "f": "Siis",
@@ -872,7 +834,7 @@
           "p": "D"
         },
         {
-          "f": "tuli",
+          "f": "tuleb",
           "l": "tulema",
           "p": "V"
         },
@@ -890,17 +852,17 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tema lootis, et ümbriku sees on raha.",
-      "para": 7,
+      "text": "Ta küsib, kas kirjas on raha.",
+      "para": 8,
       "tokens": [
         {
-          "f": "Tema",
+          "f": "Ta",
           "l": "tema",
           "p": "P"
         },
         {
-          "f": "lootis",
-          "l": "lootma",
+          "f": "küsib",
+          "l": "küsima",
           "p": "V"
         },
         {
@@ -909,19 +871,14 @@
           "p": "Z"
         },
         {
-          "f": "et",
-          "l": "et",
-          "p": "J"
+          "f": "kas",
+          "l": "kas",
+          "p": "D"
         },
         {
-          "f": "ümbriku",
-          "l": "ümbrik",
+          "f": "kirjas",
+          "l": "kiri",
           "p": "S"
-        },
-        {
-          "f": "sees",
-          "l": "sees",
-          "p": "K"
         },
         {
           "f": "on",
@@ -942,16 +899,16 @@
     },
     {
       "speaker": "narrator",
-      "text": "Viimasena tuli Linda.",
-      "para": 7,
+      "text": "Kolmandana tuleb Linda.",
+      "para": 8,
       "tokens": [
         {
-          "f": "Viimasena",
-          "l": "viimane",
-          "p": "A"
+          "f": "Kolmandana",
+          "l": "Kolmandana",
+          "p": "H"
         },
         {
-          "f": "tuli",
+          "f": "tuleb",
           "l": "tulema",
           "p": "V"
         },
@@ -969,8 +926,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta vaatas käekirja kaua, aga see ei olnud talle tuttav.",
-      "para": 7,
+      "text": "Ta vaatab kirja kaua, aga see ei ole tema kiri.",
+      "para": 8,
       "tokens": [
         {
           "f": "Ta",
@@ -978,18 +935,14 @@
           "p": "P"
         },
         {
-          "f": "vaatas",
+          "f": "vaatab",
           "l": "vaatama",
           "p": "V"
         },
         {
-          "f": "käekirja",
-          "l": "käekiri",
-          "p": "S",
-          "parts": [
-            "käsi",
-            "kiri"
-          ]
+          "f": "kirja",
+          "l": "kiri",
+          "p": "S"
         },
         {
           "f": "kaua",
@@ -1017,22 +970,19 @@
           "p": "V"
         },
         {
-          "f": "olnud",
+          "f": "ole",
           "l": "olema",
-          "p": "V",
-          "alt": [
-            "olnud"
-          ]
+          "p": "V"
         },
         {
-          "f": "talle",
+          "f": "tema",
           "l": "tema",
           "p": "P"
         },
         {
-          "f": "tuttav",
-          "l": "tuttav",
-          "p": "A"
+          "f": "kiri",
+          "l": "kiri",
+          "p": "S"
         },
         {
           "f": ".",
@@ -1044,7 +994,7 @@
     {
       "speaker": "helgi",
       "text": "„Kolm inimest, aga õiget omanikku ei ole!“",
-      "para": 8,
+      "para": 9,
       "tokens": [
         {
           "f": "„",
@@ -1105,417 +1055,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Siis märkas Helgi köögi sahtlis üht vana paberit.",
-      "para": 9,
-      "tokens": [
-        {
-          "f": "Siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "märkas",
-          "l": "märkama",
-          "p": "V"
-        },
-        {
-          "f": "Helgi",
-          "l": "Helgi",
-          "p": "H"
-        },
-        {
-          "f": "köögi",
-          "l": "köök",
-          "p": "S"
-        },
-        {
-          "f": "sahtlis",
-          "l": "sahtel",
-          "p": "S"
-        },
-        {
-          "f": "üht",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "vana",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": "paberit",
-          "l": "paber",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "helgi",
-      "text": "„Kadri, vaata! See on meie maja elanike nimekiri. See on väga vana.“",
+      "text": "Õhtul tuleb Toomas kolmandalt korruselt.",
       "para": 10,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Kadri",
-          "l": "Kadri",
-          "p": "H"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "vaata",
-          "l": "vaatama",
-          "p": "V"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "meie",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "maja",
-          "l": "maja",
-          "p": "S"
-        },
-        {
-          "f": "elanike",
-          "l": "elanik",
-          "p": "S"
-        },
-        {
-          "f": "nimekiri",
-          "l": "nimekiri",
-          "p": "S",
-          "parts": [
-            "nimi",
-            "kiri"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "vana",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Kadri võttis nimekirja ja luges.",
-      "para": 11,
-      "tokens": [
-        {
-          "f": "Kadri",
-          "l": "Kadri",
-          "p": "H"
-        },
-        {
-          "f": "võttis",
-          "l": "võtma",
-          "p": "V"
-        },
-        {
-          "f": "nimekirja",
-          "l": "nimekiri",
-          "p": "S",
-          "parts": [
-            "nimi",
-            "kiri"
-          ]
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "luges",
-          "l": "lugema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Aga poolt nimekirja ei saanud enam lugeda, sest paber oli liiga vana.",
-      "para": 11,
-      "tokens": [
-        {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "poolt",
-          "l": "poolt",
-          "p": "K"
-        },
-        {
-          "f": "nimekirja",
-          "l": "nimekiri",
-          "p": "S",
-          "parts": [
-            "nimi",
-            "kiri"
-          ]
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "saanud",
-          "l": "saama",
-          "p": "V",
-          "alt": [
-            "saanud"
-          ]
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
-          "f": "lugeda",
-          "l": "lugema",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "sest",
-          "l": "sest",
-          "p": "J"
-        },
-        {
-          "f": "paber",
-          "l": "paber",
-          "p": "S"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "liiga",
-          "l": "liiga",
-          "p": "D"
-        },
-        {
-          "f": "vana",
-          "l": "vana",
-          "p": "A"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Nime, mis algab L-iga, siin ei ole. Võib-olla oli see seal, kus ma enam midagi ei näe.“",
-      "para": 12,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Nime",
-          "l": "nimi",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "algab",
-          "l": "algama",
-          "p": "V"
-        },
-        {
-          "f": "L-iga",
-          "l": "l",
-          "p": "Y"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "ole",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Võib-olla",
-          "l": "võib-olla",
-          "p": "D",
-          "parts": [
-            "võima",
-            "-olla"
-          ]
-        },
-        {
-          "f": "oli",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "kus",
-          "l": "kus",
-          "p": "D"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
-          "f": "midagi",
-          "l": "miski",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "näe",
-          "l": "nägema",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Õhtul jõid nad teed ja rääkisid jälle kirjast.",
-      "para": 13,
       "tokens": [
         {
           "f": "Õhtul",
@@ -1523,101 +1064,8 @@
           "p": "S"
         },
         {
-          "f": "jõid",
-          "l": "jooma",
-          "p": "V"
-        },
-        {
-          "f": "nad",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "teed",
-          "l": "tee",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "rääkisid",
-          "l": "rääkima",
-          "p": "V"
-        },
-        {
-          "f": "jälle",
-          "l": "jälle",
-          "p": "D"
-        },
-        {
-          "f": "kirjast",
-          "l": "kiri",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Siis andis keegi uksekella.",
-      "para": 13,
-      "tokens": [
-        {
-          "f": "Siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "andis",
-          "l": "andma",
-          "p": "V"
-        },
-        {
-          "f": "keegi",
-          "l": "keegi",
-          "p": "P"
-        },
-        {
-          "f": "uksekella",
-          "l": "uksekell",
-          "p": "S",
-          "parts": [
-            "uks",
-            "kell"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ukse taga oli Toomas kolmandalt korruselt.",
-      "para": 13,
-      "tokens": [
-        {
-          "f": "Ukse",
-          "l": "uks",
-          "p": "S"
-        },
-        {
-          "f": "taga",
-          "l": "taga",
-          "p": "K"
-        },
-        {
-          "f": "oli",
-          "l": "olema",
+          "f": "tuleb",
+          "l": "tulema",
           "p": "V"
         },
         {
@@ -1645,7 +1093,7 @@
     {
       "speaker": "kadri",
       "text": "„Tere, Toomas! Aga teie nimi algab ju T-ga!“",
-      "para": 14,
+      "para": 11,
       "tokens": [
         {
           "f": "„",
@@ -1716,8 +1164,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Toomas naeris.",
-      "para": 15,
+      "text": "Toomas naerab.",
+      "para": 12,
       "tokens": [
         {
           "f": "Toomas",
@@ -1725,7 +1173,7 @@
           "p": "H"
         },
         {
-          "f": "naeris",
+          "f": "naerab",
           "l": "naerma",
           "p": "V"
         },
@@ -1737,75 +1185,68 @@
       ]
     },
     {
-      "speaker": "narrator",
-      "text": "Jah, tema nimi algas tõesti T-ga.",
-      "para": 15,
+      "speaker": "toomas",
+      "text": "„Jah. Aga ma lugesin teie teadet. Kunagi tundsin ma siin majas üht inimest. Tema nimi algas L-iga.“",
+      "para": 13,
       "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
         {
           "f": "Jah",
           "l": "jah",
           "p": "D"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "tema",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "nimi",
-          "l": "nimi",
-          "p": "S"
-        },
-        {
-          "f": "algas",
-          "l": "algama",
-          "p": "V"
-        },
-        {
-          "f": "tõesti",
-          "l": "tõesti",
-          "p": "D"
-        },
-        {
-          "f": "T-ga",
-          "l": "t",
-          "p": "Y"
-        },
-        {
           "f": ".",
           "l": null,
           "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Aga kunagi tundis ta siin majas üht inimest, kelle nimi algas L-iga.",
-      "para": 15,
-      "tokens": [
+        },
         {
           "f": "Aga",
           "l": "aga",
           "p": "J"
         },
         {
-          "f": "kunagi",
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "lugesin",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "teie",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "teadet",
+          "l": "teade",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kunagi",
           "l": "kunagi",
           "p": "D"
         },
         {
-          "f": "tundis",
+          "f": "tundsin",
           "l": "tundma",
           "p": "V"
         },
         {
-          "f": "ta",
-          "l": "tema",
+          "f": "ma",
+          "l": "mina",
           "p": "P"
         },
         {
@@ -1829,13 +1270,13 @@
           "p": "S"
         },
         {
-          "f": ",",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "kelle",
-          "l": "kes",
+          "f": "Tema",
+          "l": "tema",
           "p": "P"
         },
         {
@@ -1857,32 +1298,16 @@
           "f": ".",
           "l": null,
           "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
         }
       ]
     }
   ],
   "newWords": [
-    {
-      "form": "omanikku",
-      "lemma": "omanik",
-      "ru": "владелец",
-      "en": "owner",
-      "kind": "new"
-    },
-    {
-      "form": "huvitasid",
-      "lemma": "huvitama",
-      "ru": "интересовать",
-      "en": "to interest",
-      "kind": "new"
-    },
-    {
-      "form": "pöördume",
-      "lemma": "pöörduma",
-      "ru": "обращаться",
-      "en": "to turn to, to contact",
-      "kind": "new"
-    },
     {
       "form": "teate",
       "lemma": "teade",
@@ -1891,72 +1316,47 @@
       "kind": "new"
     },
     {
-      "form": "trepi",
-      "lemma": "trepp",
-      "ru": "лестница",
-      "en": "stairs",
+      "form": "omanikku",
+      "lemma": "omanik",
+      "ru": "владелец",
+      "en": "owner",
       "kind": "extra"
-    },
-    {
-      "form": "igaüks",
-      "lemma": "igaüks",
-      "ru": "каждый",
-      "en": "everyone",
-      "kind": "new"
-    },
-    {
-      "form": "sahtlis",
-      "lemma": "sahtel",
-      "ru": "ящик (стола)",
-      "en": "drawer",
-      "kind": "extra"
-    },
-    {
-      "form": "nimekiri",
-      "lemma": "nimekiri",
-      "ru": "список",
-      "en": "list",
-      "kind": "new"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks kirjutasid Kadri ja Martin teate?",
+      "text": "Miks Liina ei ole kirja omanik?",
       "options": [
-        "Nad tahtsid vana kappi müüa.",
-        "Nad tahtsid leida inimest, kellele kiri on.",
-        "Nad tahtsid naabritega teed juua."
+        "Ta on liiga noor.",
+        "Tema nimi algab T-ga.",
+        "Ta küsib raha."
       ],
-      "answer": 1,
-      "explanation": "Ümbriku peal ei olnud nime. Teadet nägi kogu maja ja võib-olla ka õige inimene."
+      "answer": 0,
+      "explanation": "Kiri on aastast 1978. Siis Liinat veel ei olnud."
     },
     {
       "type": "choice",
-      "text": "Miks ei olnud see kiri Liinale?",
+      "text": "Kes tundis inimest, kelle nimi algas L-iga?",
       "options": [
-        "Tema nimi algab teise tähega.",
-        "Käekiri oli talle võõras.",
-        "Kiri on temast vanem."
+        "Martin",
+        "Lauri",
+        "Toomas"
       ],
       "answer": 2,
-      "explanation": "Kiri on 1978. aastast, aga Liina on noor inimene."
+      "explanation": "Toomas elab kolmandal korrusel. Ta luges teadet ja tuli õhtul Helgi juurde."
     },
     {
-      "type": "truefalse",
-      "text": "Kadri leidis vanast nimekirjast õige nime.",
+      "type": "choice",
+      "text": "Kus on teade?",
       "options": [
-        "õige",
-        "vale"
+        "Helgi köögis.",
+        "Trepi kõrval.",
+        "Martini kodus."
       ],
       "answer": 1,
-      "explanation": "Poolt nimekirja ei saanud lugeda. Nime, mis algab L-iga, Kadri ei näinud."
+      "explanation": "Seal näeb teadet terve maja."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0029/story.mp3",
-    "timings": "audio/0029/timings.json",
-    "version": "f2cf91e7f3"
-  }
+  "sources": []
 }

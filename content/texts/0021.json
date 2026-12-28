@@ -17,7 +17,7 @@
   "segments": [
     {
       "speaker": "treener",
-      "text": "„Hei! Kas ma saan aidata?“",
+      "text": "„Tere! Kas ma saan aidata?“",
       "para": 0,
       "tokens": [
         {
@@ -26,8 +26,8 @@
           "p": "Z"
         },
         {
-          "f": "Hei",
-          "l": "hei",
+          "f": "Tere",
+          "l": "tere",
           "p": "I"
         },
         {
@@ -69,7 +69,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Hei! Ma tahan rohkem liikuda. Üks sõber soovitas mulle teie klubi.“",
+      "text": "„Tere! Ma tahan rohkem liikuda. Ma istun terve päeva arvuti taga.“",
       "para": 1,
       "tokens": [
         {
@@ -78,8 +78,8 @@
           "p": "Z"
         },
         {
-          "f": "Hei",
-          "l": "hei",
+          "f": "Tere",
+          "l": "tere",
           "p": "I"
         },
         {
@@ -105,165 +105,6 @@
         {
           "f": "liikuda",
           "l": "liikuma",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "sõber",
-          "l": "sõber",
-          "p": "S"
-        },
-        {
-          "f": "soovitas",
-          "l": "soovitama",
-          "p": "V"
-        },
-        {
-          "f": "mulle",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "teie",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "klubi",
-          "l": "klubi",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "treener",
-      "text": "„Väga tore! Meie klubis on kolm taset. Mis on sinu tase?“",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Väga",
-          "l": "väga",
-          "p": "D"
-        },
-        {
-          "f": "tore",
-          "l": "tore",
-          "p": "A"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Meie",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "klubis",
-          "l": "klubi",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kolm",
-          "l": "kolm",
-          "p": "N"
-        },
-        {
-          "f": "taset",
-          "l": "tase",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Mis",
-          "l": "mis",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "sinu",
-          "l": "sina",
-          "p": "P"
-        },
-        {
-          "f": "tase",
-          "l": "tase",
-          "p": "S"
-        },
-        {
-          "f": "?",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Ma ei tea. Ma istun terve päeva arvuti taga. Vahel jooksen bussile.“",
-      "para": 3,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "tea",
-          "l": "teadma",
           "p": "V"
         },
         {
@@ -307,22 +148,129 @@
           "p": "Z"
         },
         {
-          "f": "Vahel",
-          "l": "vahel",
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "treener",
+      "text": "„Siis oled sa õiges kohas! Kas sa jooksed ka?“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siis",
+          "l": "siis",
           "p": "D"
         },
         {
-          "f": "jooksen",
+          "f": "oled",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "õiges",
+          "l": "õige",
+          "p": "A"
+        },
+        {
+          "f": "kohas",
+          "l": "koht",
+          "p": "S",
+          "alt": [
+            "koha"
+          ]
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "jooksed",
           "l": "jooksma",
           "p": "V"
         },
         {
-          "f": "bussile",
-          "l": "buss",
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "kadri",
+      "text": "„Jah, igal hommikul. Bussile!“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "igal",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "hommikul",
+          "l": "hommik",
           "p": "S"
         },
         {
           "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Bussile",
+          "l": "Bussile",
+          "p": "H"
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -335,7 +283,7 @@
     },
     {
       "speaker": "treener",
-      "text": "„Ahaa! Siis on see esimene tase. Vaata, siin on programm.“",
+      "text": "„Hea algus! Meie jookseme teisipäeval ja neljapäeval pargis.“",
       "para": 4,
       "tokens": [
         {
@@ -344,9 +292,14 @@
           "p": "Z"
         },
         {
-          "f": "Ahaa",
-          "l": "ahaa",
-          "p": "I"
+          "f": "Hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "algus",
+          "l": "algus",
+          "p": "S"
         },
         {
           "f": "!",
@@ -354,58 +307,41 @@
           "p": "Z"
         },
         {
-          "f": "Siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "see",
-          "l": "see",
+          "f": "Meie",
+          "l": "mina",
           "p": "P"
         },
         {
-          "f": "esimene",
-          "l": "esimene",
-          "p": "O"
-        },
-        {
-          "f": "tase",
-          "l": "tase",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Vaata",
-          "l": "vaatama",
+          "f": "jookseme",
+          "l": "jooksma",
           "p": "V"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
+          "f": "teisipäeval",
+          "l": "teisipäev",
+          "p": "S",
+          "parts": [
+            "teine",
+            "päev"
+          ]
         },
         {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
+          "f": "neljapäeval",
+          "l": "neljapäev",
+          "p": "S",
+          "parts": [
+            "neli",
+            "päev"
+          ]
         },
         {
-          "f": "programm",
-          "l": "programm",
+          "f": "pargis",
+          "l": "park",
           "p": "S"
         },
         {
@@ -422,7 +358,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Ja mida te teete?“",
+      "text": "„Kui kaua te jooksete?“",
       "para": 5,
       "tokens": [
         {
@@ -431,14 +367,14 @@
           "p": "Z"
         },
         {
-          "f": "Ja",
-          "l": "ja",
+          "f": "Kui",
+          "l": "kui",
           "p": "J"
         },
         {
-          "f": "mida",
-          "l": "mis",
-          "p": "P"
+          "f": "kaua",
+          "l": "kaua",
+          "p": "D"
         },
         {
           "f": "te",
@@ -446,8 +382,8 @@
           "p": "P"
         },
         {
-          "f": "teete",
-          "l": "tegema",
+          "f": "jooksete",
+          "l": "jooksma",
           "p": "V"
         },
         {
@@ -464,7 +400,7 @@
     },
     {
       "speaker": "treener",
-      "text": "„Esimese kuu programm on kerge: me käime palju ja jookseme vähe.“",
+      "text": "„Esimesel nädalal ainult kümme minutit.“",
       "para": 6,
       "tokens": [
         {
@@ -473,64 +409,29 @@
           "p": "Z"
         },
         {
-          "f": "Esimese",
+          "f": "Esimesel",
           "l": "esimene",
           "p": "O"
         },
         {
-          "f": "kuu",
-          "l": "kuu",
+          "f": "nädalal",
+          "l": "nädal",
           "p": "S"
         },
         {
-          "f": "programm",
-          "l": "programm",
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "kümme",
+          "l": "kümme",
+          "p": "N"
+        },
+        {
+          "f": "minutit",
+          "l": "minut",
           "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kerge",
-          "l": "kerge",
-          "p": "A"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "me",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "käime",
-          "l": "käima",
-          "p": "V"
-        },
-        {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "jookseme",
-          "l": "jooksma",
-          "p": "V"
-        },
-        {
-          "f": "vähe",
-          "l": "vähe",
-          "p": "D"
         },
         {
           "f": ".",
@@ -546,7 +447,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Ahaa, see on hea! Kui palju inimesi osaleb?“",
+      "text": "„Kümme minutit? Seda ma oskan! Kui palju inimesi seal on?“",
       "para": 7,
       "tokens": [
         {
@@ -555,29 +456,34 @@
           "p": "Z"
         },
         {
-          "f": "Ahaa",
-          "l": "ahaa",
-          "p": "I"
+          "f": "Kümme",
+          "l": "kümme",
+          "p": "N"
         },
         {
-          "f": ",",
+          "f": "minutit",
+          "l": "minut",
+          "p": "S"
+        },
+        {
+          "f": "?",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "see",
+          "f": "Seda",
           "l": "see",
           "p": "P"
         },
         {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
         },
         {
-          "f": "hea",
-          "l": "hea",
-          "p": "A"
+          "f": "oskan",
+          "l": "oskama",
+          "p": "V"
         },
         {
           "f": "!",
@@ -600,8 +506,13 @@
           "p": "S"
         },
         {
-          "f": "osaleb",
-          "l": "osalema",
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
@@ -618,7 +529,7 @@
     },
     {
       "speaker": "treener",
-      "text": "„Praegu osaleb kümme inimest. Kõik on väga toredad.“",
+      "text": "„Praegu on meid kümme. Kõik istuvad terve päeva arvuti taga, nagu sina.“",
       "para": 8,
       "tokens": [
         {
@@ -632,19 +543,19 @@
           "p": "D"
         },
         {
-          "f": "osaleb",
-          "l": "osalema",
+          "f": "on",
+          "l": "olema",
           "p": "V"
+        },
+        {
+          "f": "meid",
+          "l": "mina",
+          "p": "P"
         },
         {
           "f": "kümme",
           "l": "kümme",
           "p": "N"
-        },
-        {
-          "f": "inimest",
-          "l": "inimene",
-          "p": "S"
         },
         {
           "f": ".",
@@ -657,19 +568,44 @@
           "p": "P"
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": "istuvad",
+          "l": "istuma",
           "p": "V"
         },
         {
-          "f": "väga",
-          "l": "väga",
-          "p": "D"
+          "f": "terve",
+          "l": "terve",
+          "p": "A"
         },
         {
-          "f": "toredad",
-          "l": "tore",
-          "p": "A"
+          "f": "päeva",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "arvuti",
+          "l": "arvuti",
+          "p": "S"
+        },
+        {
+          "f": "taga",
+          "l": "taga",
+          "p": "K"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "sina",
+          "l": "sina",
+          "p": "P"
         },
         {
           "f": ".",
@@ -685,7 +621,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Ja mis päevadel te jooksete?“",
+      "text": "„Ja mis kell te jooksete?“",
       "para": 9,
       "tokens": [
         {
@@ -704,8 +640,8 @@
           "p": "P"
         },
         {
-          "f": "päevadel",
-          "l": "päev",
+          "f": "kell",
+          "l": "kell",
           "p": "S"
         },
         {
@@ -732,73 +668,8 @@
     },
     {
       "speaker": "treener",
-      "text": "„Teisipäeval ja neljapäeval, täpselt kell kuus.“",
+      "text": "„Kell kuus õhtul.“",
       "para": 10,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Teisipäeval",
-          "l": "teisipäev",
-          "p": "S",
-          "parts": [
-            "teine",
-            "päev"
-          ]
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "neljapäeval",
-          "l": "neljapäev",
-          "p": "S",
-          "parts": [
-            "neli",
-            "päev"
-          ]
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "täpselt",
-          "l": "täpselt",
-          "p": "D"
-        },
-        {
-          "f": "kell",
-          "l": "kell",
-          "p": "S"
-        },
-        {
-          "f": "kuus",
-          "l": "kuus",
-          "p": "N"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "kadri",
-      "text": "„Kell kuus? Tore, siis ma jõuan. Ja kui suur on tasu?“",
-      "para": 11,
       "tokens": [
         {
           "f": "„",
@@ -816,33 +687,40 @@
           "p": "N"
         },
         {
-          "f": "?",
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Tore",
-          "l": "tore",
-          "p": "A"
-        },
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "kadri",
+      "text": "„See sobib. Ja kui palju see maksab?“",
+      "para": 11,
+      "tokens": [
         {
-          "f": ",",
+          "f": "„",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "siis",
-          "l": "siis",
-          "p": "J"
-        },
-        {
-          "f": "ma",
-          "l": "mina",
+          "f": "See",
+          "l": "see",
           "p": "P"
         },
         {
-          "f": "jõuan",
-          "l": "jõudma",
+          "f": "sobib",
+          "l": "sobima",
           "p": "V"
         },
         {
@@ -861,19 +739,19 @@
           "p": "J"
         },
         {
-          "f": "suur",
-          "l": "suur",
-          "p": "A"
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "maksab",
+          "l": "maksma",
           "p": "V"
-        },
-        {
-          "f": "tasu",
-          "l": "tasu",
-          "p": "S"
         },
         {
           "f": "?",
@@ -889,7 +767,7 @@
     },
     {
       "speaker": "treener",
-      "text": "„Kuutasu on kolmkümmend eurot. Aga esimese korra eest me tasu ei võta.“",
+      "text": "„Üks kuu maksab kolmkümmend eurot. Aga esimene kord ei maksa midagi.“",
       "para": 12,
       "tokens": [
         {
@@ -898,17 +776,18 @@
           "p": "Z"
         },
         {
-          "f": "Kuutasu",
-          "l": "kuutasu",
-          "p": "S",
-          "parts": [
-            "kuu",
-            "tasu"
-          ]
+          "f": "Üks",
+          "l": "üks",
+          "p": "P"
         },
         {
-          "f": "on",
-          "l": "olema",
+          "f": "kuu",
+          "l": "kuu",
+          "p": "S"
+        },
+        {
+          "f": "maksab",
+          "l": "maksma",
           "p": "V"
         },
         {
@@ -936,28 +815,13 @@
           "p": "J"
         },
         {
-          "f": "esimese",
+          "f": "esimene",
           "l": "esimene",
           "p": "O"
         },
         {
-          "f": "korra",
+          "f": "kord",
           "l": "kord",
-          "p": "S"
-        },
-        {
-          "f": "eest",
-          "l": "eest",
-          "p": "K"
-        },
-        {
-          "f": "me",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "tasu",
-          "l": "tasu",
           "p": "S"
         },
         {
@@ -966,9 +830,14 @@
           "p": "V"
         },
         {
-          "f": "võta",
-          "l": "võtma",
+          "f": "maksa",
+          "l": "maksma",
           "p": "V"
+        },
+        {
+          "f": "midagi",
+          "l": "miski",
+          "p": "P"
         },
         {
           "f": ".",
@@ -984,11 +853,26 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Siis ma tahan proovida! Mida ma kaasa võtan?“",
+      "text": "„Väga hea! Siis ma proovin. Mida ma kaasa võtan?“",
       "para": 13,
       "tokens": [
         {
           "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1003,17 +887,12 @@
           "p": "P"
         },
         {
-          "f": "tahan",
-          "l": "tahtma",
-          "p": "V"
-        },
-        {
-          "f": "proovida",
+          "f": "proovin",
           "l": "proovima",
           "p": "V"
         },
         {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -1051,7 +930,7 @@
     },
     {
       "speaker": "treener",
-      "text": "„Head tossud ja pudeli vett. Kas sa tuled teisipäeval?“",
+      "text": "„Vett. Ja sõbra, kui tahad!“",
       "para": 14,
       "tokens": [
         {
@@ -1060,27 +939,7 @@
           "p": "Z"
         },
         {
-          "f": "Head",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": "tossud",
-          "l": "toss",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "pudeli",
-          "l": "pudel",
-          "p": "S"
-        },
-        {
-          "f": "vett",
+          "f": "Vett",
           "l": "vesi",
           "p": "S"
         },
@@ -1090,31 +949,32 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
-          "l": "kas",
-          "p": "D"
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
         },
         {
-          "f": "sa",
-          "l": "sina",
-          "p": "P"
+          "f": "sõbra",
+          "l": "sõber",
+          "p": "S"
         },
         {
-          "f": "tuled",
-          "l": "tulema",
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "tahad",
+          "l": "tahtma",
           "p": "V"
         },
         {
-          "f": "teisipäeval",
-          "l": "teisipäev",
-          "p": "S",
-          "parts": [
-            "teine",
-            "päev"
-          ]
-        },
-        {
-          "f": "?",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -1127,7 +987,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Jah! Teisipäeval on mul vaba õhtu.“",
+      "text": "„Ma võtan Martini kaasa. Tema istub ka terve päeva.“",
       "para": 15,
       "tokens": [
         {
@@ -1136,42 +996,53 @@
           "p": "Z"
         },
         {
-          "f": "Jah",
-          "l": "jah",
-          "p": "D"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Teisipäeval",
-          "l": "teisipäev",
-          "p": "S",
-          "parts": [
-            "teine",
-            "päev"
-          ]
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "mul",
+          "f": "Ma",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "vaba",
-          "l": "vaba",
+          "f": "võtan",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "Martini",
+          "l": "Martin",
+          "p": "H"
+        },
+        {
+          "f": "kaasa",
+          "l": "kaasa",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "istub",
+          "l": "istuma",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "terve",
+          "l": "terve",
           "p": "A"
         },
         {
-          "f": "õhtu",
-          "l": "õhtu",
+          "f": "päeva",
+          "l": "päev",
           "p": "S"
         },
         {
@@ -1188,7 +1059,7 @@
     },
     {
       "speaker": "treener",
-      "text": "„Väga hea! Aga ära jää bussist maha.“",
+      "text": "„Väga hea! Alguses teeme alati jalad soojaks.“",
       "para": 16,
       "tokens": [
         {
@@ -1212,29 +1083,29 @@
           "p": "Z"
         },
         {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "ära",
-          "l": "ära",
-          "p": "V"
-        },
-        {
-          "f": "jää",
-          "l": "jääma",
-          "p": "V"
-        },
-        {
-          "f": "bussist",
-          "l": "buss",
+          "f": "Alguses",
+          "l": "algus",
           "p": "S"
         },
         {
-          "f": "maha",
-          "l": "maha",
+          "f": "teeme",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "alati",
+          "l": "alati",
           "p": "D"
+        },
+        {
+          "f": "jalad",
+          "l": "jalg",
+          "p": "S"
+        },
+        {
+          "f": "soojaks",
+          "l": "soe",
+          "p": "A"
         },
         {
           "f": ".",
@@ -1250,7 +1121,7 @@
     },
     {
       "speaker": "kadri",
-      "text": "„Siis ma jooksen bussile. See on ka trenn!“",
+      "text": "„Meie jalad on siis juba soojad. Me tuleme ju bussiga ja jookseme bussile!“",
       "para": 17,
       "tokens": [
         {
@@ -1259,34 +1130,14 @@
           "p": "Z"
         },
         {
-          "f": "Siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "ma",
+          "f": "Meie",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "jooksen",
-          "l": "jooksma",
-          "p": "V"
-        },
-        {
-          "f": "bussile",
-          "l": "buss",
+          "f": "jalad",
+          "l": "jalg",
           "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
         },
         {
           "f": "on",
@@ -1294,13 +1145,58 @@
           "p": "V"
         },
         {
-          "f": "ka",
-          "l": "ka",
+          "f": "siis",
+          "l": "siis",
           "p": "D"
         },
         {
-          "f": "trenn",
-          "l": "trenn",
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
+        },
+        {
+          "f": "soojad",
+          "l": "soe",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tuleme",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "ju",
+          "l": "ju",
+          "p": "D"
+        },
+        {
+          "f": "bussiga",
+          "l": "buss",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "jookseme",
+          "l": "jooksma",
+          "p": "V"
+        },
+        {
+          "f": "bussile",
+          "l": "buss",
           "p": "S"
         },
         {
@@ -1318,107 +1214,47 @@
   ],
   "newWords": [
     {
-      "form": "Hei",
-      "lemma": "hei",
-      "ru": "привет",
-      "en": "hi, hey",
-      "kind": "colloquial"
-    },
-    {
-      "form": "klubi",
-      "lemma": "klubi",
-      "ru": "клуб",
-      "en": "club",
-      "kind": "new"
-    },
-    {
-      "form": "taset",
-      "lemma": "tase",
-      "ru": "уровень",
-      "en": "level",
-      "kind": "new"
-    },
-    {
-      "form": "Ahaa",
-      "lemma": "ahaa",
-      "ru": "ага, понятно",
-      "en": "I see, aha",
-      "kind": "colloquial"
-    },
-    {
-      "form": "programm",
-      "lemma": "programm",
-      "ru": "программа",
-      "en": "programme",
-      "kind": "new"
-    },
-    {
-      "form": "osaleb",
-      "lemma": "osalema",
-      "ru": "участвовать",
-      "en": "to take part",
-      "kind": "new"
-    },
-    {
-      "form": "tasu",
-      "lemma": "tasu",
-      "ru": "плата",
-      "en": "fee",
-      "kind": "new"
-    },
-    {
-      "form": "tossud",
-      "lemma": "toss",
-      "ru": "кроссовки",
-      "en": "trainers, sneakers",
-      "kind": "extra"
-    },
-    {
-      "form": "trenn",
-      "lemma": "trenn",
-      "ru": "тренировка",
-      "en": "training, workout",
+      "form": "midagi",
+      "lemma": "miski",
+      "ru": "что-то; ничего (с «ei»)",
+      "en": "something; nothing (with \"ei\")",
       "kind": "extra"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks tuleb Kadri klubisse?",
+      "text": "Miks tuleb Kadri siia?",
       "options": [
-        "Ta tahab trenni teha.",
-        "Ta otsib seal tööd.",
-        "Ta ootab oma sõpra."
+        "Tal on vaba nädal.",
+        "Ta istub päeval liiga palju.",
+        "Martin töötab seal."
       ],
-      "answer": 0,
-      "explanation": "Kadri istub päeval palju ja tahab nüüd rohkem liikuda."
+      "answer": 1,
+      "explanation": "Kadri istub terve päeva arvuti taga ja tahab rohkem liikuda."
     },
     {
       "type": "choice",
-      "text": "Kui palju on Kadril teisipäeval vaja maksta?",
+      "text": "Kui palju maksab esimene kord?",
       "options": [
         "Mitte midagi.",
-        "Kolmkümmend eurot.",
-        "Kuus eurot."
+        "Kümme eurot.",
+        "Kolmkümmend eurot."
       ],
       "answer": 0,
-      "explanation": "Teisipäev on Kadri esimene kord. Selle eest ei ole vaja maksta."
+      "explanation": "Kolmkümmend eurot maksab terve kuu."
     },
     {
-      "type": "truefalse",
-      "text": "Esimesel kuul on vaja väga palju joosta.",
+      "type": "choice",
+      "text": "Kellega Kadri järgmine kord tuleb?",
       "options": [
-        "õige",
-        "vale"
+        "Helgiga.",
+        "Treeneriga.",
+        "Martiniga."
       ],
-      "answer": 1,
-      "explanation": "Esimene kuu on kerge: inimesed käivad rohkem kui jooksevad."
+      "answer": 2,
+      "explanation": "Martin istub ka palju ja Kadri võtab tema kaasa."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0021/story.mp3",
-    "timings": "audio/0021/timings.json",
-    "version": "0b24ba33cd"
-  }
+  "sources": []
 }

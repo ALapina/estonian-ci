@@ -1,8 +1,8 @@
 {
   "id": "0005",
-  "title": "Tanel lendab",
+  "title": "Tanel lennukis",
   "format": "story",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "travel",
     "transport"
@@ -62,7 +62,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tanel istub akna juures, Liis tema kõrval.",
+      "text": "Tanel istub akna juures.",
       "para": 0,
       "tokens": [
         {
@@ -86,14 +86,26 @@
           "p": "K"
         },
         {
-          "f": ",",
+          "f": ".",
           "l": null,
           "p": "Z"
-        },
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Liis on tema kõrval.",
+      "para": 0,
+      "tokens": [
         {
           "f": "Liis",
           "l": "Liis",
           "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "tema",
@@ -114,7 +126,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Tanel ei räägi palju.",
+      "text": "Tanel ei räägi.",
       "para": 0,
       "tokens": [
         {
@@ -133,11 +145,6 @@
           "p": "V"
         },
         {
-          "f": "palju",
-          "l": "palju",
-          "p": "D"
-        },
-        {
           "f": ".",
           "l": null,
           "p": "Z"
@@ -146,11 +153,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Ta ei armasta kõrgeid kohti ja kardab natuke lennata.",
+      "text": "Talle ei meeldi lennukid.",
       "para": 0,
       "tokens": [
         {
-          "f": "Ta",
+          "f": "Talle",
           "l": "tema",
           "p": "P"
         },
@@ -160,39 +167,14 @@
           "p": "V"
         },
         {
-          "f": "armasta",
-          "l": "armastama",
+          "f": "meeldi",
+          "l": "meeldima",
           "p": "V"
         },
         {
-          "f": "kõrgeid",
-          "l": "kõrge",
-          "p": "A"
-        },
-        {
-          "f": "kohti",
-          "l": "koht",
+          "f": "lennukid",
+          "l": "lennuk",
           "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "kardab",
-          "l": "kartma",
-          "p": "V"
-        },
-        {
-          "f": "natuke",
-          "l": "natuke",
-          "p": "D"
-        },
-        {
-          "f": "lennata",
-          "l": "lendama",
-          "p": "V"
         },
         {
           "f": ".",
@@ -255,7 +237,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Lennuk sõidab kiiresti ja tõuseb siis õhku.",
+      "text": "Lennuk läheb üles.",
       "para": 1,
       "tokens": [
         {
@@ -264,34 +246,14 @@
           "p": "S"
         },
         {
-          "f": "sõidab",
-          "l": "sõitma",
+          "f": "läheb",
+          "l": "minema",
           "p": "V"
         },
         {
-          "f": "kiiresti",
-          "l": "kiiresti",
+          "f": "üles",
+          "l": "üles",
           "p": "D"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "tõuseb",
-          "l": "tõusma",
-          "p": "V"
-        },
-        {
-          "f": "siis",
-          "l": "siis",
-          "p": "D"
-        },
-        {
-          "f": "õhku",
-          "l": "õhk",
-          "p": "S"
         },
         {
           "f": ".",
@@ -302,22 +264,23 @@
     },
     {
       "speaker": "narrator",
-      "text": "Lennujaam on all ja läheb väiksemaks.",
+      "text": "Maa on nüüd all ja majad on väga väikesed.",
       "para": 1,
       "tokens": [
         {
-          "f": "Lennujaam",
-          "l": "lennujaam",
-          "p": "S",
-          "parts": [
-            "lend",
-            "jaam"
-          ]
+          "f": "Maa",
+          "l": "maa",
+          "p": "S"
         },
         {
           "f": "on",
           "l": "olema",
           "p": "V"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
         },
         {
           "f": "all",
@@ -330,16 +293,26 @@
           "p": "J"
         },
         {
-          "f": "läheb",
-          "l": "minema",
+          "f": "majad",
+          "l": "maja",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
-          "f": "väiksemaks",
-          "l": "väiksem",
-          "p": "C",
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "väikesed",
+          "l": "väike",
+          "p": "A",
           "alt": [
-            "väike"
+            "väikene"
           ]
         },
         {
@@ -350,40 +323,8 @@
       ]
     },
     {
-      "speaker": "narrator",
-      "text": "Tanelil on halb tunne.",
-      "para": 1,
-      "tokens": [
-        {
-          "f": "Tanelil",
-          "l": "Tanel",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "halb",
-          "l": "halb",
-          "p": "A"
-        },
-        {
-          "f": "tunne",
-          "l": "tunne",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "liis",
-      "text": "„Kas sa kardad?“",
+      "speaker": "tanel",
+      "text": "„Liis, kas see lennuk on ikka terve?“",
       "para": 2,
       "tokens": [
         {
@@ -392,19 +333,44 @@
           "p": "Z"
         },
         {
-          "f": "Kas",
+          "f": "Liis",
+          "l": "Liis",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kas",
           "l": "kas",
           "p": "D"
         },
         {
-          "f": "sa",
-          "l": "sina",
+          "f": "see",
+          "l": "see",
           "p": "P"
         },
         {
-          "f": "kardad",
-          "l": "kartma",
+          "f": "lennuk",
+          "l": "lennuk",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
           "p": "V"
+        },
+        {
+          "f": "ikka",
+          "l": "ikka",
+          "p": "D"
+        },
+        {
+          "f": "terve",
+          "l": "terve",
+          "p": "A"
         },
         {
           "f": "?",
@@ -419,8 +385,8 @@
       ]
     },
     {
-      "speaker": "tanel",
-      "text": "„Natuke. Mulle ei meeldi kõrged kohad.“",
+      "speaker": "liis",
+      "text": "„Muidugi on. Anna mulle käsi.“",
       "para": 3,
       "tokens": [
         {
@@ -429,9 +395,14 @@
           "p": "Z"
         },
         {
-          "f": "Natuke",
-          "l": "natuke",
+          "f": "Muidugi",
+          "l": "muidugi",
           "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": ".",
@@ -439,32 +410,19 @@
           "p": "Z"
         },
         {
-          "f": "Mulle",
+          "f": "Anna",
+          "l": "andma",
+          "p": "V"
+        },
+        {
+          "f": "mulle",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "meeldi",
-          "l": "meeldima",
-          "p": "V"
-        },
-        {
-          "f": "kõrged",
-          "l": "kõrge",
-          "p": "A"
-        },
-        {
-          "f": "kohad",
-          "l": "koht",
-          "p": "S",
-          "alt": [
-            "koha"
-          ]
+          "f": "käsi",
+          "l": "käsi",
+          "p": "S"
         },
         {
           "f": ".",
@@ -480,49 +438,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Liis paneb oma käe Taneli käele.",
-      "para": 4,
-      "tokens": [
-        {
-          "f": "Liis",
-          "l": "Liis",
-          "p": "H"
-        },
-        {
-          "f": "paneb",
-          "l": "panema",
-          "p": "V"
-        },
-        {
-          "f": "oma",
-          "l": "oma",
-          "p": "P"
-        },
-        {
-          "f": "käe",
-          "l": "käsi",
-          "p": "S"
-        },
-        {
-          "f": "Taneli",
-          "l": "Tanel",
-          "p": "H"
-        },
-        {
-          "f": "käele",
-          "l": "käsi",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Vika räägib Roomast: vanad majad, kohvikud, jäätis.",
+      "text": "Vika räägib Roomast.",
       "para": 4,
       "tokens": [
         {
@@ -541,9 +457,26 @@
           "p": "H"
         },
         {
-          "f": ":",
+          "f": ".",
           "l": null,
           "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal on vanad majad ja head kohvikud.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "vanad",
@@ -556,23 +489,18 @@
           "p": "S"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "head",
+          "l": "hea",
+          "p": "A"
         },
         {
           "f": "kohvikud",
           "l": "kohvik",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "jäätis",
-          "l": "jäätis",
           "p": "S"
         },
         {
@@ -626,7 +554,34 @@
     },
     {
       "speaker": "narrator",
-      "text": "All on valged pilved ja pilvede kohal paistab päike.",
+      "text": "Taevas on sinine.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Taevas",
+          "l": "taevas",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sinine",
+          "l": "sinine",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "All on suur meri.",
       "para": 4,
       "tokens": [
         {
@@ -640,38 +595,13 @@
           "p": "V"
         },
         {
-          "f": "valged",
-          "l": "valge",
+          "f": "suur",
+          "l": "suur",
           "p": "A"
         },
         {
-          "f": "pilved",
-          "l": "pilv",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "pilvede",
-          "l": "pilv",
-          "p": "S"
-        },
-        {
-          "f": "kohal",
-          "l": "kohal",
-          "p": "K"
-        },
-        {
-          "f": "paistab",
-          "l": "paistma",
-          "p": "V"
-        },
-        {
-          "f": "päike",
-          "l": "päike",
+          "f": "meri",
+          "l": "meri",
           "p": "S"
         },
         {
@@ -683,7 +613,7 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Kui ilus! Ma ei karda enam.“",
+      "text": "„Kui ilus!“",
       "para": 5,
       "tokens": [
         {
@@ -707,31 +637,6 @@
           "p": "Z"
         },
         {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "karda",
-          "l": "kartma",
-          "p": "V"
-        },
-        {
-          "f": "enam",
-          "l": "enam",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
           "f": "“",
           "l": null,
           "p": "Z"
@@ -739,8 +644,8 @@
       ]
     },
     {
-      "speaker": "vika",
-      "text": "„Tõesti?“",
+      "speaker": "liis",
+      "text": "„Kas sul on nüüd hea olla?“",
       "para": 6,
       "tokens": [
         {
@@ -749,9 +654,34 @@
           "p": "Z"
         },
         {
-          "f": "Tõesti",
-          "l": "tõesti",
+          "f": "Kas",
+          "l": "kas",
           "p": "D"
+        },
+        {
+          "f": "sul",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "olla",
+          "l": "olema",
+          "p": "V"
         },
         {
           "f": "?",
@@ -767,7 +697,7 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Jah, tõesti. Ma ei karda enam. See on hea tunne.“",
+      "text": "„Jah. Väga hea.“",
       "para": 7,
       "tokens": [
         {
@@ -781,64 +711,19 @@
           "p": "D"
         },
         {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "tõesti",
-          "l": "tõesti",
-          "p": "D"
-        },
-        {
           "f": ".",
           "l": null,
           "p": "Z"
         },
         {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "karda",
-          "l": "kartma",
-          "p": "V"
-        },
-        {
-          "f": "enam",
-          "l": "enam",
+          "f": "Väga",
+          "l": "väga",
           "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "See",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
         },
         {
           "f": "hea",
           "l": "hea",
           "p": "A"
-        },
-        {
-          "f": "tunne",
-          "l": "tunne",
-          "p": "S"
         },
         {
           "f": ".",
@@ -854,64 +739,23 @@
     },
     {
       "speaker": "narrator",
-      "text": "Liis naerab.",
+      "text": "Kolme tunni pärast on nad Roomas.",
       "para": 8,
       "tokens": [
         {
-          "f": "Liis",
-          "l": "Liis",
-          "p": "H"
+          "f": "Kolme",
+          "l": "kolm",
+          "p": "N"
         },
         {
-          "f": "naerab",
-          "l": "naerma",
-          "p": "V"
+          "f": "tunni",
+          "l": "tund",
+          "p": "S"
         },
         {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ta loodab, et ka tagasiteel on Tanelil hea tunne.",
-      "para": 8,
-      "tokens": [
-        {
-          "f": "Ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "loodab",
-          "l": "lootma",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "et",
-          "l": "et",
-          "p": "J"
-        },
-        {
-          "f": "ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "tagasiteel",
-          "l": "tagasitee",
-          "p": "S",
-          "parts": [
-            "tagasi",
-            "tee"
-          ]
+          "f": "pärast",
+          "l": "pärast",
+          "p": "K"
         },
         {
           "f": "on",
@@ -919,46 +763,9 @@
           "p": "V"
         },
         {
-          "f": "Tanelil",
-          "l": "Tanel",
-          "p": "H"
-        },
-        {
-          "f": "hea",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": "tunne",
-          "l": "tunne",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Lõpuks maandub lennuk Roomas.",
-      "para": 9,
-      "tokens": [
-        {
-          "f": "Lõpuks",
-          "l": "lõpuks",
-          "p": "D"
-        },
-        {
-          "f": "maandub",
-          "l": "maanduma",
-          "p": "V"
-        },
-        {
-          "f": "lennuk",
-          "l": "lennuk",
-          "p": "S"
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
         },
         {
           "f": "Roomas",
@@ -974,8 +781,44 @@
     },
     {
       "speaker": "narrator",
-      "text": "Väljas on soojem kui Tallinnas ja päike paistab.",
-      "para": 9,
+      "text": "Lennujaamas on palju inimesi.",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "Lennujaamas",
+          "l": "lennujaam",
+          "p": "S",
+          "parts": [
+            "lend",
+            "jaam"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "inimesi",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Väljas on soe.",
+      "para": 8,
       "tokens": [
         {
           "f": "Väljas",
@@ -988,155 +831,12 @@
           "p": "V"
         },
         {
-          "f": "soojem",
-          "l": "soojem",
-          "p": "C",
-          "alt": [
-            "soe"
-          ]
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "Tallinnas",
-          "l": "Tallinn",
-          "p": "H"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "päike",
-          "l": "päike",
-          "p": "S"
-        },
-        {
-          "f": "paistab",
-          "l": "paistma",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Ka jaanuaris on siin rohelised puud.",
-      "para": 9,
-      "tokens": [
-        {
-          "f": "Ka",
-          "l": "ka",
-          "p": "D"
-        },
-        {
-          "f": "jaanuaris",
-          "l": "jaanuar",
-          "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "siin",
-          "l": "siin",
-          "p": "D"
-        },
-        {
-          "f": "rohelised",
-          "l": "roheline",
+          "f": "soe",
+          "l": "soe",
           "p": "A"
         },
         {
-          "f": "puud",
-          "l": "puu",
-          "p": "S",
-          "alt": [
-            "puud"
-          ]
-        },
-        {
           "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "tanel",
-      "text": "„Lennata on ilus, aga maanduda on veel parem.“",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Lennata",
-          "l": "lendama",
-          "p": "V"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "ilus",
-          "l": "ilus",
-          "p": "A"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "maanduda",
-          "l": "maanduma",
-          "p": "V"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "veel",
-          "l": "veel",
-          "p": "D"
-        },
-        {
-          "f": "parem",
-          "l": "parem",
-          "p": "C",
-          "alt": [
-            "hea"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
           "l": null,
           "p": "Z"
         }
@@ -1145,7 +845,7 @@
     {
       "speaker": "vika",
       "text": "„Me oleme Roomas!“",
-      "para": 11,
+      "para": 9,
       "tokens": [
         {
           "f": "„",
@@ -1178,86 +878,104 @@
           "p": "Z"
         }
       ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Lennuk on hea. Aga maa on parem!“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lennuk",
+          "l": "lennuk",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "maa",
+          "l": "maa",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "parem",
+          "l": "parem",
+          "p": "C",
+          "alt": [
+            "hea"
+          ]
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
     }
   ],
   "newWords": [
     {
-      "form": "kardab",
-      "lemma": "kartma",
-      "ru": "бояться",
-      "en": "to be afraid",
-      "kind": "borrowed"
-    },
-    {
-      "form": "tunne",
-      "lemma": "tunne",
-      "ru": "чувство, ощущение",
-      "en": "feeling",
+      "form": "lennukis",
+      "lemma": "lennuk",
+      "ru": "самолёт",
+      "en": "plane",
       "kind": "new"
-    },
-    {
-      "form": "kõrgeid",
-      "lemma": "kõrge",
-      "ru": "высокий",
-      "en": "high",
-      "kind": "new"
-    },
-    {
-      "form": "pilved",
-      "lemma": "pilv",
-      "ru": "облако",
-      "en": "cloud",
-      "kind": "extra"
-    },
-    {
-      "form": "enam",
-      "lemma": "enam",
-      "ru": "больше (не)",
-      "en": "(not) any more",
-      "kind": "new"
-    },
-    {
-      "form": "Tõesti",
-      "lemma": "tõesti",
-      "ru": "правда, действительно",
-      "en": "really",
-      "kind": "new"
-    },
-    {
-      "form": "maandub",
-      "lemma": "maanduma",
-      "ru": "приземляться",
-      "en": "to land",
-      "kind": "borrowed"
     }
   ],
   "questions": [
     {
       "type": "choice",
-      "text": "Mis aitab Tanelit lennukis?",
+      "text": "Miks Tanel alguses ei räägi?",
       "options": [
-        "Ta näeb pilvi ja päikest.",
-        "Ta joob tassi kohvi.",
-        "Ta loeb head raamatut."
+        "Ta kuulab Vikat.",
+        "Ta vaatab merd.",
+        "Talle ei meeldi lennukid."
       ],
-      "answer": 0,
-      "explanation": "Tanel näeb aknast valgeid pilvi ja päikest ning ei karda enam."
+      "answer": 2,
+      "explanation": "Tanel ei ütle seda, aga Liis teab."
     },
     {
       "type": "truefalse",
-      "text": "Kui lennuk on Roomas, on seal külm ja sajab lund.",
+      "text": "Lõpus on Tanelil lennukis hea olla.",
       "options": [
         "õige",
         "vale"
       ],
-      "answer": 1,
-      "explanation": "Roomas on soojem kui Tallinnas, päike paistab ja puud on rohelised."
+      "answer": 0,
+      "explanation": "Ta vaatab aknast välja ja talle meeldib meri."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0005/story.mp3",
-    "timings": "audio/0005/timings.json",
-    "version": "b50b224b05"
-  }
+  "sources": []
 }

@@ -2,7 +2,7 @@
   "id": "0017",
   "title": "Kaart ja kook",
   "format": "story",
-  "aste": 1,
+  "aste": 0,
   "topics": [
     "italy",
     "travel",
@@ -48,23 +48,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Täna ei lähe Liis, Tanel ja Vika muuseumisse.",
+      "text": "Täna Liis, Tanel ja Vika muuseumi ei lähe.",
       "para": 0,
       "tokens": [
         {
           "f": "Täna",
           "l": "täna",
           "p": "D"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "lähe",
-          "l": "minema",
-          "p": "V"
         },
         {
           "f": "Liis",
@@ -92,9 +82,19 @@
           "p": "H"
         },
         {
-          "f": "muuseumisse",
+          "f": "muuseumi",
           "l": "muuseum",
           "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "lähe",
+          "l": "minema",
+          "p": "V"
         },
         {
           "f": ".",
@@ -105,7 +105,7 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nad tahavad näha väikesi vanu tänavaid.",
+      "text": "Nad käivad linnas ja vaatavad vanu maju.",
       "para": 0,
       "tokens": [
         {
@@ -114,22 +114,24 @@
           "p": "P"
         },
         {
-          "f": "tahavad",
-          "l": "tahtma",
+          "f": "käivad",
+          "l": "käima",
           "p": "V"
         },
         {
-          "f": "näha",
-          "l": "nägema",
-          "p": "V"
+          "f": "linnas",
+          "l": "linn",
+          "p": "S"
         },
         {
-          "f": "väikesi",
-          "l": "väike",
-          "p": "A",
-          "alt": [
-            "väikene"
-          ]
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "vaatavad",
+          "l": "vaatama",
+          "p": "V"
         },
         {
           "f": "vanu",
@@ -137,8 +139,8 @@
           "p": "A"
         },
         {
-          "f": "tänavaid",
-          "l": "tänav",
+          "f": "maju",
+          "l": "maja",
           "p": "S"
         },
         {
@@ -150,8 +152,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kell neli lähevad nad tagasi hotelli.",
-      "para": 0,
+      "text": "Kell neli tahavad nad tagasi minna.",
+      "para": 1,
       "tokens": [
         {
           "f": "Kell",
@@ -164,8 +166,8 @@
           "p": "N"
         },
         {
-          "f": "lähevad",
-          "l": "minema",
+          "f": "tahavad",
+          "l": "tahtma",
           "p": "V"
         },
         {
@@ -179,9 +181,9 @@
           "p": "D"
         },
         {
-          "f": "hotelli",
-          "l": "hotell",
-          "p": "S"
+          "f": "minna",
+          "l": "minema",
+          "p": "V"
         },
         {
           "f": ".",
@@ -192,8 +194,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Aga kus see on?",
-      "para": 0,
+      "text": "Aga kus on hotell?",
+      "para": 1,
       "tokens": [
         {
           "f": "Aga",
@@ -206,14 +208,14 @@
           "p": "D"
         },
         {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
           "f": "on",
           "l": "olema",
           "p": "V"
+        },
+        {
+          "f": "hotell",
+          "l": "hotell",
+          "p": "S"
         },
         {
           "f": "?",
@@ -223,9 +225,9 @@
       ]
     },
     {
-      "speaker": "tanel",
-      "text": "„Lähme selle kiriku poole! Hotell on seal.“",
-      "para": 1,
+      "speaker": "liis",
+      "text": "„Minu telefon ei tööta.“",
+      "para": 2,
       "tokens": [
         {
           "f": "„",
@@ -233,24 +235,108 @@
           "p": "Z"
         },
         {
-          "f": "Lähme",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "selle",
-          "l": "see",
+          "f": "Minu",
+          "l": "mina",
           "p": "P"
         },
         {
-          "f": "kiriku",
-          "l": "kirik",
+          "f": "telefon",
+          "l": "telefon",
           "p": "S"
         },
         {
-          "f": "poole",
-          "l": "poole",
-          "p": "K"
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tööta",
+          "l": "töötama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "vika",
+      "text": "„Minu telefon on hotellis.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "telefon",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hotellis",
+          "l": "hotell",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tanel",
+      "text": "„Aga mul on kaart! Hotell on seal!“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "mul",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kaart",
+          "l": "kaart",
+          "p": "S"
         },
         {
           "f": "!",
@@ -273,7 +359,7 @@
           "p": "D"
         },
         {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         },
@@ -286,8 +372,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Nad lähevad kiriku poole ja jõuavad väikesele väljakule.",
-      "para": 2,
+      "text": "Nad otsivad pool tundi.",
+      "para": 5,
       "tokens": [
         {
           "f": "Nad",
@@ -295,41 +381,18 @@
           "p": "P"
         },
         {
-          "f": "lähevad",
-          "l": "minema",
+          "f": "otsivad",
+          "l": "otsima",
           "p": "V"
         },
         {
-          "f": "kiriku",
-          "l": "kirik",
-          "p": "S"
+          "f": "pool",
+          "l": "pool",
+          "p": "N"
         },
         {
-          "f": "poole",
-          "l": "poole",
-          "p": "K"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "jõuavad",
-          "l": "jõudma",
-          "p": "V"
-        },
-        {
-          "f": "väikesele",
-          "l": "väike",
-          "p": "A",
-          "alt": [
-            "väikene"
-          ]
-        },
-        {
-          "f": "väljakule",
-          "l": "väljak",
+          "f": "tundi",
+          "l": "tund",
           "p": "S"
         },
         {
@@ -341,23 +404,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Aga hotelli seal ei ole.",
-      "para": 2,
+      "text": "Hotelli ei ole.",
+      "para": 5,
       "tokens": [
         {
-          "f": "Aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "hotelli",
+          "f": "Hotelli",
           "l": "hotell",
           "p": "S"
-        },
-        {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
         },
         {
           "f": "ei",
@@ -378,21 +431,13 @@
     },
     {
       "speaker": "narrator",
-      "text": "Liisi telefon on tühi ja Vika telefon on hotellis.",
-      "para": 2,
+      "text": "Seal on ainult väike park.",
+      "para": 5,
       "tokens": [
         {
-          "f": "Liisi",
-          "l": "Liis",
-          "p": "H",
-          "alt": [
-            "Liisi"
-          ]
-        },
-        {
-          "f": "telefon",
-          "l": "telefon",
-          "p": "S"
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
         },
         {
           "f": "on",
@@ -400,101 +445,19 @@
           "p": "V"
         },
         {
-          "f": "tühi",
-          "l": "tühi",
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
           "p": "A"
         },
         {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "Vika",
-          "l": "Vika",
-          "p": "H"
-        },
-        {
-          "f": "telefon",
-          "l": "telefon",
+          "f": "park",
+          "l": "park",
           "p": "S"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "hotellis",
-          "l": "hotell",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Tanelil on kaart ja ta püüab kaardi abil õiget teed leida.",
-      "para": 2,
-      "tokens": [
-        {
-          "f": "Tanelil",
-          "l": "Tanel",
-          "p": "H"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kaart",
-          "l": "kaart",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "ta",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "püüab",
-          "l": "püüdma",
-          "p": "V"
-        },
-        {
-          "f": "kaardi",
-          "l": "kaart",
-          "p": "S"
-        },
-        {
-          "f": "abil",
-          "l": "abil",
-          "p": "K"
-        },
-        {
-          "f": "õiget",
-          "l": "õige",
-          "p": "A"
-        },
-        {
-          "f": "teed",
-          "l": "tee",
-          "p": "S"
-        },
-        {
-          "f": "leida",
-          "l": "leidma",
-          "p": "V"
         },
         {
           "f": ".",
@@ -505,8 +468,8 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Nüüd ma tean! Hotelli poole läheb see tänav.“",
-      "para": 3,
+      "text": "„Nüüd ma tean! See tänav on õige.“",
+      "para": 6,
       "tokens": [
         {
           "f": "„",
@@ -534,22 +497,7 @@
           "p": "Z"
         },
         {
-          "f": "Hotelli",
-          "l": "hotell",
-          "p": "S"
-        },
-        {
-          "f": "poole",
-          "l": "poole",
-          "p": "K"
-        },
-        {
-          "f": "läheb",
-          "l": "minema",
-          "p": "V"
-        },
-        {
-          "f": "see",
+          "f": "See",
           "l": "see",
           "p": "P"
         },
@@ -557,6 +505,16 @@
           "f": "tänav",
           "l": "tänav",
           "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õige",
+          "l": "õige",
+          "p": "A"
         },
         {
           "f": ".",
@@ -572,27 +530,27 @@
     },
     {
       "speaker": "narrator",
-      "text": "Pool tundi hiljem jõuavad nad jälle samale väljakule.",
-      "para": 4,
+      "text": "Poole tunni pärast on nad jälle samas pargis.",
+      "para": 7,
       "tokens": [
         {
-          "f": "Pool",
+          "f": "Poole",
           "l": "pool",
           "p": "N"
         },
         {
-          "f": "tundi",
+          "f": "tunni",
           "l": "tund",
           "p": "S"
         },
         {
-          "f": "hiljem",
-          "l": "hiljem",
-          "p": "D"
+          "f": "pärast",
+          "l": "pärast",
+          "p": "K"
         },
         {
-          "f": "jõuavad",
-          "l": "jõudma",
+          "f": "on",
+          "l": "olema",
           "p": "V"
         },
         {
@@ -606,13 +564,13 @@
           "p": "D"
         },
         {
-          "f": "samale",
+          "f": "samas",
           "l": "sama",
           "p": "P"
         },
         {
-          "f": "väljakule",
-          "l": "väljak",
+          "f": "pargis",
+          "l": "park",
           "p": "S"
         },
         {
@@ -623,61 +581,9 @@
       ]
     },
     {
-      "speaker": "vika",
-      "text": "„Vaadake, see on sama kirik!“",
-      "para": 5,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Vaadake",
-          "l": "vaatama",
-          "p": "V"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "see",
-          "l": "see",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "sama",
-          "l": "sama",
-          "p": "P"
-        },
-        {
-          "f": "kirik",
-          "l": "kirik",
-          "p": "S"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
       "speaker": "liis",
-      "text": "„Tanel, sinu kaardi abil me hotelli ei jõua.“",
-      "para": 6,
+      "text": "„Tanel, kas see on ikka Rooma kaart?“",
+      "para": 8,
       "tokens": [
         {
           "f": "„",
@@ -695,79 +601,37 @@
           "p": "Z"
         },
         {
-          "f": "sinu",
-          "l": "sina",
+          "f": "kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "see",
+          "l": "see",
           "p": "P"
         },
         {
-          "f": "kaardi",
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ikka",
+          "l": "ikka",
+          "p": "D"
+        },
+        {
+          "f": "Rooma",
+          "l": "Rooma",
+          "p": "H"
+        },
+        {
+          "f": "kaart",
           "l": "kaart",
           "p": "S"
         },
         {
-          "f": "abil",
-          "l": "abil",
-          "p": "K"
-        },
-        {
-          "f": "me",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "hotelli",
-          "l": "hotell",
-          "p": "S"
-        },
-        {
-          "f": "ei",
-          "l": "ei",
-          "p": "V"
-        },
-        {
-          "f": "jõua",
-          "l": "jõudma",
-          "p": "V"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "tanel",
-      "text": "„Ma ju püüan!“",
-      "para": 7,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Ma",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "ju",
-          "l": "ju",
-          "p": "D"
-        },
-        {
-          "f": "püüan",
-          "l": "püüdma",
-          "p": "V"
-        },
-        {
-          "f": "!",
+          "f": "?",
           "l": null,
           "p": "Z"
         },
@@ -780,12 +644,12 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kiriku kõrval on väike kohvik.",
-      "para": 8,
+      "text": "Pargi kõrval on kohvik.",
+      "para": 9,
       "tokens": [
         {
-          "f": "Kiriku",
-          "l": "kirik",
+          "f": "Pargi",
+          "l": "park",
           "p": "S"
         },
         {
@@ -797,11 +661,6 @@
           "f": "on",
           "l": "olema",
           "p": "V"
-        },
-        {
-          "f": "väike",
-          "l": "väike",
-          "p": "A"
         },
         {
           "f": "kohvik",
@@ -816,129 +675,12 @@
       ]
     },
     {
-      "speaker": "narrator",
-      "text": "Üks naine avab just kohviku ukse.",
-      "para": 8,
-      "tokens": [
-        {
-          "f": "Üks",
-          "l": "üks",
-          "p": "P"
-        },
-        {
-          "f": "naine",
-          "l": "naine",
-          "p": "S"
-        },
-        {
-          "f": "avab",
-          "l": "avama",
-          "p": "V"
-        },
-        {
-          "f": "just",
-          "l": "just",
-          "p": "D"
-        },
-        {
-          "f": "kohviku",
-          "l": "kohvik",
-          "p": "S"
-        },
-        {
-          "f": "ukse",
-          "l": "uks",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
       "speaker": "vika",
-      "text": "„Meil on probleem, aga mul on hea lahendus. Naine avas just kohviku. Lähme kooki sööma!“",
-      "para": 9,
+      "text": "„Lähme sinna! Ma ootan kooki juba kolm päeva.“",
+      "para": 10,
       "tokens": [
         {
           "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Meil",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "probleem",
-          "l": "probleem",
-          "p": "S"
-        },
-        {
-          "f": ",",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "aga",
-          "l": "aga",
-          "p": "J"
-        },
-        {
-          "f": "mul",
-          "l": "mina",
-          "p": "P"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "hea",
-          "l": "hea",
-          "p": "A"
-        },
-        {
-          "f": "lahendus",
-          "l": "lahendus",
-          "p": "S"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Naine",
-          "l": "naine",
-          "p": "S"
-        },
-        {
-          "f": "avas",
-          "l": "avama",
-          "p": "V"
-        },
-        {
-          "f": "just",
-          "l": "just",
-          "p": "D"
-        },
-        {
-          "f": "kohviku",
-          "l": "kohvik",
-          "p": "S"
-        },
-        {
-          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -948,76 +690,8 @@
           "p": "V"
         },
         {
-          "f": "kooki",
-          "l": "kook",
-          "p": "S"
-        },
-        {
-          "f": "sööma",
-          "l": "sööma",
-          "p": "V"
-        },
-        {
-          "f": "!",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "“",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Naine soovitab neile šokolaadikooki.",
-      "para": 10,
-      "tokens": [
-        {
-          "f": "Naine",
-          "l": "naine",
-          "p": "S"
-        },
-        {
-          "f": "soovitab",
-          "l": "soovitama",
-          "p": "V"
-        },
-        {
-          "f": "neile",
-          "l": "tema",
-          "p": "P"
-        },
-        {
-          "f": "šokolaadikooki",
-          "l": "šokolaadikook",
-          "p": "S",
-          "parts": [
-            "šokolaad",
-            "kook"
-          ]
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "vika",
-      "text": "„Lõpuks! Ma ootasin seda kooki kolm päeva.“",
-      "para": 11,
-      "tokens": [
-        {
-          "f": "„",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "Lõpuks",
-          "l": "lõpuks",
+          "f": "sinna",
+          "l": "sinna",
           "p": "D"
         },
         {
@@ -1031,19 +705,19 @@
           "p": "P"
         },
         {
-          "f": "ootasin",
+          "f": "ootan",
           "l": "ootama",
           "p": "V"
-        },
-        {
-          "f": "seda",
-          "l": "see",
-          "p": "P"
         },
         {
           "f": "kooki",
           "l": "kook",
           "p": "S"
+        },
+        {
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
         },
         {
           "f": "kolm",
@@ -1069,13 +743,17 @@
     },
     {
       "speaker": "narrator",
-      "text": "Kook on väga maitsev.",
-      "para": 12,
+      "text": "Šokolaadikook on väga hea.",
+      "para": 11,
       "tokens": [
         {
-          "f": "Kook",
-          "l": "kook",
-          "p": "S"
+          "f": "Šokolaadikook",
+          "l": "šokolaadikook",
+          "p": "S",
+          "parts": [
+            "šokolaad",
+            "kook"
+          ]
         },
         {
           "f": "on",
@@ -1088,8 +766,8 @@
           "p": "D"
         },
         {
-          "f": "maitsev",
-          "l": "maitsev",
+          "f": "hea",
+          "l": "hea",
           "p": "A"
         },
         {
@@ -1101,45 +779,8 @@
     },
     {
       "speaker": "narrator",
-      "text": "Varsti on kõigil kõht täis.",
-      "para": 12,
-      "tokens": [
-        {
-          "f": "Varsti",
-          "l": "varsti",
-          "p": "D"
-        },
-        {
-          "f": "on",
-          "l": "olema",
-          "p": "V"
-        },
-        {
-          "f": "kõigil",
-          "l": "kõik",
-          "p": "P"
-        },
-        {
-          "f": "kõht",
-          "l": "kõht",
-          "p": "S"
-        },
-        {
-          "f": "täis",
-          "l": "täis",
-          "p": "D"
-        },
-        {
-          "f": ".",
-          "l": null,
-          "p": "Z"
-        }
-      ]
-    },
-    {
-      "speaker": "narrator",
-      "text": "Liis räägib naisega inglise keeles ja küsib, kus hotell on.",
-      "para": 12,
+      "text": "Liis küsib kohvikus, kus hotell on.",
+      "para": 11,
       "tokens": [
         {
           "f": "Liis",
@@ -1147,34 +788,14 @@
           "p": "H"
         },
         {
-          "f": "räägib",
-          "l": "rääkima",
-          "p": "V"
-        },
-        {
-          "f": "naisega",
-          "l": "naine",
-          "p": "S"
-        },
-        {
-          "f": "inglise",
-          "l": "inglise",
-          "p": "G"
-        },
-        {
-          "f": "keeles",
-          "l": "keel",
-          "p": "S"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
           "f": "küsib",
           "l": "küsima",
           "p": "V"
+        },
+        {
+          "f": "kohvikus",
+          "l": "kohvik",
+          "p": "S"
         },
         {
           "f": ",",
@@ -1205,41 +826,11 @@
     },
     {
       "speaker": "narrator",
-      "text": "Naine naerab ja näitab käega: hotell on järgmisel tänaval.",
-      "para": 12,
+      "text": "Hotell on järgmisel tänaval!",
+      "para": 11,
       "tokens": [
         {
-          "f": "Naine",
-          "l": "naine",
-          "p": "S"
-        },
-        {
-          "f": "naerab",
-          "l": "naerma",
-          "p": "V"
-        },
-        {
-          "f": "ja",
-          "l": "ja",
-          "p": "J"
-        },
-        {
-          "f": "näitab",
-          "l": "näitama",
-          "p": "V"
-        },
-        {
-          "f": "käega",
-          "l": "käsi",
-          "p": "S"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "hotell",
+          "f": "Hotell",
           "l": "hotell",
           "p": "S"
         },
@@ -1259,7 +850,7 @@
           "p": "S"
         },
         {
-          "f": ".",
+          "f": "!",
           "l": null,
           "p": "Z"
         }
@@ -1267,8 +858,8 @@
     },
     {
       "speaker": "tanel",
-      "text": "„Näete! Ma ju ütlesin: hotell on seal!“",
-      "para": 13,
+      "text": "„Näete! Minu kaart on hea.“",
+      "para": 12,
       "tokens": [
         {
           "f": "„",
@@ -1286,28 +877,13 @@
           "p": "Z"
         },
         {
-          "f": "Ma",
+          "f": "Minu",
           "l": "mina",
           "p": "P"
         },
         {
-          "f": "ju",
-          "l": "ju",
-          "p": "D"
-        },
-        {
-          "f": "ütlesin",
-          "l": "ütlema",
-          "p": "V"
-        },
-        {
-          "f": ":",
-          "l": null,
-          "p": "Z"
-        },
-        {
-          "f": "hotell",
-          "l": "hotell",
+          "f": "kaart",
+          "l": "kaart",
           "p": "S"
         },
         {
@@ -1316,12 +892,12 @@
           "p": "V"
         },
         {
-          "f": "seal",
-          "l": "seal",
-          "p": "D"
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
         },
         {
-          "f": "!",
+          "f": ".",
           "l": null,
           "p": "Z"
         },
@@ -1334,8 +910,8 @@
     },
     {
       "speaker": "liis",
-      "text": "„Jah, Tanel. Aga kook oli parem lahendus kui kaart.“",
-      "para": 14,
+      "text": "„Jah, Tanel. Aga kook on parem.“",
+      "para": 13,
       "tokens": [
         {
           "f": "„",
@@ -1373,7 +949,7 @@
           "p": "S"
         },
         {
-          "f": "oli",
+          "f": "on",
           "l": "olema",
           "p": "V"
         },
@@ -1384,21 +960,6 @@
           "alt": [
             "hea"
           ]
-        },
-        {
-          "f": "lahendus",
-          "l": "lahendus",
-          "p": "S"
-        },
-        {
-          "f": "kui",
-          "l": "kui",
-          "p": "J"
-        },
-        {
-          "f": "kaart",
-          "l": "kaart",
-          "p": "S"
         },
         {
           "f": ".",
@@ -1413,95 +974,30 @@
       ]
     }
   ],
-  "newWords": [
-    {
-      "form": "poole",
-      "lemma": "poole",
-      "ru": "в сторону, к",
-      "en": "towards",
-      "kind": "new"
-    },
-    {
-      "form": "väljak",
-      "lemma": "väljak",
-      "ru": "площадь",
-      "en": "square",
-      "kind": "extra"
-    },
-    {
-      "form": "tühi",
-      "lemma": "tühi",
-      "ru": "пустой; разряженный",
-      "en": "empty; out of battery",
-      "kind": "extra"
-    },
-    {
-      "form": "püüab",
-      "lemma": "püüdma",
-      "ru": "пытаться, стараться",
-      "en": "to try",
-      "kind": "new"
-    },
-    {
-      "form": "abil",
-      "lemma": "abil",
-      "ru": "с помощью",
-      "en": "with the help of",
-      "kind": "new"
-    },
-    {
-      "form": "avab",
-      "lemma": "avama",
-      "ru": "открывать",
-      "en": "to open",
-      "kind": "new"
-    },
-    {
-      "form": "lahendus",
-      "lemma": "lahendus",
-      "ru": "решение",
-      "en": "solution",
-      "kind": "new"
-    }
-  ],
+  "newWords": [],
   "questions": [
     {
       "type": "choice",
-      "text": "Miks Liis ei vaata teed telefonist?",
+      "text": "Miks nad telefoni ei kasuta?",
       "options": [
-        "Telefon ei tööta enam.",
-        "Telefon on kohvris.",
-        "Telefon on Vika käes."
+        "Üks ei tööta ja teine on hotellis.",
+        "Neil ei ole telefone.",
+        "Tanel ei luba."
       ],
       "answer": 0,
-      "explanation": "Liisi telefon on tühi ja ei tööta. Siis vaatab Tanel kaarti."
-    },
-    {
-      "type": "truefalse",
-      "text": "Kaart aitab Tanelil hotelli leida.",
-      "options": [
-        "õige",
-        "vale"
-      ],
-      "answer": 1,
-      "explanation": "Tanel vaatab kaarti, aga nad tulevad samasse kohta tagasi. Teed näitab neile naine kohvikust."
+      "explanation": "Liisi telefon ei tööta. Vika telefon on hotellis."
     },
     {
       "type": "choice",
-      "text": "Mis on Vika hea mõte?",
+      "text": "Kuidas saavad nad teada, kus hotell on?",
       "options": [
-        "Süüa midagi head.",
-        "Osta uus kaart.",
-        "Sõita taksoga."
+        "Tanel leiab selle kaardilt.",
+        "Vika teab teed.",
+        "Liis küsib kohvikus."
       ],
-      "answer": 0,
-      "explanation": "Vika näeb kohvikut ja tahab seal kooki süüa."
+      "answer": 2,
+      "explanation": "Hotell on järgmisel tänaval, aga kaardiga nad seda ei leidnud."
     }
   ],
-  "sources": [],
-  "audio": {
-    "story": "audio/0017/story.mp3",
-    "timings": "audio/0017/timings.json",
-    "version": "318f4cb7a9"
-  }
+  "sources": []
 }

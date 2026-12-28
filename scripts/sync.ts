@@ -1,5 +1,5 @@
 // After a batch (docs/batch.md step 7). Run: pnpm sync
-// - sets `audio` on every text whose MP3 and timings exist in public/audio/<id>/;
+// - sets `audio` on every text whose MP3 and timings exist in public/audio/<id>/, and drops it when they do not;
 // - rebuilds content/vocab/lexicon.json from the glossaries of all texts: every glossed lemma with its
 //   translations, kind and the first text (lowest id) that glosses it.
 //
@@ -51,6 +51,9 @@ for (const f of files) {
       write(path, text);
     }
     withAudio++;
+  } else if (text.audio) {
+    delete text.audio;
+    write(path, text);
   }
   for (const w of text.newWords) {
     const key = w.lemma.toLowerCase();

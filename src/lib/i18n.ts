@@ -77,9 +77,9 @@ export const ui = {
 
   // Library
   libraryLead: {
-    en: 'Short Estonian texts for reading practice: stories, dialogues and explainers about Estonia and much else. Each text is graded by Aste, a step of difficulty, and adds a few new words with translations. Start with Aste 1 and read what you like.',
-    ru: 'Короткие эстонские тексты для чтения: рассказы, диалоги и статьи об Эстонии и о многом другом. У каждого текста есть Aste, ступень сложности, и в каждом несколько новых слов с переводом. Начните с Aste 1 и читайте то, что нравится.',
-    et: 'Lühikesed eestikeelsed tekstid lugemiseks: lood, dialoogid ja teabetekstid Eestist ja paljust muust. Igal tekstil on aste ehk raskusaste ning igas tekstis on mõni uus sõna koos tõlkega. Alusta 1. astmest ja loe seda, mis meeldib.',
+    en: 'Short Estonian texts for reading practice: stories, dialogues and explainers about Estonia and much else. Each text is graded by Aste, a step of difficulty, and brings two or three new words with translations, or none. Start with Aste 0 and read what you like.',
+    ru: 'Короткие эстонские тексты для чтения: рассказы, диалоги и статьи об Эстонии и о многом другом. У каждого текста есть Aste, ступень сложности, и в каждом два-три новых слова с переводом или ни одного. Начните с Aste 0 и читайте то, что нравится.',
+    et: 'Lühikesed eestikeelsed tekstid lugemiseks: lood, dialoogid ja teabetekstid Eestist ja paljust muust. Igal tekstil on aste ehk raskusaste ning igas tekstis on kaks või kolm uut sõna koos tõlkega või ei ühtegi. Alusta astmest 0 ja loe seda, mis meeldib.',
   },
   comingSoon: { en: 'The first texts are coming soon.', ru: 'Первые тексты скоро появятся.', et: 'Esimesed tekstid tulevad varsti.' },
   continueSeries: { en: 'Continue the series', ru: 'Продолжить серию', et: 'Jätka sarja' },
@@ -142,9 +142,9 @@ export const ui = {
     et: (min: string, max: string) => `Täisarv ${min} kuni ${max}.`,
   } satisfies MsgFn<[string, string]>,
   goalNote: {
-    en: 'The bar fills with the words of the texts you mark as read today; a text read again counts once a day. It starts again at midnight. At A2, about 100 words take a minute of reading or listening.',
-    ru: 'Полоса заполняется словами текстов, которые вы сегодня отметили прочитанными; перечитанный текст засчитывается раз в день. В полночь она начинается заново. На уровне A2 около 100 слов — это примерно минута чтения или слушания.',
-    et: 'Riba täitub täna loetuks märgitud tekstide sõnadega; uuesti loetud tekst läheb arvesse kord päevas. Keskööl algab riba otsast. A2 tasemel kulub 100 sõna lugemiseks või kuulamiseks ligikaudu minut.',
+    en: 'The bar fills with the words of the texts you mark as read today; a text read again counts once a day. It starts again at midnight. At A2, about 100 words take a minute of reading.',
+    ru: 'Полоса заполняется словами текстов, которые вы сегодня отметили прочитанными; перечитанный текст засчитывается раз в день. В полночь она начинается заново. На уровне A2 около 100 слов — это примерно минута чтения.',
+    et: 'Riba täitub täna loetuks märgitud tekstide sõnadega; uuesti loetud tekst läheb arvesse kord päevas. Keskööl algab riba otsast. A2 tasemel kulub 100 sõna lugemiseks ligikaudu minut.',
   },
   goalLegend: { en: '✓ daily goal reached', ru: '✓ цель дня выполнена', et: '✓ päeva eesmärk täidetud' },
 
@@ -175,11 +175,7 @@ export const ui = {
   // Text page
   newWords: { en: 'New words', ru: 'Новые слова', et: 'Uued sõnad' },
   colloq: { en: 'colloq.', ru: 'разг.', et: 'kõnek.' },
-  otherWords: {
-    en: (n: number) => `Words from other texts (${n})`,
-    ru: (n: number) => `Слова из других текстов (${n})`,
-    et: (n: number) => `Sõnad teistest tekstidest (${n})`,
-  } satisfies MsgFn<[number]>,
+  learningWords: { en: 'Still learning', ru: 'Ещё учим', et: 'Veel õppimisel' },
   questions: { en: 'Questions', ru: 'Вопросы', et: 'Küsimused' },
   rightOf: {
     en: (r: number, n: number) => `${r} of ${n} right.`,
@@ -217,7 +213,7 @@ export const ui = {
   hard: { en: 'Hard', ru: 'Трудно', et: 'Raske' },
 
   // Offline
-  offlineSave: { en: 'Save text and audio for offline', ru: 'Сохранить текст и аудио для офлайна', et: 'Salvesta tekst ja heli võrguta lugemiseks' },
+  offlineSave: { en: 'Save for offline', ru: 'Сохранить для офлайна', et: 'Salvesta võrguta lugemiseks' },
   offlineSaved: { en: '✓ Available offline', ru: '✓ Доступен офлайн', et: '✓ Saadaval ka võrguta' },
   offlineRemove: { en: 'remove', ru: 'удалить', et: 'eemalda' },
   offlineSaving: { en: 'Saving…', ru: 'Сохраняю…', et: 'Salvestan…' },
@@ -354,9 +350,9 @@ export const ui = {
   met: { en: 'met', ru: 'встречено', et: 'nähtud' },
   familiar: { en: 'familiar', ru: 'знакомо', et: 'tuttav' },
   cefrNote: {
-    en: 'Met: words of the list that occur in at least one text you have read. Familiar: met at least 5 times in at least 2 different texts; rereads count. The mark at 80% is a guide: familiar with 80% of the A2 words means a confident A2 in reading. It measures vocabulary, not grammar or speaking.',
-    ru: 'Встречено: слова списка, которые есть хотя бы в одном прочитанном тексте. Знакомо: встречено не меньше 5 раз хотя бы в 2 разных текстах; перечитывание считается. Отметка на 80% — ориентир: знакомые 80% слов A2 означают уверенный A2 в чтении. Это мера словаря, а не грамматики или речи.',
-    et: 'Nähtud: loendi sõnad, mis on vähemalt ühes sinu loetud tekstis. Tuttav: nähtud vähemalt 5 korda vähemalt kahes eri tekstis; ka uuesti lugemine loeb. Märk 80% juures on suunis: kui 80% A2 sõnadest on tuttavad, loed kindlalt A2 tasemel. See mõõdab sõnavara, mitte grammatikat ega rääkimist.',
+    en: 'Met: words of the list that occur in at least one text you have read. Familiar: met in at least 4 different texts, the same rule as for “Still learning” under a text. The mark at 80% is a guide: familiar with 80% of the A2 words means a confident A2 in reading. It measures vocabulary, not grammar or speaking.',
+    ru: 'Встречено: слова списка, которые есть хотя бы в одном прочитанном тексте. Знакомо: встречено не меньше чем в 4 разных текстах, по тому же правилу, что и «Ещё учим» под текстом. Отметка на 80% — ориентир: знакомые 80% слов A2 означают уверенный A2 в чтении. Это мера словаря, а не грамматики или речи.',
+    et: 'Nähtud: loendi sõnad, mis on vähemalt ühes sinu loetud tekstis. Tuttav: nähtud vähemalt neljas eri tekstis, sama reegli järgi nagu „Veel õppimisel“ teksti all. Märk 80% juures on suunis: kui 80% A2 sõnadest on tuttavad, loed kindlalt A2 tasemel. See mõõdab sõnavara, mitte grammatikat ega rääkimist.',
   },
   ofList: {
     en: (n: string, total: string) => `${n} of ${total}`,
@@ -374,12 +370,12 @@ export const ui = {
 
 /** Tase thresholds and the rough CEFR guide of DESIGN.md 7.3. */
 export const TASE: { from: number; guide: Msg }[] = [
-  { from: 0, guide: { en: 'start: A1 known', ru: 'начало: A1 известен', et: 'algus: A1 on selge' } },
-  { from: 10_000, guide: { en: 'Aste 1 done, early A2', ru: 'Aste 1 пройдена, начало A2', et: '1. aste läbitud, A2 algus' } },
-  { from: 30_000, guide: { en: 'middle of A2', ru: 'середина A2', et: 'A2 keskpaik' } },
-  { from: 75_000, guide: { en: 'A2 vocabulary covered, confident A2', ru: 'лексика A2 пройдена, уверенный A2', et: 'A2 sõnavara läbitud, kindel A2' } },
-  { from: 150_000, guide: { en: 'middle of B1', ru: 'середина B1', et: 'B1 keskpaik' } },
-  { from: 300_000, guide: { en: 'B1 vocabulary covered, confident B1', ru: 'лексика B1 пройдена, уверенный B1', et: 'B1 sõnavara läbitud, kindel B1' } },
+  { from: 0, guide: { en: 'start: the most common A1 words', ru: 'начало: самые частые слова A1', et: 'algus: kõige tavalisemad A1 sõnad' } },
+  { from: 10_000, guide: { en: 'early A2', ru: 'начало A2', et: 'A2 algus' } },
+  { from: 30_000, guide: { en: 'about a third of the A2 vocabulary', ru: 'около трети лексики A2', et: 'umbes kolmandik A2 sõnavarast' } },
+  { from: 75_000, guide: { en: 'most of the A2 vocabulary', ru: 'большая часть лексики A2', et: 'suurem osa A2 sõnavarast' } },
+  { from: 150_000, guide: { en: 'A2 vocabulary covered, early B1', ru: 'лексика A2 пройдена, начало B1', et: 'A2 sõnavara läbitud, B1 algus' } },
+  { from: 300_000, guide: { en: 'most of the B1 vocabulary', ru: 'большая часть лексики B1', et: 'suurem osa B1 sõnavarast' } },
   { from: 600_000, guide: { en: 'reading at B2', ru: 'чтение на уровне B2', et: 'lugemine B2 tasemel' } },
 ];
 

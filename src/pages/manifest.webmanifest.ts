@@ -8,7 +8,7 @@ export const GET: APIRoute = () =>
       {
         name: 'Estonian CI: graded Estonian texts',
         short_name: 'Estonian CI',
-        description: 'Short graded Estonian texts with audio for comprehensible input, from A2 to B1.',
+        description: 'Short graded Estonian texts for comprehensible input, from A2 to B1.',
         lang: 'en',
         id: url(),
         start_url: url(),
