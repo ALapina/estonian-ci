@@ -41,6 +41,12 @@
     "kind": "new",
     "introducedIn": "0023"
   },
+  "arve": {
+    "ru": "счёт",
+    "en": "bill",
+    "kind": "new",
+    "introducedIn": "0030"
+  },
   "avama": {
     "ru": "открывать",
     "en": "to open",
@@ -58,6 +64,12 @@
     "en": "perhaps, maybe",
     "kind": "new",
     "introducedIn": "0009"
+  },
+  "ekraan": {
+    "ru": "экран",
+    "en": "screen",
+    "kind": "extra",
+    "introducedIn": "0030"
   },
   "elanik": {
     "ru": "житель",
@@ -143,6 +155,30 @@
     "kind": "new",
     "introducedIn": "0002"
   },
+  "hulk": {
+    "ru": "количество",
+    "en": "number, amount",
+    "kind": "new",
+    "introducedIn": "0031"
+  },
+  "hunt": {
+    "ru": "волк",
+    "en": "wolf",
+    "kind": "borrowed",
+    "introducedIn": "0031"
+  },
+  "huvitama": {
+    "ru": "интересовать",
+    "en": "to interest",
+    "kind": "new",
+    "introducedIn": "0029"
+  },
+  "igaüks": {
+    "ru": "каждый",
+    "en": "everyone",
+    "kind": "new",
+    "introducedIn": "0029"
+  },
   "ikkagi": {
     "ru": "всё-таки, всё равно",
     "en": "anyway, after all",
@@ -154,6 +190,18 @@
     "en": "fireworks",
     "kind": "borrowed",
     "introducedIn": "0019"
+  },
+  "ilves": {
+    "ru": "рысь",
+    "en": "lynx",
+    "kind": "borrowed",
+    "introducedIn": "0031"
+  },
+  "issand": {
+    "ru": "боже (мой)",
+    "en": "oh my God",
+    "kind": "colloquial",
+    "introducedIn": "0030"
   },
   "jagama": {
     "ru": "делить",
@@ -221,6 +269,12 @@
     "kind": "new",
     "introducedIn": "0016"
   },
+  "kaamera": {
+    "ru": "камера",
+    "en": "camera",
+    "kind": "new",
+    "introducedIn": "0030"
+  },
   "kabel": {
     "ru": "капелла",
     "en": "chapel",
@@ -238,6 +292,12 @@
     "en": "unfortunately",
     "kind": "new",
     "introducedIn": "0027"
+  },
+  "kaitsma": {
+    "ru": "защищать, охранять",
+    "en": "to protect",
+    "kind": "new",
+    "introducedIn": "0031"
   },
   "kampsun": {
     "ru": "свитер, кофта",
@@ -262,6 +322,18 @@
     "en": "to be afraid",
     "kind": "borrowed",
     "introducedIn": "0005"
+  },
+  "karu": {
+    "ru": "медведь",
+    "en": "bear",
+    "kind": "extra",
+    "introducedIn": "0031"
+  },
+  "katki": {
+    "ru": "сломан, разбит",
+    "en": "broken",
+    "kind": "extra",
+    "introducedIn": "0030"
   },
   "katus": {
     "ru": "крыша",
@@ -353,6 +425,12 @@
     "kind": "extra",
     "introducedIn": "0009"
   },
+  "kontrollima": {
+    "ru": "проверять",
+    "en": "to check",
+    "kind": "new",
+    "introducedIn": "0030"
+  },
   "koosolek": {
     "ru": "собрание, совещание",
     "en": "meeting",
@@ -364,6 +442,12 @@
     "en": "degree",
     "kind": "borrowed",
     "introducedIn": "0003"
+  },
+  "kukkuma": {
+    "ru": "падать, упасть",
+    "en": "to fall",
+    "kind": "new",
+    "introducedIn": "0030"
   },
   "kunagi": {
     "ru": "когда-нибудь",
@@ -418,6 +502,12 @@
     "en": "solution",
     "kind": "new",
     "introducedIn": "0017"
+  },
+  "langema": {
+    "ru": "снижаться, падать",
+    "en": "to fall, to drop",
+    "kind": "new",
+    "introducedIn": "0031"
   },
   "legend": {
     "ru": "легенда",
@@ -593,6 +683,12 @@
     "kind": "new",
     "introducedIn": "0022"
   },
+  "nimekiri": {
+    "ru": "список",
+    "en": "list",
+    "kind": "new",
+    "introducedIn": "0029"
+  },
   "nimetama": {
     "ru": "называть, упоминать",
     "en": "to name, to mention",
@@ -623,6 +719,12 @@
     "kind": "new",
     "introducedIn": "0007"
   },
+  "oht": {
+    "ru": "опасность",
+    "en": "danger",
+    "kind": "new",
+    "introducedIn": "0031"
+  },
   "oi": {
     "ru": "ой",
     "en": "oh",
@@ -634,6 +736,12 @@
     "en": "situation",
     "kind": "new",
     "introducedIn": "0023"
+  },
+  "omanik": {
+    "ru": "владелец",
+    "en": "owner",
+    "kind": "new",
+    "introducedIn": "0029"
   },
   "osalema": {
     "ru": "участвовать",
@@ -659,6 +767,12 @@
     "kind": "extra",
     "introducedIn": "0011"
   },
+  "parandama": {
+    "ru": "чинить",
+    "en": "to repair",
+    "kind": "new",
+    "introducedIn": "0030"
+  },
   "paremini": {
     "ru": "лучше",
     "en": "better",
@@ -670,6 +784,12 @@
     "en": "almost",
     "kind": "new",
     "introducedIn": "0026"
+  },
+  "pidevalt": {
+    "ru": "постоянно",
+    "en": "constantly",
+    "kind": "new",
+    "introducedIn": "0031"
   },
   "piirkond": {
     "ru": "регион, район",
@@ -749,6 +869,12 @@
     "kind": "new",
     "introducedIn": "0024"
   },
+  "põder": {
+    "ru": "лось",
+    "en": "elk, moose",
+    "kind": "extra",
+    "introducedIn": "0031"
+  },
   "põhjus": {
     "ru": "причина",
     "en": "reason",
@@ -778,6 +904,12 @@
     "en": "quite, pretty",
     "kind": "new",
     "introducedIn": "0008"
+  },
+  "pöörduma": {
+    "ru": "обращаться",
+    "en": "to turn to, to contact",
+    "kind": "new",
+    "introducedIn": "0029"
   },
   "püüdma": {
     "ru": "пытаться, стараться",
@@ -809,6 +941,12 @@
     "kind": "new",
     "introducedIn": "0028"
   },
+  "sahtel": {
+    "ru": "ящик (стола)",
+    "en": "drawer",
+    "kind": "extra",
+    "introducedIn": "0029"
+  },
   "sajand": {
     "ru": "век, столетие",
     "en": "century",
@@ -838,6 +976,12 @@
     "en": "sauna day",
     "kind": "extra",
     "introducedIn": "0022"
+  },
+  "seas": {
+    "ru": "среди",
+    "en": "among",
+    "kind": "new",
+    "introducedIn": "0031"
   },
   "segama": {
     "ru": "мешать",
@@ -911,6 +1055,12 @@
     "kind": "extra",
     "introducedIn": "0026"
   },
+  "tapma": {
+    "ru": "убивать",
+    "en": "to kill",
+    "kind": "extra",
+    "introducedIn": "0031"
+  },
   "tase": {
     "ru": "уровень",
     "en": "level",
@@ -935,6 +1085,12 @@
     "kind": "new",
     "introducedIn": "0027"
   },
+  "teade": {
+    "ru": "объявление, сообщение",
+    "en": "notice, message",
+    "kind": "new",
+    "introducedIn": "0029"
+  },
   "tegelema": {
     "ru": "заниматься",
     "en": "to do, to work on",
@@ -946,6 +1102,12 @@
     "en": "activity",
     "kind": "new",
     "introducedIn": "0022"
+  },
+  "tellima": {
+    "ru": "заказывать",
+    "en": "to order",
+    "kind": "new",
+    "introducedIn": "0030"
   },
   "tina": {
     "ru": "олово",
@@ -964,6 +1126,12 @@
     "en": "training, workout",
     "kind": "extra",
     "introducedIn": "0021"
+  },
+  "trepp": {
+    "ru": "лестница",
+    "en": "stairs",
+    "kind": "extra",
+    "introducedIn": "0029"
   },
   "tsau": {
     "ru": "привет; пока",
@@ -1102,6 +1270,12 @@
     "en": "but (not …, but …)",
     "kind": "new",
     "introducedIn": "0010"
+  },
+  "vaikselt": {
+    "ru": "тихо",
+    "en": "quietly",
+    "kind": "extra",
+    "introducedIn": "0031"
   },
   "valik": {
     "ru": "выбор",

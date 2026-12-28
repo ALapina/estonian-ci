@@ -35,9 +35,13 @@ Filled after every episode: title, what it told, new facts, the words it introdu
 | Ep | Text | Title | What it told |
 |---|---|---|---|
 | 1 | 0026 | Kiri keldris | A Saturday. Helgi wants to clear her cellar room; her knees ache, so Kadri helps. They carry out old chairs and lamps and move the big old cupboard from the wall. Behind it Kadri notices an old envelope: no name, address or stamp. Kadri reads only the start, "Kallis L.!", and the end, "Sinu A." and 1978. The handwriting is not familiar to Helgi. In the evening, over tea in Helgi's kitchen, with Mirri next to the envelope, they decide to find the person. |
+| 2 | 0029 | Kallis L.! | The Sunday after. Kadri phones Martin and he comes at once. In Helgi's kitchen they write a notice and put it on the wall by the stairs: the letter is from 1978, begins "Kallis L.!", and its owner turns to Helgi or Kadri. On Monday the whole house talks about it. Three people come: Liina is too young, Lauri hopes for money, Linda does not know the handwriting. Helgi finds an old list of the residents in a kitchen drawer; half of it cannot be read, and the other half has no name with L. In the evening Toomas from the third floor rings the bell: he once knew a person in the house whose name began with L. |
 
 New facts (agent): the cupboard was in the cellar room before Helgi's time, and Helgi came to the house after Leida had moved to Pärnu, so she never met her; the cellar room was once Leida and Arvo's (episode 3 can say so); Helgi has kept old things there for many years; the envelope stays with Helgi. The letter shows only the year, no day or month: in episode 4 the "week later" comes from Leida's own memory, not from a date in the letter.
 
+New facts (agent, episode 2): Martin is there only on the Sunday, not on Monday evening when Toomas comes; Kadri and Helgi are both in Helgi's kitchen then. Kadri says *teie* to Toomas. Toomas has said only that he knew a person whose name began with L: no name, no floor, no sex. The list of the residents is Helgi's and stays with her.
+
 ## Words the series introduced
 
+- Ep 2: omanik, teade, nimekiri, pöörduma, huvitama, igaüks; trepp, sahtel (extras).
 - Ep 1: kelder, ümbrik (borrowed); tühi, peaaegu, märkama, põnev, tuttav; põlv, mark, taha (extras). *Käekiri* is used and counts as known (käsi + kiri).
